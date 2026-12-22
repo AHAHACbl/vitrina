@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F3EFEA"/>
+      <stop offset="100%" stop-color="#E2D9CE"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="42%" r="46%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="22" stdDeviation="20" flood-color="#1E2A24" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <rect width="800" height="1000" fill="url(#glow)"/>
+  <rect x="34" y="34" width="732" height="932" fill="none" stroke="#1E2A24" stroke-opacity="0.09" stroke-width="1.5"/>
+  <text x="64" y="88" font-family="Georgia, serif" font-size="18" letter-spacing="5" fill="#1E2A24" fill-opacity="0.55">СЕВЕРНАЯ ФОРМА</text>
+  <circle cx="716" cy="80" r="10" fill="#7E6B5A" fill-opacity="0.85"/>
+  <g filter="url(#shadow)">
+    
+      <path d="M312 220 L400 355 L488 220 L578 282 L612 560 L536 572 L498 375 L514 740 L286 740 L302 375 L264 572 L188 560 L222 282 Z" fill="#8C7A6B"/>
+      <line x1="400" y1="355" x2="400" y2="740" stroke="#5A4B3E" stroke-width="4"/>
+      <circle cx="422" cy="415" r="8" fill="#3E3228"/>
+      <circle cx="422" cy="485" r="8" fill="#3E3228"/>
+      <circle cx="422" cy="555" r="8" fill="#3E3228"/>
+      <circle cx="422" cy="625" r="8" fill="#3E3228"/>
+      <rect x="304" y="585" width="72" height="82" rx="6" fill="#7B6A5C"/>
+      <rect x="424" y="585" width="72" height="82" rx="6" fill="#7B6A5C"/>
+    
+  </g>
+  <line x1="64" y1="848" x2="736" y2="848" stroke="#1E2A24" stroke-opacity="0.14" stroke-width="1"/>
+  <text x="64" y="896" font-family="Georgia, serif" font-size="34" fill="#181B18">Кардиган объёмный «Тундра»</text>
+  <text x="64" y="932" font-family="system-ui, sans-serif" font-size="18" letter-spacing="1.5" fill="#686B66">АЛЬПАКА + ШЕРСТЬ · ТАУП / ГРАФИТ</text>
+</svg>

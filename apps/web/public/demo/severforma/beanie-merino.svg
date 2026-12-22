@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F2F3F0"/>
+      <stop offset="100%" stop-color="#E1E3DC"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="42%" r="46%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="22" stdDeviation="20" flood-color="#1E2A24" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <rect width="800" height="1000" fill="url(#glow)"/>
+  <rect x="34" y="34" width="732" height="932" fill="none" stroke="#1E2A24" stroke-opacity="0.09" stroke-width="1.5"/>
+  <text x="64" y="88" font-family="Georgia, serif" font-size="18" letter-spacing="5" fill="#1E2A24" fill-opacity="0.55">СЕВЕРНАЯ ФОРМА</text>
+  <circle cx="716" cy="80" r="10" fill="#1E2A24" fill-opacity="0.85"/>
+  <g filter="url(#shadow)">
+    
+      <path d="M235 550 C235 315 565 315 565 550 Z" fill="#2A3A32"/>
+      <g stroke="#1E2A24" stroke-width="3" stroke-opacity="0.5">
+        <path d="M310 390 Q300 470 295 550" fill="none"/>
+        <path d="M355 370 Q350 460 348 550" fill="none"/>
+        <path d="M400 364 L400 550" fill="none"/>
+        <path d="M445 370 Q450 460 452 550" fill="none"/>
+        <path d="M490 390 Q500 470 505 550" fill="none"/>
+      </g>
+      <rect x="218" y="535" width="364" height="122" rx="28" fill="#1F2D26"/>
+      <rect x="448" y="575" width="58" height="34" rx="4" fill="#8B6F4E"/>
+    
+  </g>
+  <line x1="64" y1="848" x2="736" y2="848" stroke="#1E2A24" stroke-opacity="0.14" stroke-width="1"/>
+  <text x="64" y="896" font-family="Georgia, serif" font-size="34" fill="#181B18">Шапка бини «Полюс»</text>
+  <text x="64" y="932" font-family="system-ui, sans-serif" font-size="18" letter-spacing="1.5" fill="#686B66">100% МЕРИНОС · ДВОЙНОЙ ОТВОРОТ</text>
+</svg>

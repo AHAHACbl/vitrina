@@ -1,0 +1,34 @@
+{
+  "name": "vitrina-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Витрина — российская SaaS-платформа для запуска интернет-магазинов с интеграциями маркетплейсов, доставки и 54-ФЗ",
+  "packageManager": "pnpm@10.33.0",
+  "engines": {
+    "node": ">=20.0.0",
+    "pnpm": ">=9.0.0"
+  },
+  "scripts": {
+    "dev": "pnpm --parallel --filter @vitrina/api --filter @vitrina/web dev",
+    "dev:api": "pnpm --filter @vitrina/api dev",
+    "dev:web": "pnpm --filter @vitrina/web dev",
+    "build": "pnpm --filter @vitrina/shared build && pnpm --filter @vitrina/db build && pnpm --filter @vitrina/api build && pnpm --filter @vitrina/web build",
+    "typecheck": "pnpm -r typecheck",
+    "test": "node --import tsx --test packages/shared/src/*.test.ts packages/db/src/*.test.ts apps/api/src/__tests__/*.test.ts && pnpm --filter @vitrina/web test",
+    "db:push": "pnpm --filter @vitrina/db db:push",
+    "db:seed": "pnpm --filter @vitrina/db db:seed",
+    "db:generate": "pnpm --filter @vitrina/db db:generate",
+    "db:studio": "pnpm --filter @vitrina/db db:studio"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.3"
+  },
+  "pnpm": {
+    "overrides": {
+      "next>sharp": "-",
+      "next>postcss": "8.5.34"
+    }
+  }
+}

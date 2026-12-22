@@ -1,0 +1,313 @@
+@font-face {
+  font-family: "Noto Sans Display";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("/shopify-demos/ignite/fonts/vcyr-notosansdisplay-cyrillic-ext-normal-100_900-f2da69bed4.woff2") format("woff2");
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+@font-face {
+  font-family: "Noto Sans Display";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("/shopify-demos/ignite/fonts/vcyr-notosansdisplay-cyrillic-normal-100_900-a0f1d373f1.woff2") format("woff2");
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+@font-face {
+  font-family: "Noto Sans Display";
+  font-style: italic;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("/shopify-demos/ignite/fonts/vcyr-notosansdisplay-cyrillic-ext-italic-100_900-7d6cad5d35.woff2") format("woff2");
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+@font-face {
+  font-family: "Noto Sans Display";
+  font-style: italic;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("/shopify-demos/ignite/fonts/vcyr-notosansdisplay-cyrillic-italic-100_900-13052e17a9.woff2") format("woff2");
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+
+/* === Vitrina 1:1 Non-Destructive Integration Layer v3 === */
+#PBarNextFrameWrapper,
+#shopify-pc__banner,
+.shopify-pc__banner,
+#admin-bar-iframe,
+shopify-accelerated-checkout,
+.shopify-payment-button__more-options,
+.deferred-media__poster-button,
+[id*="PreviewBar"],
+[id*="cookie-banner"],
+[id*="privacy-banner"],
+.stacked-popups,
+modal-box.popup-block,
+modal-box[data-modal-box],
+popup-banner,
+cookie-banner,
+age-verifier,
+#signup-popup,
+.signup-popup,
+.section-popup,
+promo-pop,
+.js-promo-pop,
+.promo-pop,
+.mfp-bg,
+.mfp-wrap {
+  display: none !important;
+}
+
+/* Guarantee Camellia dark-plum Tab 03 contrast & prevent mid-word break on Shop By Concern */
+.scheme--scheme3 .feature-tabs,
+.scheme--scheme3 [class*="feature-tabs_"] p,
+.scheme--scheme3 [class*="feature-tabs_"] span:not(.btn_text),
+.scheme--scheme3 [class*="feature-tabs_"] div:not(.btn) {
+  color: #ffffff;
+}
+.shop-by-concern_card-heading,
+[class*="shop-by-concern"] h3 {
+  word-break: normal !important;
+  overflow-wrap: normal !important;
+  hyphens: none !important;
+}
+
+.button--account-handle {
+  padding-inline: 1.15rem !important;
+}
+
+html, body {
+  overflow-x: clip;
+}
+
+/* Prevent mid-word break on Camellia Shop By Concern ("Чувствительная кожа") & strike-through prices */
+.shop-by-concern_card-title {
+  font-size: clamp(24px, 2.05vw, 32px) !important;
+  line-height: 1.16 !important;
+  word-break: normal !important;
+  overflow-wrap: normal !important;
+  hyphens: none !important;
+}
+del, s, .price-item--regular, [class*="compare-price"] {
+  white-space: nowrap;
+}
+
+/* Guarantee readable contrast on Blaze inactive teal tabs, hero reveal headings & collection badge spacing */
+html[data-vitrina-slug="blaze-demo"] .heading-reveal,
+html[data-vitrina-slug="blaze-demo"] .heading-reveal * {
+  opacity: 1 !important;
+  visibility: visible !important;
+  transform: none !important;
+}
+html[data-vitrina-slug="blaze-demo"] [role="tab"][aria-selected="false"],
+html[data-vitrina-slug="blaze-demo"] button[aria-selected="false"] {
+  opacity: 0.86 !important;
+}
+html[data-vitrina-slug="blaze-demo"] [class*="collection-card"],
+html[data-vitrina-slug="blaze-demo"] [class*="card__content"] {
+  overflow-wrap: break-word;
+}
+
+/* Guarantee Local testimonial quote visibility & dark-over-image promo card readability ("100% Органические продукты") */
+html[data-vitrina-slug="local-demo"] blockquote,
+html[data-vitrina-slug="local-demo"] [class*="testimonial"],
+html[data-vitrina-slug="local-demo"] [class*="quote"] {
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+html[data-vitrina-slug="local-demo"] .card:has(.card__image--background) {
+  position: relative;
+}
+html[data-vitrina-slug="local-demo"] .card:has(.card__image--background)::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.42);
+  pointer-events: none;
+  z-index: 1;
+}
+html[data-vitrina-slug="local-demo"] .card:has(.card__image--background) .card__text {
+  position: relative;
+  z-index: 2;
+}
+html[data-vitrina-slug="local-demo"] .card:has(.card__image--background) .card__text :is(h1, h2, h3, h4, p, span:not(.button *), div:not(.button)) {
+  color: #ffffff !important;
+  text-shadow: 0 2px 14px rgba(0, 0, 0, 0.72) !important;
+}
+html[data-vitrina-slug="local-demo"] [id*="image-with-text-overlay"] :is(h1, h2, h3, p, span:not(.button__text)) {
+  color: #ffffff !important;
+  text-shadow: 0 2px 14px rgba(0, 0, 0, 0.65) !important;
+}
+
+/* Guarantee Impact Leica / Slide 2 overlay readability & Bass dark footer contrast */
+html[data-vitrina-slug="impact-demo"] .content-over-media :is(h1, h2, h3, p, .prose) {
+  text-shadow: 0 2px 14px rgba(0, 0, 0, 0.45);
+}
+html[data-vitrina-slug="impact-demo"] :is(h1, h2, .h0, .h1) {
+  max-width: 100%;
+  overflow-wrap: break-word;
+}
+html[data-vitrina-slug="bass-demo"] footer a,
+html[data-vitrina-slug="bass-demo"] footer p,
+html[data-vitrina-slug="bass-demo"] footer label,
+html[data-vitrina-slug="bass-demo"] footer span {
+  color: rgba(255, 255, 255, 0.82);
+}
+
+/* Hide broken offline Google Maps widget on Be Yours & keep hero H1 cleanly inside viewport */
+html[data-vitrina-slug="beyours-demo"] g-map,
+html[data-vitrina-slug="beyours-demo"] .map-section,
+html[data-vitrina-slug="beyours-demo"] [id*="map"],
+html[data-vitrina-slug="beyours-demo"] .gm-err-container {
+  display: none !important;
+}
+html[data-vitrina-slug="beyours-demo"] .slideshow--900px,
+html[data-vitrina-slug="beyours-demo"] #shopify-section-template--27516912435441__1653264932cc9a18cd {
+  --image-height: 685px !important;
+}
+html[data-vitrina-slug="beyours-demo"] .slideshow--900px :is(.flickity-viewport, .slideshow__center, .slideshow__media, .slideshow__slide) {
+  max-height: 685px !important;
+  height: 685px !important;
+}
+html[data-vitrina-slug="beyours-demo"] .slideshow__content {
+  top: 0 !important;
+  padding-top: 0 !important;
+  height: 100% !important;
+}
+html[data-vitrina-slug="beyours-demo"] .slideshow__card {
+  margin-bottom: 5rem !important;
+}
+
+/* Guarantee Camellia Manifesto scroll-animated banner shows manifesto-wide.jpg + editorial serif text cleanly */
+html[data-vitrina-slug="camellia-demo"] .media-banner--scroll-animated .deferred-media_btn-toggler {
+  display: block !important;
+  opacity: 1 !important;
+}
+html[data-vitrina-slug="camellia-demo"] .media-banner--scroll-animated .deferred-media_play-btn {
+  display: none !important;
+}
+html[data-vitrina-slug="camellia-demo"] .media-banner--scroll-animated .media-banner_gradient-overlay {
+  opacity: 0.76 !important;
+}
+html[data-vitrina-slug="camellia-demo"] .media-banner--scroll-animated .media-banner_content-layer {
+  opacity: 1 !important;
+  transform: none !important;
+}
+html[data-vitrina-slug="camellia-demo"] .media-banner_heading {
+  text-transform: none !important;
+}
+
+/* Guarantee Ignite & Prestige Slide 1 dark-editorial hero contrast, full-bleed figure.video-media & whole-word headings */
+html[data-vitrina-slug="ignite-demo"] .section-slideshow .slideshow__slide img {
+  filter: brightness(0.56) !important;
+}
+html[data-vitrina-slug="ignite-demo"] .section-slideshow .banner__box :is(h1, h2, h3, p, span:not(.button *)) {
+  text-shadow: 0 2px 16px rgba(0, 0, 0, 0.72) !important;
+}
+html[data-vitrina-slug="ignite-demo"] :is(h1, h2, h3, .h0, .h1, .h2) {
+  word-break: normal !important;
+  overflow-wrap: normal !important;
+  hyphens: none !important;
+}
+html[data-vitrina-slug="ignite-demo"] .section-slideshow .banner__heading.hxl {
+  font-size: clamp(28px, 3vw, 42px) !important;
+  max-width: none !important;
+}
+html[data-vitrina-slug="ignite-demo"] .slideshow__media::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(10, 12, 18, 0.74) 0%, rgba(10, 12, 18, 0.38) 62%, rgba(10, 12, 18, 0.2) 100%);
+  pointer-events: none;
+}
+html[data-vitrina-slug="prestige-demo"] .slideshow__slide .content-over-media {
+  max-height: 760px !important;
+}
+html[data-vitrina-slug="prestige-demo"] figure.video-media {
+  margin: 0 !important;
+  width: 100% !important;
+  height: auto !important;
+  aspect-ratio: var(--aspect-ratio, 1.879) !important;
+  max-height: 760px !important;
+  overflow: hidden !important;
+}
+html[data-vitrina-slug="prestige-demo"] .slideshow__slide .content-over-media > :is(picture, img, video-media, .video-media, figure.video-media) {
+  filter: brightness(0.62);
+}
+html[data-vitrina-slug="prestige-demo"] .slideshow__slide :is(h1, h2, .h1, .h2) {
+  word-break: normal !important;
+  overflow-wrap: normal !important;
+  font-size: clamp(20px, 1.9vw, 26px) !important;
+}
+
+/* Guarantee Nuxio button labels never truncate ("коп...") & Copenhagen header / headings fit cleanly */
+html[data-vitrina-slug="nuxio-demo"] .button,
+html[data-vitrina-slug="nuxio-demo"] button {
+  white-space: nowrap;
+}
+html[data-vitrina-slug="copenhagen-demo"] :is(h1, h2, h3) {
+  word-break: normal !important;
+  overflow-wrap: normal !important;
+}
+html[data-vitrina-slug="copenhagen-demo"] .banner__box :is(h1, h2, p, a),
+html[data-vitrina-slug="prestige-demo"] .slideshow__slide :is(h1, h2, h3, p),
+html[data-vitrina-slug="broadcast-demo"] .brick__block__text :is(h1, h2, h3, p) {
+  text-shadow: 0 2px 14px rgba(0, 0, 0, 0.52);
+}
+
+/* Guarantee /themes preview=1 cards 10-12 (Broadcast, Symmetry, Copenhagen) reveal all images without Camellia ghost slide bleed */
+html[data-vitrina-preview="1"] [data-cc-animate],
+html[data-vitrina-preview="1"] .cc-animate-init,
+html[data-vitrina-preview="1"] .lazy-image,
+html[data-vitrina-preview="1"] .lazy-image img,
+html[data-vitrina-preview="1"] [data-aos],
+html[data-vitrina-preview="1"] [data-frames]:not(.hero-banner *) {
+  opacity: 1 !important;
+  visibility: visible !important;
+  transform: none !important;
+}
+
+video-media img,
+video-media > img,
+deferred-media img,
+theme-video img,
+.video-component__container img {
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+
+.reveal-mask {
+  display: none !important;
+}
+.before-after-comparison__controls {
+  background: transparent !important;
+  background-color: transparent !important;
+}
+
+body:not(.is-loaded) .header__desktop,
+body:not(.is-loaded) .announcement__wrapper,
+.fade-in-image .image__hero__scale > img,
+.fade-in-image-zoom .image__hero__scale > img,
+.aos-initialized [data-aos^="fade"][data-aos^="fade"],
+.aos-initialized [data-aos^="zoom"][data-aos^="zoom"] {
+  opacity: 1 !important;
+  transform: none !important;
+}
+
+html[data-vitrina-preview="1"],
+html[data-vitrina-preview="1"] body {
+  overflow: hidden !important;
+  scrollbar-width: none !important;
+}
+html[data-vitrina-preview="1"] ::-webkit-scrollbar {
+  display: none !important;
+}
+html[data-vitrina-preview="1"] .scroll-trigger,
+html[data-vitrina-preview="1"] .scroll-trigger--offscreen,
+html[data-vitrina-preview="1"] [data-aos],
+html[data-vitrina-preview="1"] [data-animate],
+html[data-vitrina-preview="1"] .animate--slide-in {
+  opacity: 1 !important;
+  visibility: visible !important;
+}

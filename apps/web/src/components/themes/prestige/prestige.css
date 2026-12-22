@@ -1,0 +1,2678 @@
+/* ==========================================================================
+   PRESTIGE (Allure) — Native React 1:1 Design System & Responsive Stylesheet
+   Breakpoints: mobile <700px | sm >=700px | md >=1000px | lg >=1150px | xl >=1400px
+   All rules scoped strictly under .pr-root to avoid any Tailwind/App leakage.
+   ========================================================================== */
+
+@font-face {
+  font-family: "Prestige Instrument Sans";
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  src:
+    url("/fonts/prestige/instrumentsans_n4.db86542ae5e1596dbdb28c279ae6c2086c4c5bfa.woff2")
+      format("woff2"),
+    url("/fonts/prestige/instrumentsans_n4.510f1b081e58d08c30978f465518799851ef6d8b.woff")
+      format("woff");
+}
+
+@font-face {
+  font-family: "Prestige Instrument Sans";
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+  src:
+    url("/fonts/prestige/instrumentsans_i4.028d3c3cd8d085648c808ceb20cd2fd1eb3560e5.woff2")
+      format("woff2"),
+    url("/fonts/prestige/instrumentsans_i4.7e90d82df8dee29a99237cd19cc529d2206706a2.woff")
+      format("woff");
+}
+
+@font-face {
+  font-family: "Prestige Nunito";
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  src:
+    url("/fonts/prestige/nunito_n4.fc49103dc396b42cae9460289072d384b6c6eb63.woff2")
+      format("woff2"),
+    url("/fonts/prestige/nunito_n4.5d26d13beeac3116db2479e64986cdeea4c8fbdd.woff")
+      format("woff");
+}
+
+@font-face {
+  font-family: "Prestige Nunito";
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+  src:
+    url("/fonts/prestige/nunito_i4.fd53bf99043ab6c570187ed42d1b49192135de96.woff2")
+      format("woff2"),
+    url("/fonts/prestige/nunito_i4.cb3876a003a73aaae5363bb3e3e99d45ec598cc6.woff")
+      format("woff");
+}
+
+@font-face {
+  font-family: "Prestige Nunito";
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+  src:
+    url("/fonts/prestige/nunito_n7.37cf9b8cf43b3322f7e6e13ad2aad62ab5dc9109.woff2")
+      format("woff2"),
+    url("/fonts/prestige/nunito_n7.45cfcfadc6630011252d54d5f5a2c7c98f60d5de.woff")
+      format("woff");
+}
+
+@font-face {
+  font-family: "Prestige Nunito";
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+  src:
+    url("/fonts/prestige/nunito_i7.3f8ba2027bc9ceb1b1764ecab15bae73f86c4632.woff2")
+      format("woff2"),
+    url("/fonts/prestige/nunito_i7.82bfb5f86ec77ada3c9f660da22064c2e46e1469.woff")
+      format("woff");
+}
+
+/* ---------- Root Tokens ---------- */
+.pr-root {
+  --pr-gutter: 1.25rem;
+  --pr-sec-py: 3rem;
+  --pr-sec-py-tight: 2.5rem;
+  --pr-stack-gap: 2.5rem;
+  --pr-header-h: 60px;
+
+  --pr-font-head: "Prestige Instrument Sans", "Instrument Sans", sans-serif;
+  --pr-font-body: "Prestige Nunito", "Nunito", sans-serif;
+
+  --pr-h1: clamp(1.375rem, 1.1463414634rem + 0.9756097561vw, 2rem);
+  --pr-h2: clamp(1.25rem, 1.0670731707rem + 0.7804878049vw, 1.75rem);
+  --pr-h3: clamp(1.125rem, 1.0335365854rem + 0.3902439024vw, 1.375rem);
+  --pr-h4: clamp(1rem, 0.9542682927rem + 0.1951219512vw, 1.125rem);
+  --pr-h5: 0.875rem;
+  --pr-h6: 0.75rem;
+
+  --pr-text-xs: 0.75rem;
+  --pr-text-sm: 0.8125rem;
+  --pr-text-base: 0.875rem;
+  --pr-text-lg: 1rem;
+  --pr-text-xl: 1.125rem;
+
+  --pr-bg: 239 239 239;
+  --pr-fg: 28 28 28;
+  --pr-border: 207 207 207;
+  --pr-btn-bg: 28 28 28;
+  --pr-btn-fg: 255 255 255;
+
+  font-family: var(--pr-font-body);
+  font-size: var(--pr-text-base);
+  font-weight: 400;
+  line-height: 1.65;
+  color: rgb(var(--pr-fg));
+  background: rgb(var(--pr-bg));
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: clip;
+  position: relative;
+}
+
+@media screen and (min-width: 700px) {
+  .pr-root {
+    --pr-gutter: 2rem;
+    --pr-text-xl: 1.25rem;
+    --pr-header-h: 75px;
+  }
+}
+
+@media screen and (min-width: 1000px) {
+  .pr-root {
+    --pr-gutter: 3rem;
+    --pr-sec-py: 5rem;
+    --pr-sec-py-tight: 4rem;
+    --pr-stack-gap: 4rem;
+  }
+}
+
+.pr-root *,
+.pr-root *::before,
+.pr-root *::after {
+  box-sizing: border-box;
+}
+
+.pr-root h1,
+.pr-root h2,
+.pr-root h3,
+.pr-root h4,
+.pr-root h5,
+.pr-root h6 {
+  font-family: var(--pr-font-head);
+  font-weight: 400;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  line-height: 1.35;
+  margin: 0;
+}
+
+.pr-root p {
+  margin: 0;
+}
+
+/* ---------- Color Schemes ---------- */
+.pr-root .pr-scheme-1 {
+  --pr-bg: 239 239 239;
+  --pr-fg: 28 28 28;
+  --pr-border: 207 207 207;
+  --pr-btn-bg: 28 28 28;
+  --pr-btn-fg: 255 255 255;
+  background-color: #efefef;
+  color: #1c1c1c;
+}
+
+.pr-root .pr-scheme-2 {
+  --pr-bg: 255 255 255;
+  --pr-fg: 28 28 28;
+  --pr-border: 221 221 221;
+  --pr-btn-bg: 28 28 28;
+  --pr-btn-fg: 255 255 255;
+  background-color: #ffffff;
+  color: #1c1c1c;
+}
+
+.pr-root .pr-scheme-3 {
+  --pr-bg: 28 28 28;
+  --pr-fg: 255 255 255;
+  --pr-border: 62 62 62;
+  --pr-btn-bg: 255 255 255;
+  --pr-btn-fg: 28 28 28;
+  background-color: #1c1c1c;
+  color: #ffffff;
+}
+
+.pr-root .pr-scheme-4 {
+  --pr-bg: 0 0 0;
+  --pr-fg: 255 255 255;
+  --pr-border: 255 255 255;
+  --pr-btn-bg: 255 255 255;
+  --pr-btn-fg: 28 28 28;
+  color: #ffffff;
+}
+
+/* ---------- Typography Helpers ---------- */
+.pr-root .pr-h1 {
+  font-family: var(--pr-font-head);
+  font-size: var(--pr-h1);
+  font-weight: 400;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  line-height: 1.3;
+}
+
+.pr-root .pr-h2 {
+  font-family: var(--pr-font-head);
+  font-size: var(--pr-h2);
+  font-weight: 400;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  line-height: 1.35;
+}
+
+.pr-root .pr-h3 {
+  font-family: var(--pr-font-head);
+  font-size: var(--pr-h3);
+  font-weight: 400;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  line-height: 1.4;
+}
+
+.pr-root .pr-h4 {
+  font-family: var(--pr-font-head);
+  font-size: var(--pr-h4);
+  font-weight: 400;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  line-height: 1.45;
+}
+
+.pr-root .pr-h5 {
+  font-family: var(--pr-font-head);
+  font-size: var(--pr-h5);
+  font-weight: 400;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  line-height: 1.5;
+}
+
+.pr-root .pr-h6 {
+  font-family: var(--pr-font-head);
+  font-size: var(--pr-h6);
+  font-weight: 400;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  line-height: 1.6;
+}
+
+.pr-root .pr-subdued {
+  color: rgb(var(--pr-fg) / 0.65);
+}
+
+.pr-root .pr-link {
+  display: inline-block;
+  text-decoration: underline;
+  text-underline-offset: 0.45em;
+  text-decoration-thickness: 1px;
+  text-decoration-color: currentColor;
+  transition: text-decoration-color 0.2s ease, opacity 0.2s ease;
+}
+
+.pr-root .pr-link:hover {
+  text-decoration-color: transparent;
+}
+
+/* ---------- Buttons (Exact Prestige Wipe Animation) ---------- */
+.pr-root .pr-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  font-family: var(--pr-font-body);
+  font-size: var(--pr-text-sm);
+  font-weight: 400;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  line-height: 1.65;
+  padding: 0.65rem 1.75rem;
+  border: 1px solid rgb(var(--pr-btn-bg));
+  border-radius: 0;
+  color: rgb(var(--pr-btn-fg));
+  background-color: transparent;
+  background-image: linear-gradient(rgb(var(--pr-btn-bg)), rgb(var(--pr-btn-bg)));
+  background-size: 100% 100%;
+  background-position: right center;
+  background-repeat: no-repeat;
+  cursor: pointer;
+  text-decoration: none;
+  white-space: nowrap;
+  transition:
+    background-size 0.45s cubic-bezier(0.785, 0.135, 0.15, 0.86),
+    color 0.45s cubic-bezier(0.785, 0.135, 0.15, 0.86),
+    border-color 0.45s cubic-bezier(0.785, 0.135, 0.15, 0.86);
+}
+
+.pr-root .pr-btn:hover {
+  background-size: 0% 100%;
+  background-position: right center;
+  color: rgb(var(--pr-btn-bg));
+}
+
+.pr-root .pr-btn--white {
+  --pr-btn-bg: 255 255 255;
+  --pr-btn-fg: 28 28 28;
+}
+
+.pr-root .pr-btn--white:hover {
+  color: #ffffff;
+}
+
+.pr-root .pr-btn--dark {
+  --pr-btn-bg: 28 28 28;
+  --pr-btn-fg: 255 255 255;
+}
+
+.pr-root .pr-btn--dark:hover {
+  color: #1c1c1c;
+}
+
+.pr-root .pr-btn--full {
+  width: 100%;
+}
+
+.pr-root .pr-btn-group {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem 1.25rem;
+}
+
+.pr-root .pr-btn-group--same .pr-btn {
+  min-width: 10.5rem;
+}
+
+/* ---------- Containers & Section Spacing ---------- */
+.pr-root .pr-container {
+  width: 100%;
+  margin-inline: auto;
+  padding-inline: var(--pr-gutter);
+}
+
+.pr-root .pr-container--xs {
+  max-width: calc(42.5rem + var(--pr-gutter) * 2);
+}
+
+.pr-root .pr-container--sm {
+  max-width: calc(61.25rem + var(--pr-gutter) * 2);
+}
+
+.pr-root .pr-container--md {
+  max-width: calc(71.875rem + var(--pr-gutter) * 2);
+}
+
+.pr-root .pr-container--lg {
+  max-width: calc(78.75rem + var(--pr-gutter) * 2);
+}
+
+.pr-root .pr-container--xl {
+  max-width: calc(85rem + var(--pr-gutter) * 2);
+}
+
+.pr-root .pr-section {
+  padding-block: var(--pr-sec-py);
+}
+
+.pr-root .pr-section--tight {
+  padding-block: var(--pr-sec-py-tight);
+}
+
+.pr-root .pr-section--bordered {
+  border-top: 1px solid rgb(var(--pr-border));
+}
+
+.pr-root .pr-section--flush-top {
+  padding-block-start: 0;
+}
+
+.pr-root .pr-stack {
+  display: grid;
+  row-gap: var(--pr-stack-gap);
+}
+
+.pr-root .pr-sec-header {
+  display: grid;
+  justify-items: center;
+  text-align: center;
+  gap: 0.75rem;
+}
+
+/* ---------- 1. Top Condensed Countdown Bar ---------- */
+.pr-root .pr-cd-bar {
+  background-color: #1c1c1c;
+  color: #ffffff;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.pr-root .pr-cd-bar__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  column-gap: 1.5rem;
+  padding: 0.875rem var(--pr-gutter);
+}
+
+.pr-root .pr-cd-bar__text {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem 1.25rem;
+}
+
+.pr-root .pr-cd-bar__title {
+  font-family: var(--pr-font-head);
+  font-size: 0.625rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.pr-root .pr-cd-bar__link {
+  display: none;
+  font-family: var(--pr-font-head);
+  font-size: 0.625rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  text-decoration: underline;
+  text-underline-offset: 0.35em;
+  color: #ffffff;
+}
+
+@media screen and (min-width: 700px) {
+  .pr-root .pr-cd-bar__link {
+    display: inline-block;
+  }
+}
+
+.pr-root .pr-cd-bar__timer {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  column-gap: 0.35rem;
+  font-family: var(--pr-font-head);
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  text-align: center;
+}
+
+.pr-root .pr-cd-bar__unit-box {
+  display: grid;
+  line-height: 1.2;
+}
+
+.pr-root .pr-cd-bar__digits {
+  font-size: 0.625rem;
+  font-weight: 700;
+}
+
+.pr-root .pr-cd-bar__unit {
+  font-size: 0.5rem;
+  opacity: 0.8;
+}
+
+.pr-root .pr-cd-bar__sep {
+  font-size: 0.625rem;
+  opacity: 0.7;
+  padding-bottom: 0.5rem;
+}
+
+@media screen and (min-width: 700px) {
+  .pr-root .pr-cd-bar__inner {
+    column-gap: 5rem;
+    padding-block: 1.2rem;
+    min-height: 68px;
+  }
+  .pr-root .pr-cd-bar__title,
+  .pr-root .pr-cd-bar__link {
+    font-size: 0.75rem;
+  }
+  .pr-root .pr-cd-bar__timer {
+    column-gap: 0.75rem;
+  }
+  .pr-root .pr-cd-bar__digits {
+    font-size: 0.75rem;
+  }
+  .pr-root .pr-cd-bar__unit {
+    font-size: 0.625rem;
+  }
+}
+
+/* ---------- 2. Header (Transparent over Hero -> Solid White on Scroll/Hover) ---------- */
+.pr-root .pr-header-wrap {
+  position: sticky;
+  top: var(--vitrina-demo-bar-h, 0px);
+  z-index: 40;
+  width: 100%;
+  margin-bottom: calc(-1 * var(--pr-header-h));
+}
+
+.pr-root .pr-header-wrap--solid {
+  margin-bottom: 0;
+}
+
+.pr-root .pr-header {
+  display: grid;
+  grid-template: "left logo right" / minmax(0, 1fr) auto minmax(0, 1fr);
+  align-items: center;
+  column-gap: 1.5rem;
+  padding: 1rem var(--pr-gutter);
+  min-height: var(--pr-header-h);
+  color: #ffffff;
+  background: transparent;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.16);
+  transition:
+    background-color 0.25s ease,
+    color 0.25s ease,
+    border-color 0.25s ease;
+}
+
+@media screen and (min-width: 700px) {
+  .pr-root .pr-header {
+    padding: 1.15rem var(--pr-gutter);
+  }
+}
+
+.pr-root .pr-header:hover,
+.pr-root .pr-header--solid {
+  background: #ffffff;
+  color: #1c1c1c;
+  border-bottom-color: rgba(28, 28, 28, 0.15);
+}
+
+.pr-root .pr-header__left {
+  grid-area: left;
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.pr-root .pr-header__nav {
+  display: none;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  gap: 1.75rem;
+  align-items: center;
+}
+
+@media screen and (min-width: 1150px) {
+  .pr-root .pr-header__nav {
+    display: flex;
+  }
+}
+
+.pr-root .pr-header__nav-btn {
+  font-family: var(--pr-font-head);
+  font-size: 0.75rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  background: transparent;
+  border: none;
+  color: inherit;
+  padding: 0.25rem 0;
+  position: relative;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.pr-root .pr-header__nav-btn::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -2px;
+  height: 1px;
+  background: currentColor;
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.25s ease;
+}
+
+.pr-root .pr-header__nav-btn:hover::after {
+  transform: scaleX(1);
+}
+
+.pr-root .pr-header__burger {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  border: none;
+  color: inherit;
+  padding: 0.25rem;
+  cursor: pointer;
+}
+
+@media screen and (min-width: 1150px) {
+  .pr-root .pr-header__burger {
+    display: none;
+  }
+}
+
+.pr-root .pr-header__logo {
+  grid-area: logo;
+  justify-self: center;
+  position: relative;
+  display: block;
+  width: 100px;
+}
+
+@media screen and (min-width: 700px) {
+  .pr-root .pr-header__logo {
+    width: 140px;
+  }
+}
+
+.pr-root .pr-header__logo img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.pr-root .pr-header__logo-dark {
+  opacity: 0;
+  transition: opacity 0.2s ease;
+}
+
+.pr-root .pr-header__logo-light {
+  position: absolute;
+  inset: 0;
+  opacity: 1;
+  transition: opacity 0.2s ease;
+}
+
+.pr-root .pr-header:hover .pr-header__logo-dark,
+.pr-root .pr-header--solid .pr-header__logo-dark {
+  opacity: 1;
+}
+
+.pr-root .pr-header:hover .pr-header__logo-light,
+.pr-root .pr-header--solid .pr-header__logo-light {
+  opacity: 0;
+}
+
+.pr-root .pr-header__right {
+  grid-area: right;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 1rem;
+}
+
+@media screen and (min-width: 700px) {
+  .pr-root .pr-header__right {
+    gap: 1.5rem;
+  }
+}
+
+.pr-root .pr-header__currency {
+  display: none;
+  align-items: center;
+  gap: 0.4rem;
+  font-family: var(--pr-font-head);
+  font-size: 0.7rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  background: transparent;
+  border: none;
+  color: inherit;
+  cursor: pointer;
+}
+
+@media screen and (min-width: 1000px) {
+  .pr-root .pr-header__currency {
+    display: inline-flex;
+  }
+}
+
+.pr-root .pr-header__icon-btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  border: none;
+  color: inherit;
+  padding: 0.2rem;
+  cursor: pointer;
+}
+
+.pr-root .pr-header__account-desktop {
+  display: none;
+}
+
+@media screen and (min-width: 700px) {
+  .pr-root .pr-header__account-desktop {
+    display: inline-flex;
+  }
+}
+
+.pr-root .pr-header__cart-dot {
+  position: absolute;
+  top: -3px;
+  right: -6px;
+  min-width: 16px;
+  height: 16px;
+  padding: 0 4px;
+  border-radius: 999px;
+  background: #1c1c1c;
+  color: #ffffff;
+  font-size: 10px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.pr-root .pr-header:not(.pr-header--solid):not(:hover) .pr-header__cart-dot {
+  background: #ffffff;
+  color: #1c1c1c;
+}
+
+/* Mobile Drawer & Search Bar */
+.pr-root .pr-drawer-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  z-index: 80;
+  display: flex;
+}
+
+.pr-root .pr-drawer {
+  width: min(88vw, 380px);
+  height: 100%;
+  background: #ffffff;
+  color: #1c1c1c;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  overflow-y: auto;
+}
+
+.pr-root .pr-search-bar {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  background: #ffffff;
+  color: #1c1c1c;
+  border-bottom: 1px solid #dddddd;
+  padding: 1.25rem var(--pr-gutter);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.08);
+  z-index: 45;
+}
+
+/* ---------- 3. Hero Slideshow ---------- */
+.pr-root .pr-hero {
+  position: relative;
+  width: 100%;
+  background: #1c1c1c;
+  color: #ffffff;
+}
+
+.pr-root .pr-hero__stage {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  height: calc(100svh - 56px);
+  min-height: 540px;
+}
+
+@media screen and (min-width: 700px) {
+  .pr-root .pr-hero__stage {
+    height: 100vh;
+    min-height: 680px;
+    max-height: 920px;
+  }
+}
+
+.pr-root .pr-hero__slide {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.6s ease, visibility 0.6s ease;
+}
+
+.pr-root .pr-hero__slide--active {
+  opacity: 1;
+  visibility: visible;
+  z-index: 1;
+}
+
+.pr-root .pr-hero__media {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.pr-root .pr-hero__media--desktop {
+  display: none;
+}
+
+.pr-root .pr-hero__media--mobile {
+  display: block;
+}
+
+@media screen and (min-width: 700px) {
+  .pr-root .pr-hero__media--desktop {
+    display: block;
+  }
+  .pr-root .pr-hero__media--mobile {
+    display: none;
+  }
+}
+
+.pr-root .pr-hero__scrim {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.pr-root .pr-hero__content {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 780px;
+  padding: calc(var(--pr-header-h) + 1rem) var(--pr-gutter) 3rem;
+  display: grid;
+  justify-items: center;
+  text-align: center;
+  gap: 1.15rem;
+  color: #ffffff;
+}
+
+.pr-root .pr-hero__dots {
+  position: absolute;
+  z-index: 5;
+  right: var(--pr-gutter);
+  bottom: var(--pr-gutter);
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.pr-root .pr-hero__dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  background: transparent;
+  padding: 0;
+  cursor: pointer;
+  transition: background-color 0.25s ease, transform 0.25s ease;
+}
+
+.pr-root .pr-hero__dot--active {
+  background: #ffffff;
+  border-color: #ffffff;
+}
+
+.pr-root .pr-hero__scroll-down {
+  position: absolute;
+  z-index: 6;
+  left: 50%;
+  bottom: -25px;
+  transform: translateX(-50%);
+  width: 50px;
+  height: 50px;
+  border-radius: 999px;
+  background: #ffffff;
+  color: #1c1c1c;
+  border: none;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.12);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: transform 0.25s ease;
+}
+
+.pr-root .pr-hero__scroll-down:hover {
+  transform: translateX(-50%) translateY(2px);
+}
+
+/* ---------- 4 & 10. Featured Collections + Product Card ---------- */
+.pr-root .pr-fc-tabs {
+  display: flex;
+  justify-content: center;
+  gap: 1.75rem;
+}
+
+@media screen and (min-width: 700px) {
+  .pr-root .pr-fc-tabs {
+    gap: 2.5rem;
+  }
+}
+
+.pr-root .pr-fc-tab {
+  font-family: var(--pr-font-head);
+  font-size: var(--pr-h2);
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  background: transparent;
+  border: none;
+  color: rgba(28, 28, 28, 0.45);
+  padding: 0 0 0.4rem;
+  position: relative;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.pr-root .pr-fc-tab--active {
+  color: #1c1c1c;
+}
+
+.pr-root .pr-fc-tab::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 1px;
+  background: currentColor;
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.25s ease;
+}
+
+.pr-root .pr-fc-tab--active::after {
+  transform: scaleX(1);
+}
+
+.pr-root .pr-carousel-wrap {
+  position: relative;
+}
+
+.pr-root .pr-product-track {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 74%;
+  column-gap: 1.25rem;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+  padding-inline: var(--pr-gutter);
+  margin-inline: calc(-1 * var(--pr-gutter));
+}
+
+.pr-root .pr-product-track::-webkit-scrollbar {
+  display: none;
+}
+
+@media screen and (min-width: 700px) {
+  .pr-root .pr-product-track {
+    grid-auto-columns: calc((100% - 3rem) / 3);
+    column-gap: 1.5rem;
+    padding-inline: 0;
+    margin-inline: 0;
+  }
+}
+
+@media screen and (min-width: 1000px) {
+  .pr-root .pr-product-track {
+    grid-auto-columns: calc((100% - 9rem) / 4);
+    column-gap: 3rem;
+  }
+}
+
+@media screen and (min-width: 1400px) {
+  .pr-root .pr-product-track {
+    grid-auto-columns: calc((100% - 11.25rem) / 4);
+    column-gap: 3.75rem;
+  }
+}
+
+.pr-root .pr-carousel-arrow {
+  display: none;
+  position: absolute;
+  top: 40%;
+  transform: translateY(-50%);
+  width: 44px;
+  height: 44px;
+  border-radius: 999px;
+  background: #ffffff;
+  color: #1c1c1c;
+  border: 1px solid rgba(28, 28, 28, 0.08);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+  align-items: center;
+  justify-content: center;
+  z-index: 4;
+  cursor: pointer;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+@media screen and (min-width: 1000px) {
+  .pr-root .pr-carousel-arrow {
+    display: inline-flex;
+  }
+}
+
+.pr-root .pr-carousel-arrow--prev {
+  left: -18px;
+}
+
+.pr-root .pr-carousel-arrow--next {
+  right: -18px;
+}
+
+.pr-root .pr-carousel-arrow:hover {
+  transform: translateY(-50%) scale(1.06);
+}
+
+.pr-root .pr-card {
+  scroll-snap-align: start;
+  display: grid;
+  align-content: start;
+  position: relative;
+}
+
+.pr-root .pr-card__fig {
+  position: relative;
+  aspect-ratio: 1 / 1;
+  background: transparent;
+  overflow: hidden;
+}
+
+.pr-root .pr-card__badge {
+  position: absolute;
+  top: 0.5rem;
+  left: 0.5rem;
+  z-index: 3;
+  font-family: var(--pr-font-head);
+  font-size: 0.65rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  padding: 0.2rem 0.5rem;
+  background: #efefef;
+  color: rgba(28, 28, 28, 0.72);
+}
+
+.pr-root .pr-card__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: opacity 0.25s ease;
+}
+
+.pr-root .pr-card__img--hover {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+}
+
+.pr-root .pr-card:hover .pr-card__img--hover {
+  opacity: 1;
+}
+
+.pr-root .pr-card__quick-add {
+  position: absolute;
+  right: 0.5rem;
+  bottom: 0.5rem;
+  z-index: 3;
+  width: 34px;
+  height: 34px;
+  background: #ffffff;
+  color: #1c1c1c;
+  border: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+@media screen and (pointer: fine) {
+  .pr-root .pr-card__quick-add {
+    opacity: 0;
+    transform: translateY(5px);
+  }
+  .pr-root .pr-card:hover .pr-card__quick-add,
+  .pr-root .pr-card__quick-add:focus {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.pr-root .pr-card__quick-add svg {
+  transition: transform 0.22s ease;
+}
+
+.pr-root .pr-card__quick-add:hover svg {
+  transform: rotate(90deg);
+}
+
+.pr-root .pr-card__info {
+  padding-top: 1.25rem;
+  display: grid;
+  justify-items: center;
+  text-align: center;
+  gap: 0.25rem;
+}
+
+.pr-root .pr-card__title {
+  font-family: var(--pr-font-head);
+  font-size: 0.75rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #1c1c1c;
+  text-decoration: none;
+}
+
+.pr-root .pr-card__price {
+  font-family: var(--pr-font-head);
+  font-size: 0.75rem;
+  letter-spacing: 0.18em;
+  color: rgba(28, 28, 28, 0.65);
+}
+
+/* ---------- 5 & 22. Full-Width Image With Text Overlay (Exact --sm = clamp(20rem,85vw,32rem) = 512px desktop) ---------- */
+.pr-root .pr-overlay-banner {
+  position: relative;
+  display: grid;
+  overflow: hidden;
+  height: clamp(20rem, 85vw, 32rem);
+}
+
+.pr-root .pr-overlay-banner > picture {
+  display: contents;
+}
+
+.pr-root .pr-overlay-banner img {
+  grid-area: 1 / 1;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.pr-root .pr-overlay-banner__scrim {
+  grid-area: 1 / 1;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.pr-root .pr-overlay-banner__content {
+  grid-area: 1 / 1;
+  z-index: 2;
+  display: grid;
+  padding: 2.5rem var(--pr-gutter);
+  color: #ffffff;
+  width: 100%;
+}
+
+.pr-root .pr-overlay-banner__content--bottom-left {
+  align-content: end;
+  justify-items: start;
+  text-align: left;
+}
+
+.pr-root .pr-overlay-banner__content--center {
+  align-content: center;
+  justify-items: center;
+  text-align: center;
+}
+
+@media screen and (min-width: 700px) {
+  .pr-root .pr-overlay-banner__content {
+    padding: 3.5rem var(--pr-gutter);
+  }
+}
+
+/* ---------- 6. Rich Text Manifesto ---------- */
+.pr-root .pr-richtext-sec {
+  padding-block: 4.5rem;
+}
+
+@media screen and (min-width: 1000px) {
+  .pr-root .pr-richtext-sec {
+    padding-block: 7rem;
+  }
+}
+
+.pr-root .pr-richtext {
+  display: grid;
+  justify-items: center;
+  text-align: center;
+  gap: 2rem;
+  max-width: 680px;
+  margin-inline: auto;
+}
+
+/* ---------- 7. Media Grid (8x2 + 4x1 + 4x1 Bento) ---------- */
+.pr-root .pr-media-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-auto-rows: 180px;
+  gap: 1.25rem;
+}
+
+.pr-root .pr-media-grid__tile {
+  position: relative;
+  overflow: hidden;
+  display: grid;
+  align-items: end;
+  grid-column: span 2;
+  grid-row: span 1;
+  text-decoration: none;
+  color: #ffffff;
+}
+
+.pr-root .pr-media-grid__tile--tall {
+  grid-row: span 2;
+}
+
+@media screen and (min-width: 700px) {
+  .pr-root .pr-media-grid {
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    grid-auto-rows: 290px;
+    gap: 1.5rem;
+  }
+  .pr-root .pr-media-grid__tile--8x2 {
+    grid-column: span 8;
+    grid-row: span 2;
+  }
+  .pr-root .pr-media-grid__tile--4x1 {
+    grid-column: span 4;
+    grid-row: span 1;
+  }
+}
+
+@media screen and (min-width: 1150px) {
+  .pr-root .pr-media-grid {
+    gap: 1.875rem;
+  }
+}
+
+.pr-root .pr-media-grid__tile img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.pr-root .pr-media-grid__tile:hover img {
+  transform: scale(1.04);
+}
+
+.pr-root .pr-media-grid__tile::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0) 45%, rgba(0, 0, 0, 0.35) 100%);
+  pointer-events: none;
+}
+
+.pr-root .pr-media-grid__label {
+  position: relative;
+  z-index: 2;
+  padding: 1.5rem 2rem;
+}
+
+/* ---------- 8 & 9. Scrolling Marquee ---------- */
+@keyframes prMarqueeLeft {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes prMarqueeRight {
+  from {
+    transform: translateX(-50%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+.pr-root .pr-marquee {
+  overflow: hidden;
+  padding-block: clamp(28px, 3.6vw, 52px);
+  background: #efefef;
+  white-space: nowrap;
+  user-select: none;
+}
+
+.pr-root .pr-marquee--muted {
+  color: #b3b3b3;
+}
+
+.pr-root .pr-marquee__track {
+  display: inline-flex;
+  align-items: center;
+  width: max-content;
+  animation: prMarqueeLeft 36s linear infinite;
+}
+
+.pr-root .pr-marquee--right .pr-marquee__track {
+  animation: prMarqueeRight 36s linear infinite;
+}
+
+.pr-root .pr-marquee__item {
+  display: inline-flex;
+  align-items: center;
+  gap: clamp(28px, 3.5vw, 54px);
+  padding-inline: clamp(16px, 2.2vw, 32px);
+  font-family: var(--pr-font-head);
+  font-size: clamp(36px, calc(36px + 34 * ((100vw - 375px) / 1025)), 70px);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  line-height: 1.15;
+}
+
+.pr-root .pr-marquee__thumb {
+  height: 1.25em;
+  width: auto;
+  object-fit: cover;
+  display: block;
+}
+
+/* ---------- 11. Video Banner ("Made in Italy" = exact --md = 576px desktop) ---------- */
+.pr-root .pr-video-banner {
+  position: relative;
+  width: 100%;
+  height: clamp(25rem, 100vw, 36rem);
+  overflow: hidden;
+  display: grid;
+  place-items: center;
+  background: #1c1c1c;
+}
+
+.pr-root .pr-video-banner video,
+.pr-root .pr-video-banner img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.pr-root .pr-video-banner__scrim {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.22);
+  z-index: 1;
+}
+
+.pr-root .pr-video-banner__content {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  justify-items: center;
+  text-align: center;
+  gap: 1.15rem;
+  color: #ffffff;
+  padding: 2rem var(--pr-gutter);
+}
+
+.pr-root .pr-play-btn {
+  width: 58px;
+  height: 58px;
+  border-radius: 999px;
+  background: #ffffff;
+  color: #1c1c1c;
+  border: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.pr-root .pr-play-btn:hover {
+  transform: scale(1.08);
+}
+
+/* ---------- 12. Shop The Look (Exact x=230 centered 980px stage + 270px product card) ---------- */
+.pr-root .pr-look-grid {
+  display: grid;
+  gap: 2.5rem;
+  align-items: center;
+  max-width: 980px;
+  margin-inline: auto;
+}
+
+@media screen and (min-width: 1000px) {
+  .pr-root .pr-look-grid {
+    grid-template-columns: 550px minmax(0, 1fr);
+    gap: 5.5rem;
+    justify-content: center;
+  }
+}
+
+.pr-root .pr-look-photo {
+  position: relative;
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+  background: #e2e2e2;
+}
+
+.pr-root .pr-look-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+@keyframes prHotspotPing {
+  from {
+    transform: scale(0.95);
+    opacity: 0.7;
+  }
+  to {
+    transform: scale(1.35);
+    opacity: 0.25;
+  }
+}
+
+.pr-root .pr-hotspot {
+  position: absolute;
+  width: 16px;
+  height: 16px;
+  margin-left: -8px;
+  margin-top: -8px;
+  border-radius: 999px;
+  background: #ffffff;
+  border: none;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+  cursor: pointer;
+  transition: transform 0.2s ease;
+  z-index: 3;
+}
+
+.pr-root .pr-hotspot::after {
+  content: "";
+  position: absolute;
+  inset: -12px;
+  border-radius: 999px;
+  background: radial-gradient(circle, rgba(255, 255, 255, 0) 35%, rgba(255, 255, 255, 0.55) 100%);
+  animation: prHotspotPing 2s ease-in-out infinite alternate;
+}
+
+.pr-root .pr-hotspot--active {
+  transform: scale(1.35);
+}
+
+.pr-root .pr-look-side {
+  display: grid;
+  justify-items: center;
+  gap: 1.5rem;
+  max-width: 270px;
+  margin-inline: auto;
+  width: 100%;
+}
+
+/* ---------- 13. Full Countdown Banner (Exact 540px desktop) ---------- */
+.pr-root .pr-cd-hero {
+  position: relative;
+  display: grid;
+  overflow: hidden;
+  height: 460px;
+  color: #ffffff;
+}
+
+@media screen and (min-width: 700px) {
+  .pr-root .pr-cd-hero {
+    height: 540px;
+  }
+}
+
+.pr-root .pr-cd-hero > picture {
+  display: contents;
+}
+
+.pr-root .pr-cd-hero img {
+  grid-area: 1 / 1;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.pr-root .pr-cd-hero__scrim {
+  grid-area: 1 / 1;
+  background: rgba(28, 28, 28, 0.34);
+  z-index: 1;
+}
+
+.pr-root .pr-cd-hero__inner {
+  grid-area: 1 / 1;
+  z-index: 2;
+  display: grid;
+  gap: 2.5rem;
+  align-content: center;
+  align-items: center;
+  padding: 3.5rem var(--pr-gutter);
+  max-width: 1150px;
+  width: 100%;
+  margin-inline: auto;
+}
+
+@media screen and (min-width: 1000px) {
+  .pr-root .pr-cd-hero__inner {
+    grid-template-columns: 1fr auto;
+    column-gap: 4rem;
+  }
+}
+
+.pr-root .pr-cd-flip-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+}
+
+@media screen and (min-width: 1000px) {
+  .pr-root .pr-cd-flip-row {
+    gap: 1rem;
+  }
+}
+
+.pr-root .pr-cd-flip-box {
+  display: grid;
+  justify-items: center;
+  gap: 0.45rem;
+}
+
+.pr-root .pr-cd-flip-num {
+  font-family: var(--pr-font-head);
+  font-size: clamp(1.75rem, 2.5vw, 2.75rem);
+  letter-spacing: 0.04em;
+  line-height: 1;
+  padding: 0.5rem 0.75rem;
+  background: rgba(0, 0, 0, 0.35);
+  border-radius: 0.25rem;
+  min-width: 3.2rem;
+  text-align: center;
+}
+
+.pr-root .pr-cd-flip-unit {
+  font-family: var(--pr-font-head);
+  font-size: 0.65rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  opacity: 0.9;
+}
+
+/* ---------- 14. Multiple Media With Text (Staggered Overlap) ---------- */
+.pr-root .pr-multi-media {
+  display: grid;
+  gap: 2.5rem;
+  align-items: center;
+}
+
+@media screen and (min-width: 1000px) {
+  .pr-root .pr-multi-media {
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+    column-gap: 4.5rem;
+  }
+}
+
+@media screen and (min-width: 1150px) {
+  .pr-root .pr-multi-media {
+    column-gap: 7rem;
+  }
+}
+
+.pr-root .pr-multi-media__photos {
+  display: grid;
+  grid-template-columns: 1fr 0.18fr 1fr;
+  align-items: start;
+}
+
+.pr-root .pr-multi-media__p1 {
+  grid-column: 1 / 3;
+  grid-row: 1;
+  width: 100%;
+  aspect-ratio: 1000 / 1537;
+  object-fit: cover;
+  display: block;
+}
+
+.pr-root .pr-multi-media__p2 {
+  grid-column: 2 / 4;
+  grid-row: 1;
+  margin-top: 4rem;
+  width: 100%;
+  aspect-ratio: 1000 / 1537;
+  object-fit: cover;
+  display: block;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.08);
+}
+
+/* ---------- 15. Before / After Interactive Slider ---------- */
+.pr-root .pr-ba {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  user-select: none;
+  touch-action: pan-y;
+  cursor: ew-resize;
+}
+
+@media screen and (min-width: 700px) {
+  .pr-root .pr-ba {
+    aspect-ratio: 2 / 1;
+  }
+}
+
+.pr-root .pr-ba__layer {
+  position: absolute;
+  inset: 0;
+}
+
+.pr-root .pr-ba__layer img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  pointer-events: none;
+}
+
+.pr-root .pr-ba__label {
+  position: absolute;
+  bottom: 1.25rem;
+  z-index: 3;
+  display: grid;
+  gap: 0.25rem;
+  color: #1c1c1c;
+}
+
+.pr-root .pr-ba__label--left {
+  left: 1.5rem;
+  text-align: left;
+}
+
+.pr-root .pr-ba__label--right {
+  right: 1.5rem;
+  text-align: right;
+}
+
+.pr-root .pr-ba__divider {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: #ffffff;
+  z-index: 4;
+  transform: translateX(-50%);
+  pointer-events: none;
+}
+
+.pr-root .pr-ba__knob {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 50px;
+  height: 50px;
+  border-radius: 999px;
+  background: #ffffff;
+  color: #1c1c1c;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: auto;
+  cursor: ew-resize;
+}
+
+/* ---------- 16. Images With Text Scroll (Stacked Desktop ~1440px + Mobile Carousel) ---------- */
+.pr-root .pr-scroll-story {
+  position: relative;
+  background: #1c1c1c;
+  color: #ffffff;
+  overflow: clip;
+}
+
+.pr-root .pr-scroll-story__bg-wrap {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.pr-root .pr-scroll-story__bg {
+  position: sticky;
+  top: 0;
+  width: 100%;
+  height: 100vh;
+  object-fit: cover;
+  opacity: 0.55;
+  display: block;
+}
+
+.pr-root .pr-scroll-story__inner {
+  position: relative;
+  z-index: 2;
+  padding-block: var(--pr-sec-py);
+  display: grid;
+  gap: 5.5rem;
+}
+
+.pr-root .pr-scroll-story__desktop {
+  display: none;
+}
+
+.pr-root .pr-scroll-story__mobile {
+  display: grid;
+  gap: 2rem;
+  justify-items: center;
+}
+
+@media screen and (min-width: 1000px) {
+  .pr-root .pr-scroll-story__desktop {
+    display: grid;
+    gap: 6rem;
+    padding-block: 2.5rem;
+  }
+  .pr-root .pr-scroll-story__mobile {
+    display: none;
+  }
+}
+
+.pr-root .pr-scroll-story__row {
+  display: grid;
+  gap: 2rem;
+  align-items: center;
+  justify-items: center;
+}
+
+@media screen and (min-width: 1000px) {
+  .pr-root .pr-scroll-story__row {
+    grid-template-columns: minmax(0, 440px) minmax(0, 420px);
+    justify-content: center;
+    column-gap: 5rem;
+    min-height: 580px;
+  }
+}
+
+.pr-root .pr-scroll-story__photo {
+  width: min(72vw, 420px);
+  aspect-ratio: 0.805;
+  object-fit: cover;
+  display: block;
+}
+
+/* ---------- 17. Blog Posts ---------- */
+.pr-root .pr-blog-grid {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 80%;
+  gap: 1.5rem;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+  padding-inline: var(--pr-gutter);
+  margin-inline: calc(-1 * var(--pr-gutter));
+}
+
+.pr-root .pr-blog-grid::-webkit-scrollbar {
+  display: none;
+}
+
+@media screen and (min-width: 1000px) {
+  .pr-root .pr-blog-grid {
+    grid-auto-flow: row;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    column-gap: 2.5rem;
+    padding-inline: 0;
+    margin-inline: 0;
+  }
+}
+
+.pr-root .pr-blog-card {
+  scroll-snap-align: center;
+  display: grid;
+  align-content: start;
+  gap: 1.25rem;
+}
+
+.pr-root .pr-blog-card__img-wrap {
+  overflow: hidden;
+  aspect-ratio: 16 / 10;
+}
+
+.pr-root .pr-blog-card__img-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.6s ease;
+}
+
+.pr-root .pr-blog-card:hover .pr-blog-card__img-wrap img {
+  transform: scale(1.04);
+}
+
+/* ---------- 18. Featured Product ---------- */
+.pr-root .pr-fp-grid {
+  display: grid;
+  gap: 2.5rem;
+  align-items: start;
+}
+
+@media screen and (min-width: 1000px) {
+  .pr-root .pr-fp-grid {
+    grid-template-columns: minmax(0, 0.55fr) minmax(0, 0.45fr);
+    column-gap: 4rem;
+  }
+}
+
+.pr-root .pr-fp-gallery {
+  display: flex;
+  flex-direction: column-reverse;
+  gap: 1rem;
+}
+
+@media screen and (min-width: 700px) {
+  .pr-root .pr-fp-gallery {
+    flex-direction: row;
+    gap: 1.25rem;
+  }
+}
+
+.pr-root .pr-fp-thumbs {
+  display: flex;
+  flex-direction: row;
+  gap: 0.65rem;
+  overflow-x: auto;
+  flex-shrink: 0;
+}
+
+@media screen and (min-width: 700px) {
+  .pr-root .pr-fp-thumbs {
+    flex-direction: column;
+    width: 60px;
+  }
+}
+
+.pr-root .pr-fp-thumb {
+  width: 58px;
+  height: 58px;
+  padding: 2px;
+  border: 1px solid transparent;
+  background: transparent;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.pr-root .pr-fp-thumb--active {
+  border-color: #1c1c1c;
+}
+
+.pr-root .pr-fp-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.pr-root .pr-fp-main {
+  flex: 1;
+  aspect-ratio: 1 / 1;
+  background: #e9e9e9;
+  overflow: hidden;
+}
+
+.pr-root .pr-fp-main img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.pr-root .pr-qty {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid #cfcfcf;
+  height: 44px;
+}
+
+.pr-root .pr-qty button {
+  width: 40px;
+  height: 100%;
+  border: none;
+  background: transparent;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.pr-root .pr-qty span {
+  min-width: 36px;
+  text-align: center;
+  font-size: 0.875rem;
+}
+
+/* ---------- 19. Image With Text Block (Centered Floating White Card, exact --md = 576px desktop) ---------- */
+.pr-root .pr-img-block {
+  position: relative;
+  display: grid;
+  height: clamp(25rem, 100vw, 36rem);
+  overflow: hidden;
+}
+
+.pr-root .pr-img-block > picture {
+  display: contents;
+}
+
+.pr-root .pr-img-block img {
+  grid-area: 1 / 1;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.pr-root .pr-img-block__wrap {
+  grid-area: 1 / 1;
+  z-index: 2;
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  padding: 2.5rem var(--pr-gutter);
+}
+
+.pr-root .pr-img-block__card {
+  background: #ffffff;
+  color: #1c1c1c;
+  width: 100%;
+  max-width: 250px;
+  padding: 2.375rem 1.25rem;
+  box-shadow: 0 1px 20px rgba(54, 54, 54, 0.3);
+  display: grid;
+  gap: 1rem;
+  text-align: center;
+  justify-items: center;
+}
+
+@media screen and (min-width: 700px) {
+  .pr-root .pr-img-block__card {
+    max-width: 380px;
+    padding: 3rem 2rem;
+  }
+}
+
+/* ---------- 20. Testimonials (Exact 413px height + uniform 140x50px logos at 230px stride) ---------- */
+.pr-root .pr-testimonials-sec {
+  padding-block: 4.5rem;
+}
+
+@media screen and (min-width: 1000px) {
+  .pr-root .pr-testimonials-sec {
+    padding-block: 6.25rem;
+  }
+}
+
+.pr-root .pr-testimonials {
+  display: grid;
+  justify-items: center;
+  text-align: center;
+  gap: 3.5rem;
+}
+
+.pr-root .pr-testimonials__quote {
+  max-width: 34rem;
+  font-size: clamp(1.125rem, 1.0645rem + 0.258vw, 1.25rem);
+  line-height: 1.7;
+  margin: 0;
+}
+
+.pr-root .pr-testimonials__logos {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem 5.625rem;
+}
+
+.pr-root .pr-testimonials__logo-btn {
+  width: 140px;
+  height: 50px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  border: none;
+  padding: 0;
+  opacity: 0.28;
+  transition: opacity 0.25s ease;
+  cursor: pointer;
+}
+
+.pr-root .pr-testimonials__logo-btn--active,
+.pr-root .pr-testimonials__logo-btn:hover {
+  opacity: 1;
+}
+
+.pr-root .pr-testimonials__logo-btn img {
+  width: 140px;
+  height: 50px;
+  object-fit: contain;
+  display: block;
+}
+
+/* ---------- 21. Timeline ---------- */
+.pr-root .pr-timeline-card {
+  position: relative;
+  display: grid;
+  background: #ffffff;
+  color: #1c1c1c;
+  overflow: hidden;
+}
+
+@media screen and (min-width: 700px) {
+  .pr-root .pr-timeline-card {
+    grid-template-columns: 1fr 1fr;
+    min-height: 460px;
+  }
+}
+
+.pr-root .pr-timeline-card__media {
+  position: relative;
+  overflow: hidden;
+  min-height: 420px;
+}
+
+.pr-root .pr-timeline-card__media picture {
+  display: contents;
+}
+
+.pr-root .pr-timeline-card__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.pr-root .pr-timeline-card__body {
+  display: grid;
+  align-content: center;
+  gap: 1rem;
+  padding: 2rem var(--pr-gutter);
+}
+
+@media screen and (max-width: 699px) {
+  .pr-root .pr-timeline-card__media::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.42);
+  }
+  .pr-root .pr-timeline-card__body {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    color: #ffffff;
+    text-align: center;
+    justify-items: center;
+  }
+}
+
+@media screen and (min-width: 700px) {
+  .pr-root .pr-timeline-card__body {
+    padding: 3rem 3.5rem;
+  }
+}
+
+.pr-root .pr-timeline-nav {
+  display: flex;
+  justify-content: center;
+  gap: 1.75rem;
+  padding-top: 1.75rem;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+@media screen and (min-width: 700px) {
+  .pr-root .pr-timeline-nav {
+    gap: 3rem;
+  }
+}
+
+.pr-root .pr-timeline-year {
+  font-family: var(--pr-font-head);
+  font-size: 0.8125rem;
+  letter-spacing: 0.18em;
+  background: transparent;
+  border: none;
+  color: rgba(28, 28, 28, 0.45);
+  padding: 0 0 0.45rem;
+  position: relative;
+  cursor: pointer;
+}
+
+.pr-root .pr-timeline-year--active {
+  color: #1c1c1c;
+}
+
+.pr-root .pr-timeline-year--active::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 1px;
+  background: #1c1c1c;
+}
+
+/* ---------- 23 & 25. Multi-Column & Social Grid ---------- */
+.pr-root .pr-multicol-3 {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 74%;
+  gap: 2rem;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+  padding-inline: var(--pr-gutter);
+  margin-inline: calc(-1 * var(--pr-gutter));
+}
+
+.pr-root .pr-multicol-3::-webkit-scrollbar {
+  display: none;
+}
+
+@media screen and (min-width: 1000px) {
+  .pr-root .pr-multicol-3 {
+    grid-auto-flow: row;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    column-gap: 4.375rem;
+    padding-inline: 0;
+    margin-inline: 0;
+  }
+}
+
+.pr-root .pr-social-5 {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 56%;
+  gap: 1rem;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+  padding-inline: var(--pr-gutter);
+  margin-inline: calc(-1 * var(--pr-gutter));
+}
+
+.pr-root .pr-social-5::-webkit-scrollbar {
+  display: none;
+}
+
+@media screen and (min-width: 1000px) {
+  .pr-root .pr-social-5 {
+    grid-auto-flow: row;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 1.5rem;
+    padding-inline: 0;
+    margin-inline: 0;
+  }
+}
+
+/* ---------- 24. Newsletter Full-Bleed Banner ---------- */
+.pr-root .pr-newsletter-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  width: 100%;
+  max-width: 440px;
+}
+
+@media screen and (min-width: 700px) {
+  .pr-root .pr-newsletter-form {
+    flex-direction: row;
+  }
+}
+
+.pr-root .pr-input {
+  flex: 1;
+  min-width: 0;
+  height: 46px;
+  padding: 0 1rem;
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.55);
+  color: #ffffff;
+  font-size: 0.875rem;
+  outline: none;
+}
+
+.pr-root .pr-input::placeholder {
+  color: rgba(255, 255, 255, 0.72);
+}
+
+.pr-root .pr-input--light {
+  border-color: #d4d4d4;
+  color: #1c1c1c;
+}
+
+.pr-root .pr-input--light::placeholder {
+  color: rgba(28, 28, 28, 0.55);
+}
+
+/* ---------- 26. Text With Icons (4-col desktop 186px + 1-item carousel with dots on mobile <700px) ---------- */
+.pr-root .pr-icons-sec {
+  padding-block: 2.5rem;
+}
+
+.pr-root .pr-icons-desktop {
+  display: none;
+}
+
+.pr-root .pr-icons-mobile {
+  display: grid;
+  justify-items: center;
+  text-align: center;
+  gap: 1.25rem;
+  padding-inline: 2rem;
+}
+
+@media screen and (min-width: 700px) {
+  .pr-root .pr-icons-desktop {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 2rem 2rem;
+    text-align: center;
+  }
+  .pr-root .pr-icons-mobile {
+    display: none;
+  }
+}
+
+@media screen and (min-width: 1000px) {
+  .pr-root .pr-icons-desktop {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    column-gap: 3.75rem;
+  }
+}
+
+/* ---------- 27. Footer ---------- */
+.pr-root .pr-footer {
+  background: #ffffff;
+  color: #1c1c1c;
+  border-top: 1px solid #dddddd;
+  padding-block: 3.5rem 2.5rem;
+}
+
+@media screen and (min-width: 1000px) {
+  .pr-root .pr-footer {
+    padding-block: 5rem 3rem;
+  }
+}
+
+.pr-root .pr-footer__grid {
+  display: grid;
+  gap: 2.5rem;
+}
+
+@media screen and (min-width: 700px) {
+  .pr-root .pr-footer__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 3rem;
+  }
+}
+
+@media screen and (min-width: 1000px) {
+  .pr-root .pr-footer__grid {
+    grid-template-columns: 1.35fr 0.75fr 0.85fr 1.25fr;
+    column-gap: 3.5rem;
+  }
+}
+
+.pr-root .pr-footer__bottom {
+  margin-top: 3.5rem;
+  padding-top: 2rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  font-size: 0.75rem;
+  color: rgba(28, 28, 28, 0.65);
+}
+
+/* ==========================================================================
+   PRESTIGE INNER SUBPAGES (Collection / Catalog / Product PDP / Editorial)
+   ========================================================================== */
+.pr-root .pr-breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: var(--pr-font-head);
+  font-size: 0.6875rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: rgba(28, 28, 28, 0.62);
+}
+
+.pr-root .pr-breadcrumb a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.pr-root .pr-breadcrumb a:hover {
+  text-decoration: underline;
+  text-underline-offset: 0.3em;
+}
+
+.pr-root .pr-breadcrumb--light {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.pr-root .pr-col-banner {
+  position: relative;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  height: clamp(16rem, 48vw, 24rem);
+  color: #ffffff;
+}
+
+.pr-root .pr-col-banner > picture {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.pr-root .pr-col-banner img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.pr-root .pr-col-banner__scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.25) 0%, rgba(0, 0, 0, 0.48) 100%);
+  z-index: 1;
+}
+
+.pr-root .pr-col-banner__content {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  text-align: center;
+  gap: 0.75rem;
+  padding: 2rem var(--pr-gutter);
+}
+
+.pr-root .pr-col-banner__desc {
+  max-width: 560px;
+  font-size: 0.875rem;
+  opacity: 0.9;
+}
+
+.pr-root .pr-col-tabs-bar {
+  background: #efefef;
+  border-bottom: 1px solid #d4d4d4;
+}
+
+.pr-root .pr-col-tabs {
+  display: flex;
+  justify-content: center;
+  gap: 1.75rem;
+  overflow-x: auto;
+  scrollbar-width: none;
+  padding-block: 1rem;
+}
+
+.pr-root .pr-col-tabs::-webkit-scrollbar {
+  display: none;
+}
+
+.pr-root .pr-col-tab {
+  font-family: var(--pr-font-head);
+  font-size: 0.75rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  background: transparent;
+  border: none;
+  color: rgba(28, 28, 28, 0.55);
+  white-space: nowrap;
+  padding: 0.25rem 0;
+  position: relative;
+  cursor: pointer;
+}
+
+.pr-root .pr-col-tab--active {
+  color: #1c1c1c;
+}
+
+.pr-root .pr-col-tab--active::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 1px;
+  background: #1c1c1c;
+}
+
+/* Prestige Sticky Collection Toolbar */
+.pr-root .pr-col-toolbar {
+  position: sticky;
+  top: calc(var(--vitrina-demo-bar-h, 0px) + var(--pr-header-h));
+  z-index: 25;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  background: #efefef;
+  border-top: 1px solid #cfcfcf;
+  border-bottom: 1px solid #cfcfcf;
+  min-height: 48px;
+}
+
+.pr-root .pr-col-toolbar__cell {
+  display: flex;
+  align-items: center;
+  height: 100%;
+  padding: 0.65rem var(--pr-gutter);
+}
+
+.pr-root .pr-col-toolbar__left {
+  justify-content: flex-start;
+  border-right: 1px solid #cfcfcf;
+}
+
+.pr-root .pr-col-toolbar__center {
+  justify-content: center;
+  display: none;
+}
+
+@media screen and (min-width: 700px) {
+  .pr-root .pr-col-toolbar__center {
+    display: flex;
+  }
+}
+
+.pr-root .pr-col-toolbar__right {
+  justify-content: flex-end;
+  gap: 1.25rem;
+  border-left: 1px solid #cfcfcf;
+}
+
+.pr-root .pr-col-toolbar__btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  font-family: var(--pr-font-head);
+  font-size: 0.72rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  background: transparent;
+  border: none;
+  color: #1c1c1c;
+  cursor: pointer;
+}
+
+.pr-root .pr-col-toolbar__badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 18px;
+  height: 18px;
+  border-radius: 999px;
+  background: #1c1c1c;
+  color: #ffffff;
+  font-size: 0.65rem;
+}
+
+.pr-root .pr-col-toolbar__density {
+  display: none;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+@media screen and (min-width: 1000px) {
+  .pr-root .pr-col-toolbar__density {
+    display: inline-flex;
+  }
+}
+
+.pr-root .pr-col-toolbar__density button {
+  background: transparent;
+  border: none;
+  color: rgba(28, 28, 28, 0.35);
+  cursor: pointer;
+  padding: 0.15rem;
+}
+
+.pr-root .pr-col-toolbar__density button.is-active {
+  color: #1c1c1c;
+}
+
+.pr-root .pr-col-toolbar__sort {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  cursor: pointer;
+}
+
+.pr-root .pr-col-toolbar__sort select {
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  background: transparent;
+  background-image: none;
+  border: none;
+  font-family: var(--pr-font-head);
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #1c1c1c;
+  cursor: pointer;
+  outline: none;
+  padding-right: 0.15rem;
+}
+
+.pr-root .pr-active-filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.65rem;
+  margin-bottom: 1.75rem;
+}
+
+.pr-root .pr-filter-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.35rem 0.75rem;
+  background: #ffffff;
+  border: 1px solid #d4d4d4;
+  font-size: 0.75rem;
+  color: #1c1c1c;
+  cursor: pointer;
+}
+
+.pr-root .pr-collection-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 2.25rem 1.25rem;
+}
+
+@media screen and (min-width: 700px) {
+  .pr-root .pr-collection-grid--3 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 3rem 2rem;
+  }
+  .pr-root .pr-collection-grid--4 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 3rem 1.75rem;
+  }
+}
+
+@media screen and (min-width: 1000px) {
+  .pr-root .pr-collection-grid--3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 4rem 3rem;
+  }
+  .pr-root .pr-collection-grid--4 {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 4rem 3rem;
+  }
+}
+
+@media screen and (min-width: 1400px) {
+  .pr-root .pr-collection-grid--4 {
+    gap: 4rem 3.75rem;
+  }
+}
+
+/* Prestige Product Detail Page */
+.pr-root .pr-pdp-section {
+  padding-block: 2rem 4rem;
+}
+
+@media screen and (min-width: 1000px) {
+  .pr-root .pr-pdp-section {
+    padding-block: 3rem 5rem;
+  }
+}
+
+.pr-root .pr-pdp-grid {
+  display: grid;
+  gap: 2.5rem;
+  align-items: start;
+}
+
+@media screen and (min-width: 1000px) {
+  .pr-root .pr-pdp-grid {
+    grid-template-columns: minmax(0, 0.57fr) minmax(0, 0.43fr);
+    column-gap: 4.5rem;
+  }
+}
+
+.pr-root .pr-pdp-main-photo {
+  flex: 1;
+  aspect-ratio: 1 / 1;
+  background: transparent;
+  overflow: hidden;
+}
+
+.pr-root .pr-pdp-main-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.pr-root .pr-pdp-info {
+  display: grid;
+  gap: 1.15rem;
+  align-content: start;
+}
+
+@media screen and (min-width: 1000px) {
+  .pr-root .pr-pdp-info {
+    position: sticky;
+    top: calc(var(--vitrina-demo-bar-h, 0px) + var(--pr-header-h) + 1.5rem);
+  }
+}
+
+/* Prestige Collapsible Accordions */
+.pr-root .pr-accordions {
+  margin-top: 0.75rem;
+  border-top: 1px solid #cfcfcf;
+}
+
+.pr-root .pr-accordion {
+  border-bottom: 1px solid #cfcfcf;
+}
+
+.pr-root .pr-accordion__toggle {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-block: 1.25rem;
+  background: transparent;
+  border: none;
+  color: #1c1c1c;
+  text-align: left;
+  cursor: pointer;
+}
+
+.pr-root .pr-accordion__body {
+  padding-bottom: 1.25rem;
+  font-size: 0.875rem;
+  color: rgba(28, 28, 28, 0.76);
+  line-height: 1.7;
+}

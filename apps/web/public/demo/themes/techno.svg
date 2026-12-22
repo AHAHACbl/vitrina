@@ -1,0 +1,395 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1120" width="900" height="1120" role="img" aria-label="Превью темы Warehouse — плотный мега-каталог электроники с живым поиском">
+  <defs>
+    <linearGradient id="wh-hero-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#141923"/>
+      <stop offset="55%" stop-color="#222B3B"/>
+      <stop offset="100%" stop-color="#0F131C"/>
+    </linearGradient>
+    <linearGradient id="wh-promo-coral" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FB7185"/>
+      <stop offset="100%" stop-color="#E11D48"/>
+    </linearGradient>
+    <linearGradient id="wh-promo-cyan" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0EA5E9"/>
+      <stop offset="100%" stop-color="#0369A1"/>
+    </linearGradient>
+    <linearGradient id="wh-promo-indigo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1E2C6C"/>
+      <stop offset="100%" stop-color="#312E81"/>
+    </linearGradient>
+    <linearGradient id="wh-metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E2E8F0"/>
+      <stop offset="50%" stop-color="#94A3B8"/>
+      <stop offset="100%" stop-color="#475569"/>
+    </linearGradient>
+    <filter id="wh-phone-shadow" x="-25%" y="-15%" width="150%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#0F172A" flood-opacity="0.28"/>
+    </filter>
+    <clipPath id="wh-hero-clip">
+      <rect x="24" y="126" width="852" height="198" rx="8"/>
+    </clipPath>
+    <clipPath id="wh-phone-screen">
+      <rect x="716" y="778" width="158" height="316" rx="17"/>
+    </clipPath>
+  </defs>
+
+  <!-- Cool Light-Grey #F3F5F6 Canvas -->
+  <rect width="900" height="1120" fill="#F3F5F6"/>
+
+  <!-- Thick Deep Navy #1E2C6C Mega-Header -->
+  <rect x="0" y="0" width="900" height="72" fill="#1E2C6C"/>
+  <!-- Brand Logo -->
+  <rect x="24" y="21" width="28" height="28" rx="5" fill="#0284C7"/>
+  <rect x="30" y="27" width="7" height="7" rx="1" fill="#FFFFFF"/>
+  <rect x="39" y="27" width="7" height="7" rx="1" fill="#FFFFFF" opacity="0.65"/>
+  <rect x="30" y="36" width="16" height="7" rx="1" fill="#FFFFFF"/>
+  <text x="61" y="42" font-family="'Inter', -apple-system, BlinkMacSystemFont, sans-serif" font-size="16" font-weight="800" letter-spacing="1.2" fill="#FFFFFF">WAREHOUSE</text>
+
+  <!-- Wide White Search Bar + Cyan #0284C7 Search Button -->
+  <rect x="206" y="16" width="434" height="40" rx="4" fill="#FFFFFF"/>
+  <text x="222" y="40" font-family="'Inter', -apple-system, sans-serif" font-size="12" fill="#64748B">Поиск по 12 400 товарам: наушники ANC, GaN 160W, 4K...</text>
+  <rect x="632" y="16" width="54" height="40" rx="4" fill="#0284C7"/>
+  <g stroke="#FFFFFF" stroke-width="2" fill="none" stroke-linecap="round">
+    <circle cx="657" cy="34" r="6.5"/>
+    <line x1="662" y1="39" x2="667" y2="44"/>
+  </g>
+
+  <!-- Account + Cart Pill -->
+  <g font-family="'Inter', -apple-system, sans-serif">
+    <text x="706" y="33" font-size="9.5" fill="#93C5FD">Аккаунт</text>
+    <text x="706" y="47" font-size="11.5" font-weight="600" fill="#FFFFFF">Войти</text>
+    <!-- Cart Pill -->
+    <rect x="760" y="16" width="116" height="40" rx="4" fill="#2A3B86" stroke="#3E54B5" stroke-width="1"/>
+    <g stroke="#FFFFFF" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M772 28 H776 L779 40 H791 L793 32 H778"/>
+      <circle cx="780" cy="44" r="1.4" fill="#FFFFFF"/>
+      <circle cx="790" cy="44" r="1.4" fill="#FFFFFF"/>
+    </g>
+    <rect x="798" y="26" width="20" height="18" rx="9" fill="#0284C7"/>
+    <text x="808" y="39" text-anchor="middle" font-size="10.5" font-weight="700" fill="#FFFFFF">3</text>
+    <text x="824" y="40" font-size="11.5" font-weight="600" fill="#FFFFFF">Корзина</text>
+  </g>
+
+  <!-- 2nd White Category Navigation Bar Below -->
+  <rect x="0" y="72" width="900" height="40" fill="#FFFFFF"/>
+  <line x1="0" y1="112" x2="900" y2="112" stroke="#DCE1E7" stroke-width="1"/>
+  <g font-family="'Inter', -apple-system, sans-serif" font-size="11.5" font-weight="500" fill="#334155">
+    <text x="24" y="96" fill="#1E2C6C" font-weight="700">☰  Все категории</text>
+    <line x1="146" y1="82" x2="146" y2="102" stroke="#DCE1E7" stroke-width="1"/>
+    <text x="164" y="96">Аудио и звук</text>
+    <text x="262" y="96">Клавиатуры</text>
+    <text x="354" y="96">Зарядки GaN</text>
+    <text x="454" y="96">Веб-камеры 4K</text>
+    <text x="562" y="96">Мониторы</text>
+    <text x="644" y="96">Умный дом</text>
+    <text x="730" y="96">Кабели</text>
+    <rect x="804" y="81" width="72" height="22" rx="4" fill="#E0F2FE"/>
+    <text x="840" y="96" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0284C7">Акции %</text>
+  </g>
+
+  <!-- Wide Monochrome Headphone Hero Banner (y=126..324) -->
+  <g clip-path="url(#wh-hero-clip)">
+    <rect x="24" y="126" width="852" height="198" fill="url(#wh-hero-bg)"/>
+    <!-- Acoustic concentric rings behind headphones -->
+    <circle cx="702" cy="226" r="142" fill="none" stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="1"/>
+    <circle cx="702" cy="226" r="108" fill="none" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1"/>
+    <circle cx="702" cy="226" r="76" fill="none" stroke="#0284C7" stroke-opacity="0.22" stroke-width="1.5"/>
+
+    <!-- Left Hero Copy -->
+    <rect x="52" y="152" width="144" height="22" rx="4" fill="#0284C7" fill-opacity="0.22" stroke="#38BDF8" stroke-opacity="0.4"/>
+    <text x="124" y="167" text-anchor="middle" font-family="'Inter', sans-serif" font-size="9.5" font-weight="700" letter-spacing="1.2" fill="#7DD3FC">ФЛАГМАН АУДИО · 2026</text>
+    <text x="52" y="210" font-family="'Inter', -apple-system, sans-serif" font-size="30" font-weight="800" letter-spacing="-0.6" fill="#FFFFFF">Студийный звук ANC Pro</text>
+    <text x="52" y="236" font-family="'Inter', -apple-system, sans-serif" font-size="12.5" fill="#CBD5E1">LDAC Hi-Res  ·  Шумоподавление −48 дБ  ·  До 60 часов без подзарядки</text>
+
+    <!-- Primary CTA + Spec Price -->
+    <rect x="52" y="258" width="164" height="38" rx="4" fill="#0284C7"/>
+    <text x="134" y="281" text-anchor="middle" font-family="'Inter', sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">Выбрать наушники</text>
+    <text x="236" y="282" font-family="'Inter', sans-serif" font-size="18" font-weight="800" fill="#FFFFFF">18 990 ₽</text>
+    <text x="322" y="282" font-family="'Inter', sans-serif" font-size="12" fill="#94A3B8" text-decoration="line-through">21 990 ₽</text>
+
+    <!-- Right Monochrome Over-Ear Studio Headphones Artwork -->
+    <g transform="translate(612, 146)">
+      <!-- Headband arch -->
+      <path d="M22 96 C22 14, 158 14, 158 96" fill="none" stroke="#334155" stroke-width="18" stroke-linecap="round"/>
+      <path d="M22 96 C22 18, 158 18, 158 96" fill="none" stroke="#64748B" stroke-width="4" stroke-linecap="round" opacity="0.5"/>
+      <!-- Brushed metal arms -->
+      <rect x="18" y="88" width="10" height="34" rx="3" fill="url(#wh-metal)"/>
+      <rect x="152" y="88" width="10" height="34" rx="3" fill="url(#wh-metal)"/>
+      <!-- Left Earcup -->
+      <rect x="4" y="106" width="38" height="62" rx="18" fill="#1E293B" stroke="#64748B" stroke-width="1.5"/>
+      <rect x="34" y="110" width="16" height="54" rx="8" fill="#0F172A"/>
+      <circle cx="20" cy="137" r="10" fill="#334155" stroke="#94A3B8" stroke-width="1"/>
+      <!-- Right Earcup -->
+      <rect x="138" y="106" width="38" height="62" rx="18" fill="#1E293B" stroke="#64748B" stroke-width="1.5"/>
+      <rect x="130" y="110" width="16" height="54" rx="8" fill="#0F172A"/>
+      <circle cx="160" cy="137" r="10" fill="#334155" stroke="#94A3B8" stroke-width="1"/>
+    </g>
+  </g>
+
+  <!-- 3 Vibrant Promo Mosaic Cards Right Below (Coral, Cyan, Deep Indigo) -->
+  <!-- Card 1: Coral -->
+  <g>
+    <rect x="24" y="338" width="275" height="124" rx="8" fill="url(#wh-promo-coral)"/>
+    <text x="42" y="366" font-family="'Inter', sans-serif" font-size="10" font-weight="700" letter-spacing="1" fill="#FFE4E6">ПИТАНИЕ И ЗАРЯД</text>
+    <text x="42" y="390" font-family="'Inter', sans-serif" font-size="17" font-weight="800" fill="#FFFFFF">GaN 160 Вт</text>
+    <text x="42" y="408" font-family="'Inter', sans-serif" font-size="11" fill="#FFE4E6">4 порта USB-C PD 3.1</text>
+    <rect x="42" y="422" width="84" height="24" rx="4" fill="#FFFFFF"/>
+    <text x="84" y="438" text-anchor="middle" font-family="'Inter', sans-serif" font-size="10.5" font-weight="700" fill="#BE123C">От 4 990 ₽</text>
+    <!-- Vector GaN brick -->
+    <rect x="218" y="366" width="58" height="72" rx="8" fill="#FFFFFF" fill-opacity="0.92"/>
+    <rect x="232" y="380" width="30" height="8" rx="3" fill="#E11D48"/>
+    <rect x="232" y="394" width="30" height="8" rx="3" fill="#1E293B"/>
+    <rect x="232" y="408" width="30" height="8" rx="3" fill="#1E293B"/>
+  </g>
+
+  <!-- Card 2: Cyan -->
+  <g>
+    <rect x="313" y="338" width="275" height="124" rx="8" fill="url(#wh-promo-cyan)"/>
+    <text x="331" y="366" font-family="'Inter', sans-serif" font-size="10" font-weight="700" letter-spacing="1" fill="#E0F2FE">ПЕРИФЕРИЯ</text>
+    <text x="331" y="390" font-family="'Inter', sans-serif" font-size="17" font-weight="800" fill="#FFFFFF">Механика 75%</text>
+    <text x="331" y="408" font-family="'Inter', sans-serif" font-size="11" fill="#E0F2FE">Hot-Swap и тихие свитчи</text>
+    <rect x="331" y="422" width="86" height="24" rx="4" fill="#FFFFFF"/>
+    <text x="374" y="438" text-anchor="middle" font-family="'Inter', sans-serif" font-size="10.5" font-weight="700" fill="#0369A1">Скидка −20%</text>
+    <!-- Mini keyboard grid illustration -->
+    <rect x="492" y="376" width="82" height="52" rx="6" fill="#0F172A" fill-opacity="0.88"/>
+    <g fill="#E2E8F0">
+      <rect x="498" y="384" width="12" height="9" rx="1.5"/><rect x="513" y="384" width="12" height="9" rx="1.5"/><rect x="528" y="384" width="12" height="9" rx="1.5"/><rect x="543" y="384" width="12" height="9" rx="1.5"/><rect x="558" y="384" width="10" height="9" rx="1.5" fill="#38BDF8"/>
+      <rect x="498" y="397" width="16" height="9" rx="1.5"/><rect x="517" y="397" width="12" height="9" rx="1.5"/><rect x="532" y="397" width="12" height="9" rx="1.5"/><rect x="547" y="397" width="21" height="9" rx="1.5"/>
+      <rect x="498" y="410" width="14" height="9" rx="1.5"/><rect x="515" y="410" width="34" height="9" rx="1.5"/><rect x="552" y="410" width="16" height="9" rx="1.5"/>
+    </g>
+  </g>
+
+  <!-- Card 3: Deep Indigo -->
+  <g>
+    <rect x="602" y="338" width="274" height="124" rx="8" fill="url(#wh-promo-indigo)"/>
+    <text x="620" y="366" font-family="'Inter', sans-serif" font-size="10" font-weight="700" letter-spacing="1" fill="#C7D2FE">СТРИМ И ВИДЕО</text>
+    <text x="620" y="390" font-family="'Inter', sans-serif" font-size="17" font-weight="800" fill="#FFFFFF">Оптика 4K HDR</text>
+    <text x="620" y="408" font-family="'Inter', sans-serif" font-size="11" fill="#C7D2FE">Автофокус 60 кадров/с</text>
+    <rect x="620" y="422" width="84" height="24" rx="4" fill="#FFFFFF"/>
+    <text x="662" y="438" text-anchor="middle" font-family="'Inter', sans-serif" font-size="10.5" font-weight="700" fill="#1E2C6C">В наличии</text>
+    <!-- 4K Camera Lens Artwork -->
+    <circle cx="826" cy="400" r="32" fill="#0F172A" stroke="#6366F1" stroke-width="3"/>
+    <circle cx="826" cy="400" r="21" fill="#1E293B" stroke="#38BDF8" stroke-width="1.5"/>
+    <circle cx="826" cy="400" r="10" fill="#0284C7"/>
+    <circle cx="821" cy="395" r="3.5" fill="#FFFFFF" opacity="0.8"/>
+  </g>
+
+  <!-- 6 Circular Category Thumbnails -->
+  <text x="24" y="494" font-family="'Inter', -apple-system, sans-serif" font-size="14" font-weight="700" fill="#111827">Популярные категории</text>
+
+  <!-- Cat 1: Наушники -->
+  <g>
+    <circle cx="94" cy="544" r="34" fill="#FFFFFF" stroke="#DCE1E7" stroke-width="1"/>
+    <path d="M78 548 C78 528, 110 528, 110 548" fill="none" stroke="#1E2C6C" stroke-width="4"/>
+    <rect x="74" y="544" width="8" height="16" rx="4" fill="#1E2C6C"/>
+    <rect x="106" y="544" width="8" height="16" rx="4" fill="#1E2C6C"/>
+    <text x="94" y="596" text-anchor="middle" font-family="'Inter', sans-serif" font-size="11" font-weight="500" fill="#334155">Наушники</text>
+  </g>
+
+  <!-- Cat 2: Клавиатуры -->
+  <g>
+    <circle cx="236" cy="544" r="34" fill="#FFFFFF" stroke="#DCE1E7" stroke-width="1"/>
+    <rect x="214" y="534" width="44" height="22" rx="3" fill="#1E293B"/>
+    <rect x="218" y="538" width="7" height="5" rx="1" fill="#E2E8F0"/><rect x="227" y="538" width="7" height="5" rx="1" fill="#E2E8F0"/><rect x="236" y="538" width="7" height="5" rx="1" fill="#E2E8F0"/><rect x="245" y="538" width="9" height="5" rx="1" fill="#0284C7"/>
+    <rect x="222" y="546" width="28" height="5" rx="1" fill="#94A3B8"/>
+    <text x="236" y="596" text-anchor="middle" font-family="'Inter', sans-serif" font-size="11" font-weight="500" fill="#334155">Клавиатуры</text>
+  </g>
+
+  <!-- Cat 3: Мыши -->
+  <g>
+    <circle cx="378" cy="544" r="34" fill="#FFFFFF" stroke="#DCE1E7" stroke-width="1"/>
+    <rect x="366" y="526" width="24" height="36" rx="12" fill="#334155"/>
+    <line x1="378" y1="526" x2="378" y2="540" stroke="#FFFFFF" stroke-width="1"/>
+    <rect x="376.5" y="531" width="3" height="6" rx="1.5" fill="#0284C7"/>
+    <text x="378" y="596" text-anchor="middle" font-family="'Inter', sans-serif" font-size="11" font-weight="500" fill="#334155">Мыши</text>
+  </g>
+
+  <!-- Cat 4: Зарядки GaN -->
+  <g>
+    <circle cx="520" cy="544" r="34" fill="#FFFFFF" stroke="#DCE1E7" stroke-width="1"/>
+    <rect x="506" y="528" width="28" height="32" rx="5" fill="#1E2C6C"/>
+    <rect x="513" y="535" width="14" height="4" rx="2" fill="#38BDF8"/>
+    <rect x="513" y="543" width="14" height="4" rx="2" fill="#FFFFFF"/>
+    <text x="520" y="596" text-anchor="middle" font-family="'Inter', sans-serif" font-size="11" font-weight="500" fill="#334155">Зарядки GaN</text>
+  </g>
+
+  <!-- Cat 5: Веб-камеры -->
+  <g>
+    <circle cx="662" cy="544" r="34" fill="#FFFFFF" stroke="#DCE1E7" stroke-width="1"/>
+    <rect x="644" y="532" width="36" height="24" rx="5" fill="#1E293B"/>
+    <circle cx="662" cy="544" r="8" fill="#0284C7" stroke="#94A3B8" stroke-width="1.5"/>
+    <circle cx="662" cy="544" r="3" fill="#0F172A"/>
+    <text x="662" y="596" text-anchor="middle" font-family="'Inter', sans-serif" font-size="11" font-weight="500" fill="#334155">Веб-камеры</text>
+  </g>
+
+  <!-- Cat 6: Акустика -->
+  <g>
+    <circle cx="804" cy="544" r="34" fill="#FFFFFF" stroke="#DCE1E7" stroke-width="1"/>
+    <rect x="790" y="526" width="28" height="36" rx="7" fill="#334155"/>
+    <circle cx="804" cy="538" r="5" fill="#0F172A" stroke="#64748B" stroke-width="1"/>
+    <circle cx="804" cy="552" r="7" fill="#0F172A" stroke="#64748B" stroke-width="1"/>
+    <text x="804" y="596" text-anchor="middle" font-family="'Inter', sans-serif" font-size="11" font-weight="500" fill="#334155">Акустика</text>
+  </g>
+
+  <!-- 4-Column Dense 1px-Bordered White SKU Grid -->
+  <text x="24" y="636" font-family="'Inter', -apple-system, sans-serif" font-size="15" font-weight="700" fill="#111827">Хиты со склада в Москве</text>
+  <text x="876" y="636" text-anchor="end" font-family="'Inter', sans-serif" font-size="11.5" font-weight="600" fill="#0284C7">Смотреть все 480 →</text>
+
+  <!-- SKU Card 1 -->
+  <g>
+    <rect x="24" y="650" width="204" height="360" rx="6" fill="#FFFFFF" stroke="#DCE1E7" stroke-width="1"/>
+    <rect x="34" y="660" width="184" height="142" rx="4" fill="#F8FAFC"/>
+    <rect x="42" y="668" width="44" height="20" rx="3" fill="#E11D48"/>
+    <text x="64" y="681" text-anchor="middle" font-family="'Inter', sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">−15%</text>
+    <!-- Mini Headphones -->
+    <path d="M98 730 C98 692, 154 692, 154 730" fill="none" stroke="#1E293B" stroke-width="8" stroke-linecap="round"/>
+    <rect x="90" y="726" width="16" height="34" rx="8" fill="#0F172A"/>
+    <rect x="146" y="726" width="16" height="34" rx="8" fill="#0F172A"/>
+    <!-- SKU Meta -->
+    <text x="36" y="820" font-family="'Inter', sans-serif" font-size="9.5" font-weight="700" letter-spacing="0.8" fill="#64748B">SONICLAB</text>
+    <text x="36" y="838" font-family="'Inter', sans-serif" font-size="12.5" font-weight="700" fill="#111827">Наушники ANC Pro</text>
+    <text x="36" y="854" font-family="'Inter', sans-serif" font-size="12" fill="#334155">Wireless LDAC 60ч</text>
+    <!-- Stars & Rating -->
+    <text x="36" y="876" font-family="'Inter', sans-serif" font-size="11.5" fill="#F59E0B">★★★★★</text>
+    <text x="98" y="876" font-family="'Inter', sans-serif" font-size="10.5" fill="#64748B">4.9 (142)</text>
+    <!-- Green Stock Dot -->
+    <circle cx="40" cy="896" r="4" fill="#16A34A"/>
+    <text x="49" y="900" font-family="'Inter', sans-serif" font-size="10.5" font-weight="600" fill="#15803D">В наличии · 28 шт</text>
+    <!-- Price -->
+    <text x="36" y="934" font-family="'Inter', sans-serif" font-size="17" font-weight="800" fill="#111827">18 990 ₽</text>
+    <text x="122" y="934" font-family="'Inter', sans-serif" font-size="11.5" fill="#94A3B8" text-decoration="line-through">21 990 ₽</text>
+    <!-- Blue Add-to-Cart Button -->
+    <rect x="36" y="952" width="180" height="42" rx="4" fill="#1E2C6C"/>
+    <text x="126" y="977" text-anchor="middle" font-family="'Inter', sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">В корзину</text>
+  </g>
+
+  <!-- SKU Card 2 -->
+  <g>
+    <rect x="240" y="650" width="204" height="360" rx="6" fill="#FFFFFF" stroke="#DCE1E7" stroke-width="1"/>
+    <rect x="250" y="660" width="184" height="142" rx="4" fill="#F8FAFC"/>
+    <rect x="258" y="668" width="38" height="20" rx="3" fill="#0284C7"/>
+    <text x="277" y="681" text-anchor="middle" font-family="'Inter', sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">Хит</text>
+    <!-- Mini Mechanical Keyboard -->
+    <rect x="282" y="706" width="120" height="58" rx="6" fill="#1E293B"/>
+    <g fill="#E2E8F0">
+      <rect x="290" y="714" width="14" height="10" rx="2"/><rect x="307" y="714" width="14" height="10" rx="2"/><rect x="324" y="714" width="14" height="10" rx="2"/><rect x="341" y="714" width="14" height="10" rx="2"/><rect x="358" y="714" width="14" height="10" rx="2"/><rect x="375" y="714" width="19" height="10" rx="2" fill="#0284C7"/>
+      <rect x="290" y="728" width="20" height="10" rx="2"/><rect x="313" y="728" width="14" height="10" rx="2"/><rect x="330" y="728" width="14" height="10" rx="2"/><rect x="347" y="728" width="14" height="10" rx="2"/><rect x="364" y="728" width="30" height="10" rx="2"/>
+      <rect x="290" y="742" width="18" height="10" rx="2"/><rect x="311" y="742" width="52" height="10" rx="2"/><rect x="366" y="742" width="28" height="10" rx="2"/>
+    </g>
+    <text x="252" y="820" font-family="'Inter', sans-serif" font-size="9.5" font-weight="700" letter-spacing="0.8" fill="#64748B">KEYCRAFT</text>
+    <text x="252" y="838" font-family="'Inter', sans-serif" font-size="12.5" font-weight="700" fill="#111827">Клавиатура Aero 75%</text>
+    <text x="252" y="854" font-family="'Inter', sans-serif" font-size="12" fill="#334155">Hot-Swap RGB Silent</text>
+    <text x="252" y="876" font-family="'Inter', sans-serif" font-size="11.5" fill="#F59E0B">★★★★★</text>
+    <text x="314" y="876" font-family="'Inter', sans-serif" font-size="10.5" fill="#64748B">4.8 (96)</text>
+    <circle cx="256" cy="896" r="4" fill="#16A34A"/>
+    <text x="265" y="900" font-family="'Inter', sans-serif" font-size="10.5" font-weight="600" fill="#15803D">В наличии · 14 шт</text>
+    <text x="252" y="934" font-family="'Inter', sans-serif" font-size="17" font-weight="800" fill="#111827">12 490 ₽</text>
+    <rect x="252" y="952" width="180" height="42" rx="4" fill="#0284C7"/>
+    <text x="342" y="977" text-anchor="middle" font-family="'Inter', sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">В корзину</text>
+  </g>
+
+  <!-- SKU Card 3 -->
+  <g>
+    <rect x="456" y="650" width="204" height="360" rx="6" fill="#FFFFFF" stroke="#DCE1E7" stroke-width="1"/>
+    <rect x="466" y="660" width="184" height="142" rx="4" fill="#F8FAFC"/>
+    <rect x="474" y="668" width="58" height="20" rx="3" fill="#1E2C6C"/>
+    <text x="503" y="681" text-anchor="middle" font-family="'Inter', sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">Новинка</text>
+    <!-- Mini GaN Charger -->
+    <rect x="526" y="694" width="64" height="78" rx="8" fill="#1E293B"/>
+    <rect x="540" y="708" width="36" height="8" rx="3" fill="#0284C7"/>
+    <rect x="540" y="722" width="36" height="8" rx="3" fill="#475569"/>
+    <rect x="540" y="736" width="36" height="8" rx="3" fill="#475569"/>
+    <text x="558" y="762" text-anchor="middle" font-family="'Inter', sans-serif" font-size="9" font-weight="800" fill="#94A3B8">160W GaN</text>
+    <text x="468" y="820" font-family="'Inter', sans-serif" font-size="9.5" font-weight="700" letter-spacing="0.8" fill="#64748B">VOLTMAX</text>
+    <text x="468" y="838" font-family="'Inter', sans-serif" font-size="12.5" font-weight="700" fill="#111827">Зарядка GaN Ultra</text>
+    <text x="468" y="854" font-family="'Inter', sans-serif" font-size="12" fill="#334155">160 Вт · 4×USB-C PD</text>
+    <text x="468" y="876" font-family="'Inter', sans-serif" font-size="11.5" fill="#F59E0B">★★★★★</text>
+    <text x="530" y="876" font-family="'Inter', sans-serif" font-size="10.5" fill="#64748B">5.0 (64)</text>
+    <circle cx="472" cy="896" r="4" fill="#16A34A"/>
+    <text x="481" y="900" font-family="'Inter', sans-serif" font-size="10.5" font-weight="600" fill="#15803D">В наличии · 42 шт</text>
+    <text x="468" y="934" font-family="'Inter', sans-serif" font-size="17" font-weight="800" fill="#111827">5 990 ₽</text>
+    <text x="544" y="934" font-family="'Inter', sans-serif" font-size="11.5" fill="#94A3B8" text-decoration="line-through">6 990 ₽</text>
+    <rect x="468" y="952" width="180" height="42" rx="4" fill="#1E2C6C"/>
+    <text x="558" y="977" text-anchor="middle" font-family="'Inter', sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">В корзину</text>
+  </g>
+
+  <!-- SKU Card 4 -->
+  <g>
+    <rect x="672" y="650" width="204" height="360" rx="6" fill="#FFFFFF" stroke="#DCE1E7" stroke-width="1"/>
+    <rect x="682" y="660" width="184" height="142" rx="4" fill="#F8FAFC"/>
+    <rect x="690" y="668" width="44" height="20" rx="3" fill="#E11D48"/>
+    <text x="712" y="681" text-anchor="middle" font-family="'Inter', sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">−10%</text>
+    <!-- Mini 4K Webcam -->
+    <rect x="734" y="706" width="80" height="46" rx="8" fill="#1E293B"/>
+    <circle cx="774" cy="729" r="15" fill="#0F172A" stroke="#0284C7" stroke-width="2"/>
+    <circle cx="774" cy="729" r="6" fill="#0284C7"/>
+    <text x="684" y="820" font-family="'Inter', sans-serif" font-size="9.5" font-weight="700" letter-spacing="0.8" fill="#64748B">OPTIX</text>
+    <text x="684" y="838" font-family="'Inter', sans-serif" font-size="12.5" font-weight="700" fill="#111827">Веб-камера Vision</text>
+    <text x="684" y="854" font-family="'Inter', sans-serif" font-size="12" fill="#334155">4K HDR 60fps</text>
+    <text x="684" y="876" font-family="'Inter', sans-serif" font-size="11.5" fill="#F59E0B">★★★★☆</text>
+    <circle cx="688" cy="896" r="4" fill="#16A34A"/>
+    <text x="697" y="900" font-family="'Inter', sans-serif" font-size="10.5" font-weight="600" fill="#15803D">В наличии</text>
+  </g>
+
+  <!-- Compact Warehouse Trust Bar -->
+  <rect x="24" y="1026" width="670" height="68" rx="6" fill="#FFFFFF" stroke="#DCE1E7" stroke-width="1"/>
+  <g font-family="'Inter', sans-serif">
+    <circle cx="52" cy="1060" r="14" fill="#E0F2FE"/>
+    <text x="52" y="1064" text-anchor="middle" font-size="12" font-weight="800" fill="#0284C7">⚡</text>
+    <text x="76" y="1056" font-size="11.5" font-weight="700" fill="#111827">Отгрузка сегодня</text>
+    <text x="76" y="1071" font-size="10" fill="#64748B">При заказе до 16:00</text>
+
+    <circle cx="272" cy="1060" r="14" fill="#DCFCE7"/>
+    <text x="272" y="1064" text-anchor="middle" font-size="12" font-weight="800" fill="#16A34A">✓</text>
+    <text x="296" y="1056" font-size="11.5" font-weight="700" fill="#111827">Гарантия 12 мес.</text>
+    <text x="296" y="1071" font-size="10" fill="#64748B">Проверка серийников</text>
+
+    <circle cx="486" cy="1060" r="14" fill="#EEF2FF"/>
+    <text x="486" y="1064" text-anchor="middle" font-size="11" font-weight="800" fill="#1E2C6C">₽</text>
+    <text x="510" y="1056" font-size="11.5" font-weight="700" fill="#111827">СБП и B2B-счета</text>
+    <text x="510" y="1071" font-size="10" fill="#64748B">Чеки 54-ФЗ и УПД</text>
+  </g>
+
+  <!-- Floating Mobile Storefront Preview (Warehouse Responsive) -->
+  <g filter="url(#wh-phone-shadow)">
+    <rect x="710" y="772" width="170" height="328" rx="22" fill="#0F172A"/>
+    <rect x="713" y="775" width="164" height="322" rx="19" fill="none" stroke="#334155" stroke-width="1"/>
+  </g>
+  <g clip-path="url(#wh-phone-screen)">
+    <rect x="716" y="778" width="158" height="316" fill="#F3F5F6"/>
+    <!-- Mobile Navy Header + Search -->
+    <rect x="716" y="778" width="158" height="62" fill="#1E2C6C"/>
+    <rect x="774" y="783" width="42" height="6" rx="3" fill="#111A44"/>
+    <text x="726" y="803" font-family="'Inter', sans-serif" font-size="8.5" font-weight="800" fill="#FFFFFF">WAREHOUSE</text>
+    <rect x="844" y="793" width="20" height="14" rx="7" fill="#0284C7"/>
+    <text x="854" y="803" text-anchor="middle" font-family="'Inter', sans-serif" font-size="8" font-weight="700" fill="#FFFFFF">3</text>
+    <!-- Mobile Search Input + Cyan Button -->
+    <rect x="724" y="812" width="116" height="22" rx="3" fill="#FFFFFF"/>
+    <text x="731" y="826" font-family="'Inter', sans-serif" font-size="7.5" fill="#94A3B8">Поиск по каталогу...</text>
+    <rect x="838" y="812" width="28" height="22" rx="3" fill="#0284C7"/>
+    <circle cx="851" cy="822" r="3.5" fill="none" stroke="#FFFFFF" stroke-width="1.3"/>
+
+    <!-- Mobile Mini Promo Banner -->
+    <rect x="724" y="848" width="142" height="64" rx="5" fill="url(#wh-hero-bg)"/>
+    <text x="734" y="868" font-family="'Inter', sans-serif" font-size="9.5" font-weight="800" fill="#FFFFFF">ANC Pro Studio</text>
+    <text x="734" y="881" font-family="'Inter', sans-serif" font-size="7.5" fill="#94A3B8">LDAC · −48 дБ · 60 ч</text>
+    <rect x="734" y="889" width="56" height="15" rx="3" fill="#0284C7"/>
+    <text x="762" y="899" text-anchor="middle" font-family="'Inter', sans-serif" font-size="7" font-weight="700" fill="#FFFFFF">Каталог</text>
+
+    <!-- Mobile Dense Bordered SKU Card -->
+    <rect x="724" y="920" width="142" height="156" rx="5" fill="#FFFFFF" stroke="#DCE1E7" stroke-width="1"/>
+    <rect x="732" y="928" width="126" height="58" rx="3" fill="#F8FAFC"/>
+    <rect x="762" y="938" width="66" height="38" rx="4" fill="#1E293B"/>
+    <rect x="770" y="946" width="50" height="8" rx="2" fill="#0284C7"/>
+    <text x="732" y="1001" font-family="'Inter', sans-serif" font-size="8.5" font-weight="700" fill="#111827">Зарядка GaN 160W</text>
+    <text x="732" y="1014" font-family="'Inter', sans-serif" font-size="8" fill="#F59E0B">★★★★★ <tspan fill="#64748B">5.0</tspan></text>
+    <circle cx="735" cy="1026" r="2.8" fill="#16A34A"/>
+    <text x="742" y="1029" font-family="'Inter', sans-serif" font-size="7.5" font-weight="600" fill="#15803D">В наличии</text>
+    <text x="732" y="1046" font-family="'Inter', sans-serif" font-size="11" font-weight="800" fill="#111827">5 990 ₽</text>
+    <rect x="732" y="1052" width="126" height="19" rx="3" fill="#1E2C6C"/>
+    <text x="795" y="1064" text-anchor="middle" font-family="'Inter', sans-serif" font-size="7.5" font-weight="700" fill="#FFFFFF">В корзину</text>
+
+    <!-- Home indicator -->
+    <rect x="772" y="1085" width="46" height="3" rx="1.5" fill="#0F172A" opacity="0.22"/>
+  </g>
+</svg>

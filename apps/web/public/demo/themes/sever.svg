@@ -1,0 +1,293 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1120" width="900" height="1120" role="img" aria-label="Превью темы Dawn — чистый минимализм и сетка без рамок">
+  <defs>
+    <linearGradient id="dawn-left-hero" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#EEEAE3"/>
+      <stop offset="55%" stop-color="#E3DDD3"/>
+      <stop offset="100%" stop-color="#D5CEC2"/>
+    </linearGradient>
+    <linearGradient id="dawn-right-hero" x1="0" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#F6F6F5"/>
+      <stop offset="60%" stop-color="#ECECEB"/>
+      <stop offset="100%" stop-color="#DFDFDC"/>
+    </linearGradient>
+    <linearGradient id="dawn-bag-body" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4A3F38"/>
+      <stop offset="50%" stop-color="#332B26"/>
+      <stop offset="100%" stop-color="#221D19"/>
+    </linearGradient>
+    <linearGradient id="dawn-vase" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#D4D0C8"/>
+      <stop offset="35%" stop-color="#F5F3EE"/>
+      <stop offset="75%" stop-color="#E4E0D8"/>
+      <stop offset="100%" stop-color="#C9C4BA"/>
+    </linearGradient>
+    <linearGradient id="dawn-collage-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F2EFEA"/>
+      <stop offset="100%" stop-color="#E3DDD4"/>
+    </linearGradient>
+    <filter id="dawn-phone-shadow" x="-25%" y="-15%" width="150%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#121212" flood-opacity="0.22"/>
+    </filter>
+    <clipPath id="dawn-phone-screen">
+      <rect x="704" y="752" width="166" height="334" rx="18"/>
+    </clipPath>
+    <clipPath id="dawn-collage-clip">
+      <rect x="36" y="808" width="546" height="276"/>
+    </clipPath>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="900" height="1120" fill="#FFFFFF"/>
+
+  <!-- Thin Announcement Bar -->
+  <rect x="0" y="0" width="900" height="28" fill="#121212"/>
+  <text x="450" y="18" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10" font-weight="500" letter-spacing="1.8" fill="#FFFFFF">БЕСПЛАТНАЯ ДОСТАВКА ПО РФ ОТ 7 000 ₽  →</text>
+
+  <!-- Minimal Left-Aligned Single-Row Header -->
+  <rect x="0" y="28" width="900" height="58" fill="#FFFFFF"/>
+  <line x1="0" y1="86" x2="900" y2="86" stroke="#EAEAEA" stroke-width="1"/>
+  <text x="36" y="63" font-family="'Inter', -apple-system, BlinkMacSystemFont, sans-serif" font-size="19" font-weight="700" letter-spacing="4.2" fill="#121212">DAWN</text>
+
+  <g font-family="'Inter', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" fill="#5E5E5E">
+    <text x="148" y="62" fill="#121212" font-weight="500">Новинки</text>
+    <line x1="148" y1="67" x2="198" y2="67" stroke="#121212" stroke-width="1"/>
+    <text x="220" y="62">Одежда</text>
+    <text x="288" y="62">Сумки</text>
+    <text x="348" y="62">Дом и декор</text>
+    <text x="444" y="62">О бренде</text>
+  </g>
+
+  <!-- Minimal Header Icons -->
+  <g stroke="#121212" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Search -->
+    <circle cx="792" cy="56" r="5.8"/>
+    <line x1="796.5" y1="60.5" x2="800.5" y2="64.5"/>
+    <!-- Account -->
+    <circle cx="826" cy="53" r="3.2"/>
+    <path d="M819.5 64 C819.5 60 822 58.5 826 58.5 C830 58.5 832.5 60 832.5 64"/>
+    <!-- Bag -->
+    <rect x="851" y="53" width="12" height="11"/>
+    <path d="M854 53 V51 C854 49.2 855.3 48 857 48 C858.7 48 860 49.2 860 51 V53"/>
+  </g>
+
+  <!-- 50/50 Split Architectural Hero (y=86..478) -->
+  <!-- Left Half: Editorial Leather Object Composition -->
+  <rect x="0" y="86" width="450" height="392" fill="url(#dawn-left-hero)"/>
+  <!-- Architectural diagonal sunlight beam -->
+  <polygon points="0,86 240,86 410,478 110,478" fill="#FFFFFF" opacity="0.24"/>
+  <!-- Architectural stone shelf -->
+  <rect x="0" y="368" width="450" height="110" fill="#DCD5C9"/>
+  <line x1="0" y1="368" x2="450" y2="368" stroke="#CFC7BA" stroke-width="1"/>
+  <!-- Ground shadow under saddle bag -->
+  <ellipse cx="222" cy="378" rx="112" ry="16" fill="#2A2420" opacity="0.18"/>
+  <!-- Minimalist Structured Leather Bag -->
+  <g transform="translate(132, 168)">
+    <!-- Handle -->
+    <path d="M44 74 C44 12, 136 12, 136 74" fill="none" stroke="#2D2520" stroke-width="10" stroke-linecap="round"/>
+    <path d="M44 74 C44 16, 136 16, 136 74" fill="none" stroke="#5A4C43" stroke-width="2" stroke-linecap="round" opacity="0.5"/>
+    <!-- Main body -->
+    <path d="M12 72 L168 72 L180 202 C180 208 175 212 168 212 L12 212 C5 212 0 208 0 202 Z" fill="url(#dawn-bag-body)"/>
+    <!-- Front architectural flap -->
+    <path d="M12 72 L168 72 L162 146 C162 152 156 156 150 156 L30 156 C24 156 18 152 18 146 Z" fill="#3E342E"/>
+    <path d="M22 146 L158 146" stroke="#6E5D52" stroke-width="1" stroke-dasharray="3 3" opacity="0.65"/>
+    <!-- Subtle side highlight -->
+    <path d="M16 76 L8 202" stroke="#FFFFFF" stroke-width="1.2" opacity="0.15"/>
+    <!-- Minimal brass clasp -->
+    <rect x="82" y="138" width="16" height="24" fill="#C7AD82"/>
+    <rect x="85" y="141" width="10" height="18" fill="#332B26"/>
+    <rect x="88" y="148" width="4" height="8" fill="#D8C29B"/>
+  </g>
+
+  <!-- Right Half: Crisp Studio Plinth + Sculptural Ceramic Composition -->
+  <rect x="450" y="86" width="450" height="392" fill="url(#dawn-right-hero)"/>
+  <!-- Architectural wall shadow panel -->
+  <rect x="690" y="86" width="210" height="392" fill="#E3E3E0" opacity="0.55"/>
+  <!-- Minimalist white studio plinth -->
+  <rect x="556" y="330" width="236" height="148" fill="#F9F9F8"/>
+  <rect x="734" y="330" width="58" height="148" fill="#E6E6E3"/>
+  <line x1="556" y1="330" x2="792" y2="330" stroke="#DCDCD8" stroke-width="1"/>
+  <!-- Soft studio shadow on plinth -->
+  <ellipse cx="648" cy="330" rx="58" ry="8" fill="#121212" opacity="0.1"/>
+  <!-- Minimal dried architectural branch -->
+  <g stroke="#5E564E" stroke-width="1.8" fill="none" stroke-linecap="round">
+    <path d="M648 214 C644 176, 636 146, 616 116"/>
+    <path d="M642 182 C664 162, 682 148, 704 134"/>
+    <path d="M636 154 C622 144, 608 140, 594 138"/>
+    <circle cx="616" cy="116" r="2.2" fill="#5E564E"/>
+    <circle cx="704" cy="134" r="2.2" fill="#5E564E"/>
+    <circle cx="688" cy="144" r="1.8" fill="#5E564E"/>
+  </g>
+  <!-- Sculptural fluted ceramic vase -->
+  <path d="M622 210 L674 210 L686 244 C696 276 692 314 678 330 L618 330 C604 314 600 276 610 244 Z" fill="url(#dawn-vase)"/>
+  <g stroke="#CFCAC0" stroke-width="1" opacity="0.7">
+    <line x1="632" y1="214" x2="626" y2="328"/>
+    <line x1="648" y1="214" x2="648" y2="328"/>
+    <line x1="664" y1="214" x2="670" y2="328"/>
+  </g>
+  <!-- Small sculptural stone sphere beside vase -->
+  <circle cx="722" cy="312" r="18" fill="#D5D2CC"/>
+  <circle cx="716" cy="306" r="6" fill="#EFECE6" opacity="0.7"/>
+
+  <!-- Split Seam Hairline -->
+  <line x1="450" y1="86" x2="450" y2="478" stroke="#FFFFFF" stroke-width="2"/>
+
+  <!-- Centered Bottom Minimal Box + Sharp 0px Outline CTA -->
+  <rect x="272" y="328" width="356" height="126" fill="#FFFFFF" fill-opacity="0.95"/>
+  <text x="450" y="356" text-anchor="middle" font-family="'Inter', -apple-system, sans-serif" font-size="10" font-weight="500" letter-spacing="2.8" fill="#5E5E5E">КОЛЛЕКЦИЯ ОСЕНЬ — ЗИМА</text>
+  <text x="450" y="390" text-anchor="middle" font-family="'Inter', -apple-system, sans-serif" font-size="28" font-weight="500" letter-spacing="-0.6" fill="#121212">Чистая форма</text>
+  <!-- Sharp 0px Outline CTA -->
+  <rect x="364" y="406" width="172" height="34" fill="none" stroke="#121212" stroke-width="1.3"/>
+  <text x="450" y="427" text-anchor="middle" font-family="'Inter', -apple-system, sans-serif" font-size="11" font-weight="500" letter-spacing="1.6" fill="#121212">СМОТРЕТЬ ВСЁ</text>
+
+  <!-- 4 Borderless #F5F5F5 Square Product Tiles -->
+  <text x="36" y="518" font-family="'Inter', -apple-system, sans-serif" font-size="17" font-weight="500" letter-spacing="-0.3" fill="#121212">Избранное</text>
+  <text x="864" y="518" text-anchor="end" font-family="'Inter', -apple-system, sans-serif" font-size="11" fill="#5E5E5E" text-decoration="underline">Весь каталог</text>
+
+  <!-- Tile 1: Structured Tote -->
+  <g>
+    <rect x="36" y="534" width="196" height="196" fill="#F5F5F5"/>
+    <ellipse cx="134" cy="686" rx="46" ry="6" fill="#121212" opacity="0.08"/>
+    <path d="M112 596 C112 562, 156 562, 156 596" fill="none" stroke="#222222" stroke-width="4.5"/>
+    <polygon points="94,596 174,596 166,684 102,684" fill="#232323"/>
+    <line x1="102" y1="612" x2="166" y2="612" stroke="#3D3D3D" stroke-width="1"/>
+    <!-- Minimal bottom-left pill badge -->
+    <rect x="46" y="702" width="60" height="18" rx="9" fill="#FFFFFF"/>
+    <text x="76" y="714" text-anchor="middle" font-family="'Inter', -apple-system, sans-serif" font-size="9.5" font-weight="500" fill="#121212">Новинка</text>
+    <!-- Strictly 2 clean text lines below -->
+    <text x="36" y="750" font-family="'Inter', -apple-system, sans-serif" font-size="12" font-weight="500" fill="#121212">Тоут Nord Leather</text>
+    <text x="36" y="768" font-family="'Inter', -apple-system, sans-serif" font-size="12" fill="#5E5E5E">18 900 ₽</text>
+  </g>
+
+  <!-- Tile 2: Merino Knit Sweater -->
+  <g>
+    <rect x="247" y="534" width="196" height="196" fill="#F5F5F5"/>
+    <ellipse cx="345" cy="686" rx="52" ry="6" fill="#121212" opacity="0.07"/>
+    <!-- Minimalist sweater silhouette -->
+    <path d="M322 574 Q345 588 368 574 L398 594 L410 666 L386 670 L378 618 L378 684 L312 684 L312 618 L304 670 L280 666 L292 594 Z" fill="#D7CFC4"/>
+    <path d="M322 574 Q345 592 368 574" fill="none" stroke="#B7AEA2" stroke-width="4"/>
+    <line x1="312" y1="674" x2="378" y2="674" stroke="#C2B9AC" stroke-width="4"/>
+    <!-- Strictly 2 clean text lines -->
+    <text x="247" y="750" font-family="'Inter', -apple-system, sans-serif" font-size="12" font-weight="500" fill="#121212">Свитер из мериноса</text>
+    <text x="247" y="768" font-family="'Inter', -apple-system, sans-serif" font-size="12" fill="#5E5E5E">11 400 ₽</text>
+  </g>
+
+  <!-- Tile 3: Stoneware Pitcher -->
+  <g>
+    <rect x="458" y="534" width="196" height="196" fill="#F5F5F5"/>
+    <ellipse cx="554" cy="686" rx="40" ry="6" fill="#121212" opacity="0.08"/>
+    <path d="M578 602 C606 602, 608 656, 578 660" fill="none" stroke="#CCC6BC" stroke-width="7" stroke-linecap="round"/>
+    <path d="M532 586 L576 586 L584 684 L524 684 Z" fill="#DFDCD5"/>
+    <path d="M532 586 L552 586 L548 684 L524 684 Z" fill="#ECEAE5" opacity="0.7"/>
+    <!-- Minimal bottom-left pill badge -->
+    <rect x="468" y="702" width="42" height="18" rx="9" fill="#FFFFFF"/>
+    <text x="489" y="714" text-anchor="middle" font-family="'Inter', -apple-system, sans-serif" font-size="9.5" font-weight="500" fill="#121212">Хит</text>
+    <!-- Strictly 2 clean text lines -->
+    <text x="458" y="750" font-family="'Inter', -apple-system, sans-serif" font-size="12" font-weight="500" fill="#121212">Кувшин из шамота</text>
+    <text x="458" y="768" font-family="'Inter', -apple-system, sans-serif" font-size="12" fill="#5E5E5E">4 900 ₽</text>
+  </g>
+
+  <!-- Tile 4: Tailored Wool Coat -->
+  <g>
+    <rect x="669" y="534" width="195" height="196" fill="#F5F5F5"/>
+    <ellipse cx="766" cy="688" rx="44" ry="5" fill="#121212" opacity="0.08"/>
+    <path d="M746 572 L766 562 L786 572 L812 588 L820 676 L798 678 L792 620 L794 686 L738 686 L740 620 L734 678 L712 676 L720 588 Z" fill="#2F3032"/>
+    <polygon points="754,572 766,612 778,572" fill="#46484C"/>
+    <line x1="766" y1="612" x2="766" y2="686" stroke="#1E1F21" stroke-width="1.2"/>
+    <!-- Minimal dark sale pill badge -->
+    <rect x="679" y="702" width="46" height="18" rx="9" fill="#121212"/>
+    <text x="702" y="714" text-anchor="middle" font-family="'Inter', -apple-system, sans-serif" font-size="9.5" font-weight="500" fill="#FFFFFF">−15%</text>
+    <!-- Strictly 2 clean text lines -->
+    <text x="669" y="750" font-family="'Inter', -apple-system, sans-serif" font-size="12" font-weight="500" fill="#121212">Пальто прямого кроя</text>
+    <text x="669" y="768" font-family="'Inter', -apple-system, sans-serif" font-size="12" fill="#5E5E5E">29 500 ₽</text>
+  </g>
+
+  <!-- Asymmetric 2/3 + 1/3 Collection Collage at Bottom -->
+  <text x="36" y="798" font-family="'Inter', -apple-system, sans-serif" font-size="17" font-weight="500" letter-spacing="-0.3" fill="#121212">Коллекции</text>
+
+  <!-- Left 2/3 Architectural Studio Feature Tile -->
+  <g clip-path="url(#dawn-collage-clip)">
+    <rect x="36" y="808" width="546" height="276" fill="url(#dawn-collage-bg)"/>
+    <!-- Sunlight cast on gallery wall -->
+    <polygon points="150,808 420,808 320,1084 60,1084" fill="#FFFFFF" opacity="0.32"/>
+    <!-- Low architectural wooden bench -->
+    <rect x="92" y="962" width="380" height="18" fill="#8D765F"/>
+    <rect x="116" y="980" width="22" height="58" fill="#735F4B"/>
+    <rect x="426" y="980" width="22" height="58" fill="#735F4B"/>
+    <!-- Folded monochrome knitwear stack on bench -->
+    <rect x="148" y="944" width="108" height="18" rx="3" fill="#2A2A2A"/>
+    <rect x="156" y="928" width="94" height="16" rx="3" fill="#D5CEC3"/>
+    <rect x="164" y="914" width="78" height="14" rx="3" fill="#F8F7F4"/>
+    <!-- Architectural matte black dome lamp on bench -->
+    <rect x="370" y="946" width="44" height="16" fill="#202020"/>
+    <rect x="389" y="896" width="6" height="50" fill="#202020"/>
+    <path d="M352 902 C352 868, 432 868, 432 902 Z" fill="#181818"/>
+    <!-- Framed minimalist wall print -->
+    <rect x="218" y="830" width="96" height="70" fill="#FFFFFF" stroke="#CFC9BF" stroke-width="1"/>
+    <rect x="234" y="844" width="64" height="42" fill="#E5E0D7"/>
+    <circle cx="266" cy="865" r="14" fill="#2B2B2B"/>
+    <!-- Clean bottom caption strip -->
+    <rect x="36" y="1040" width="546" height="44" fill="#FFFFFF" fill-opacity="0.9"/>
+    <text x="54" y="1067" font-family="'Inter', -apple-system, sans-serif" font-size="13" font-weight="500" fill="#121212">Капсула гардероба  →</text>
+  </g>
+
+  <!-- Right 1/3 Split Collage Stack -->
+  <!-- Top 1/3 tile -->
+  <rect x="598" y="808" width="266" height="130" fill="#F2F2F0"/>
+  <!-- Minimal eyewear + leather cardholder -->
+  <rect x="626" y="842" width="56" height="36" fill="#262626"/>
+  <line x1="632" y1="854" x2="676" y2="854" stroke="#4D4D4D" stroke-width="1"/>
+  <text x="614" y="924" font-family="'Inter', -apple-system, sans-serif" font-size="12" font-weight="500" fill="#121212">Аксессуары  →</text>
+
+  <!-- Bottom 1/3 tile -->
+  <rect x="598" y="954" width="266" height="130" fill="#ECEAE6"/>
+  <ellipse cx="654" cy="1018" rx="34" ry="12" fill="#D6D2C9"/>
+  <rect x="634" y="982" width="40" height="36" rx="2" fill="#F6F5F2"/>
+  <text x="614" y="1070" font-family="'Inter', -apple-system, sans-serif" font-size="12" font-weight="500" fill="#121212">Дом и декор  →</text>
+
+  <!-- Floating Mobile Storefront Preview (Dawn Responsive) -->
+  <g filter="url(#dawn-phone-shadow)">
+    <rect x="698" y="746" width="178" height="346" rx="24" fill="#161616"/>
+    <rect x="701" y="749" width="172" height="340" rx="21" fill="none" stroke="#3A3A3A" stroke-width="1"/>
+  </g>
+  <g clip-path="url(#dawn-phone-screen)">
+    <rect x="704" y="752" width="166" height="334" fill="#FFFFFF"/>
+    <!-- Mobile Announcement -->
+    <rect x="704" y="752" width="166" height="24" fill="#121212"/>
+    <rect x="765" y="757" width="44" height="7" rx="3.5" fill="#2D2D2D"/>
+    <!-- Mobile Header -->
+    <rect x="704" y="776" width="166" height="30" fill="#FFFFFF"/>
+    <line x1="704" y1="806" x2="870" y2="806" stroke="#EAEAEA" stroke-width="1"/>
+    <g stroke="#121212" stroke-width="1.2">
+      <line x1="714" y1="788" x2="725" y2="788"/>
+      <line x1="714" y1="792" x2="725" y2="792"/>
+      <line x1="714" y1="796" x2="722" y2="796"/>
+    </g>
+    <text x="787" y="795" text-anchor="middle" font-family="'Inter', -apple-system, sans-serif" font-size="10" font-weight="700" letter-spacing="2.4" fill="#121212">DAWN</text>
+    <rect x="850" y="786" width="8" height="9" fill="none" stroke="#121212" stroke-width="1.2"/>
+
+    <!-- Mobile Architectural Hero -->
+    <rect x="704" y="806" width="83" height="122" fill="#E6E0D6"/>
+    <rect x="787" y="806" width="83" height="122" fill="#EFEFED"/>
+    <rect x="728" y="846" width="36" height="44" fill="#322B26"/>
+    <path d="M820 842 L836 842 L840 892 L816 892 Z" fill="#D9D5CC"/>
+    <!-- Mobile Minimal Box + 0px Outline CTA -->
+    <rect x="720" y="900" width="134" height="58" fill="#FFFFFF"/>
+    <text x="787" y="918" text-anchor="middle" font-family="'Inter', -apple-system, sans-serif" font-size="11" font-weight="500" fill="#121212">Чистая форма</text>
+    <rect x="747" y="927" width="80" height="20" fill="none" stroke="#121212" stroke-width="1"/>
+    <text x="787" y="940" text-anchor="middle" font-family="'Inter', -apple-system, sans-serif" font-size="7.5" font-weight="500" letter-spacing="1.2" fill="#121212">В КАТАЛОГ</text>
+
+    <!-- Mobile 2-Col Borderless Tiles -->
+    <rect x="714" y="970" width="70" height="70" fill="#F5F5F5"/>
+    <rect x="734" y="988" width="30" height="36" fill="#262626"/>
+    <text x="714" y="1051" font-family="'Inter', -apple-system, sans-serif" font-size="8" font-weight="500" fill="#121212">Тоут Nord</text>
+    <text x="714" y="1062" font-family="'Inter', -apple-system, sans-serif" font-size="7.5" fill="#5E5E5E">18 900 ₽</text>
+
+    <rect x="790" y="970" width="70" height="70" fill="#F5F5F5"/>
+    <rect x="808" y="988" width="34" height="36" fill="#D5CEC3"/>
+    <text x="790" y="1051" font-family="'Inter', -apple-system, sans-serif" font-size="8" font-weight="500" fill="#121212">Свитер меринос</text>
+    <text x="790" y="1062" font-family="'Inter', -apple-system, sans-serif" font-size="7.5" fill="#5E5E5E">11 400 ₽</text>
+
+    <!-- Home indicator -->
+    <rect x="762" y="1077" width="50" height="3.5" rx="1.75" fill="#121212" opacity="0.25"/>
+  </g>
+</svg>

@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" width="1440" height="900" role="img" aria-label="Атмосферная редакционная студия Prestige">
+  <defs>
+    <linearGradient id="ph-wall" x1="0" y1="0" x2="0.7" y2="1">
+      <stop offset="0%" stop-color="#12100E"/>
+      <stop offset="45%" stop-color="#241D17"/>
+      <stop offset="100%" stop-color="#100E0C"/>
+    </linearGradient>
+    <radialGradient id="ph-bronze-spot" cx="52%" cy="38%" r="48%">
+      <stop offset="0%" stop-color="#C8A575" stop-opacity="0.44"/>
+      <stop offset="42%" stop-color="#8C6B46" stop-opacity="0.22"/>
+      <stop offset="78%" stop-color="#3A2B1D" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#12100E" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="ph-right-rim" cx="78%" cy="56%" r="30%">
+      <stop offset="0%" stop-color="#D9BC91" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#12100E" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ph-floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1D1814"/>
+      <stop offset="45%" stop-color="#16120F"/>
+      <stop offset="100%" stop-color="#0D0B09"/>
+    </linearGradient>
+    <linearGradient id="ph-gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F0DCBA"/>
+      <stop offset="48%" stop-color="#C29D6B"/>
+      <stop offset="100%" stop-color="#7E5F38"/>
+    </linearGradient>
+    <linearGradient id="ph-coat-main" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0%" stop-color="#2E2620"/>
+      <stop offset="45%" stop-color="#1E1915"/>
+      <stop offset="100%" stop-color="#13100D"/>
+    </linearGradient>
+    <linearGradient id="ph-coat-pleat" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#15120F"/>
+      <stop offset="50%" stop-color="#382E25"/>
+      <stop offset="100%" stop-color="#181410"/>
+    </linearGradient>
+    <linearGradient id="ph-bag-leather" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4B2F26"/>
+      <stop offset="50%" stop-color="#321E18"/>
+      <stop offset="100%" stop-color="#1E120E"/>
+    </linearGradient>
+    <linearGradient id="ph-marble" x1="0" y1="0" x2="1" y2="0.8">
+      <stop offset="0%" stop-color="#362F29"/>
+      <stop offset="48%" stop-color="#29231E"/>
+      <stop offset="100%" stop-color="#1A1613"/>
+    </linearGradient>
+    <linearGradient id="ph-lightbeam" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E7CCA5" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#E7CCA5" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="ph-soft-blur" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+  </defs>
+
+  <!-- Deep Espresso Atelier Backdrop -->
+  <rect width="1440" height="900" fill="url(#ph-wall)"/>
+  <rect width="1440" height="900" fill="url(#ph-bronze-spot)"/>
+  <rect width="1440" height="900" fill="url(#ph-right-rim)"/>
+
+  <!-- Subtle Fluted Architectural Marble Columns & Atelier Archway -->
+  <g opacity="0.42">
+    <!-- Left fluted marble wall shadows -->
+    <rect x="0" y="0" width="94" height="670" fill="#0D0B0A"/>
+    <rect x="114" y="0" width="38" height="670" fill="#171310"/>
+    <rect x="172" y="0" width="22" height="670" fill="#0F0D0B"/>
+    <!-- Right fluted marble wall shadows -->
+    <rect x="1346" y="0" width="94" height="670" fill="#0D0B0A"/>
+    <rect x="1286" y="0" width="38" height="670" fill="#171310"/>
+    <rect x="1244" y="0" width="22" height="670" fill="#0F0D0B"/>
+  </g>
+
+  <!-- Architectural Recessed Gallery Arch -->
+  <path d="M320 672 V290 C320 82, 1120 82, 1120 290 V672" fill="none" stroke="#C8A575" stroke-opacity="0.18" stroke-width="1.5"/>
+  <path d="M366 672 V304 C366 130, 1074 130, 1074 304 V672" fill="#18130F" fill-opacity="0.32" stroke="#C8A575" stroke-opacity="0.11" stroke-width="1"/>
+
+  <!-- Diagonal Architectural Sunlight Beam -->
+  <polygon points="180,0 590,0 1160,900 540,900" fill="url(#ph-lightbeam)"/>
+
+  <!-- Honed Dark Stone Floor & Architectural Shadow Plane -->
+  <rect x="0" y="668" width="1440" height="232" fill="url(#ph-floor)"/>
+  <line x1="0" y1="668" x2="1440" y2="668" stroke="#9A7B56" stroke-opacity="0.2" stroke-width="1"/>
+  <!-- Architectural marble shadow cast diagonally across floor -->
+  <polygon points="0,668 410,668 180,900 0,900" fill="#090807" opacity="0.58"/>
+  <polygon points="940,668 1440,668 1440,900 1180,900" fill="#090807" opacity="0.48"/>
+  <!-- Soft floor bronze reflection -->
+  <ellipse cx="720" cy="712" rx="460" ry="52" fill="#9A7B56" opacity="0.09" filter="url(#ph-soft-blur)"/>
+
+  <!-- Left-Center Sculptural Pleated Couture Coat Silhouette -->
+  <g transform="translate(278, 128)">
+    <!-- Ground shadow -->
+    <ellipse cx="192" cy="634" rx="146" ry="22" fill="#050404" opacity="0.62" filter="url(#ph-soft-blur)"/>
+    <!-- Abstract minimalist mannequin / collar neck form -->
+    <path d="M168 38 C168 12, 216 12, 216 38 L224 88 L160 88 Z" fill="#2A221C"/>
+    <!-- Architectural tailored coat shoulders & sweeping pleated skirt -->
+    <path d="M64 118 C102 86, 150 78, 192 78 C234 78, 282 86, 320 118 L368 386 L316 394 L286 240 L334 626 C270 644, 114 644, 50 626 L98 240 L68 394 L16 386 Z" fill="url(#ph-coat-main)"/>
+    <!-- Vertical sculptural wool pleats -->
+    <path d="M116 314 L82 628 L128 632 L148 314 Z" fill="url(#ph-coat-pleat)" opacity="0.68"/>
+    <path d="M174 314 L164 635 L212 635 L206 314 Z" fill="url(#ph-coat-pleat)" opacity="0.72"/>
+    <path d="M236 314 L252 632 L298 628 L266 314 Z" fill="url(#ph-coat-pleat)" opacity="0.62"/>
+    <!-- Deep notched double-breasted lapels -->
+    <polygon points="134,88 192,248 166,80" fill="#3B3027"/>
+    <polygon points="250,88 192,248 218,80" fill="#4A3C31"/>
+    <line x1="192" y1="248" x2="192" y2="634" stroke="#0E0B09" stroke-width="2" opacity="0.65"/>
+    <!-- Warm bronze studio rim light along right shoulder & sleeve -->
+    <path d="M192 78 C238 78, 284 88, 320 118 L364 366" fill="none" stroke="#DFC096" stroke-width="2.4" opacity="0.52"/>
+    <path d="M250 88 L192 248" fill="none" stroke="#E8CCA4" stroke-width="1.4" opacity="0.38"/>
+    <!-- Cinched waist belt + antique gold buckle -->
+    <path d="M96 286 C158 298, 226 298, 288 286 L292 312 C228 324, 156 324, 92 312 Z" fill="#2A211B"/>
+    <rect x="176" y="286" width="32" height="30" fill="none" stroke="url(#ph-gold)" stroke-width="3"/>
+    <line x1="192" y1="286" x2="192" y2="316" stroke="url(#ph-gold)" stroke-width="2.2"/>
+    <!-- Subtle trailing belt sash -->
+    <path d="M208 312 L248 424 L222 432 L192 316 Z" fill="#251D17"/>
+  </g>
+
+  <!-- Right-Foreground Honed Marble Plinth & Structured Luxury Leather Handbag -->
+  <g transform="translate(944, 412)">
+    <!-- Architectural plinth floor shadow -->
+    <polygon points="26,340 288,340 374,408 82,408" fill="#060504" opacity="0.68" filter="url(#ph-soft-blur)"/>
+    <!-- Honed Dark Travertine Plinth -->
+    <rect x="24" y="196" width="260" height="148" fill="url(#ph-marble)"/>
+    <rect x="224" y="196" width="60" height="148" fill="#171310"/>
+    <!-- Marble subtle mineral veins -->
+    <path d="M24 236 C86 226, 134 252, 224 242" fill="none" stroke="#9A7B56" stroke-opacity="0.16" stroke-width="1.2"/>
+    <path d="M44 294 C112 280, 168 308, 224 292" fill="none" stroke="#E5CFAF" stroke-opacity="0.09" stroke-width="1"/>
+    <line x1="24" y1="196" x2="284" y2="196" stroke="#C8A575" stroke-opacity="0.34" stroke-width="1.2"/>
+
+    <!-- Contact shadow under bag on plinth -->
+    <ellipse cx="148" cy="196" rx="92" ry="11" fill="#080605" opacity="0.65"/>
+
+    <!-- Structured Luxury Calfskin Top-Handle Handbag -->
+    <g transform="translate(54, 0)">
+      <!-- Arched rolled leather top handle -->
+      <path d="M52 72 C52 6, 136 6, 136 72" fill="none" stroke="#281813" stroke-width="12" stroke-linecap="round"/>
+      <path d="M52 72 C52 10, 136 10, 136 72" fill="none" stroke="#7A5243" stroke-width="2.2" stroke-linecap="round" opacity="0.45"/>
+      <!-- Gold handle attachment rings -->
+      <rect x="46" y="64" width="12" height="14" rx="2" fill="url(#ph-gold)"/>
+      <rect x="130" y="64" width="12" height="14" rx="2" fill="url(#ph-gold)"/>
+      <!-- Main trapezoid structured calfskin body -->
+      <polygon points="18,70 170,70 186,196 2,196" fill="url(#ph-bag-leather)"/>
+      <!-- Subtle leather sheen on right bevel -->
+      <polygon points="154,70 170,70 186,196 164,196" fill="#170E0B" opacity="0.58"/>
+      <!-- Architectural front flap -->
+      <polygon points="18,70 170,70 162,138 26,138" fill="#462B23"/>
+      <path d="M26 138 L162 138" stroke="#7A5344" stroke-width="1.2" opacity="0.65"/>
+      <!-- Fine saddle stitching -->
+      <path d="M28 131 L160 131" stroke="#C8A575" stroke-opacity="0.32" stroke-width="1" stroke-dasharray="3 4"/>
+      <!-- Gleaming brushed-gold signature turnlock clasp -->
+      <rect x="78" y="122" width="32" height="28" rx="2" fill="url(#ph-gold)"/>
+      <rect x="85" y="131" width="18" height="10" rx="1" fill="#2A1914"/>
+      <rect x="89" y="134" width="10" height="4" rx="1" fill="#F2DFBE"/>
+      <!-- Specular highlight line -->
+      <line x1="22" y1="74" x2="8" y2="192" stroke="#E8CCA4" stroke-opacity="0.22" stroke-width="1.5"/>
+    </g>
+  </g>
+</svg>

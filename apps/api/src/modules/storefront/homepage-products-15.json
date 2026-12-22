@@ -1,0 +1,4257 @@
+{
+  "creative-demo": [
+    {
+      "handle": "canvas-atelier-overshirt",
+      "title": "Овершот Atelier из плотного канваса",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/creative/prod-canvas-overshirt.jpg",
+        "/images/bespoke/creative/panel-tops-model.jpg"
+      ]
+    },
+    {
+      "handle": "mechanics-overshirt",
+      "title": "Рабочий овершот Mechanic из твила",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/creative/prod-navy-mechanic-overshirt.jpg"
+      ]
+    },
+    {
+      "handle": "gallery-jacket",
+      "title": "Куртка Gallery прямого кроя",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/creative/prod-pine-gallery-alt.jpg",
+        "/images/bespoke/creative/prod-pine-gallery-jacket.jpg"
+      ]
+    },
+    {
+      "handle": "utility-baseball-jacket",
+      "title": "Куртка-бейсболка Utility без воротника",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/creative/prod-slate-baseball-jacket.jpg"
+      ]
+    },
+    {
+      "handle": "poplin-liner-jacket",
+      "title": "Стёганый лайнер из чёрного поплина",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/creative/prod-black-poplin-liner.jpg"
+      ]
+    },
+    {
+      "handle": "chambray-atelier-overshirt",
+      "title": "Овершот Atelier из шамбре индиго",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/creative/prod-chambray-atelier.jpg"
+      ]
+    },
+    {
+      "handle": "twill-artists-jacket",
+      "title": "Куртка художника из органического твила",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/creative/prod-twill-artist-jacket.jpg"
+      ]
+    },
+    {
+      "handle": "oregon-stripe-atelier-overshirt",
+      "title": "Полосатый овершот Oregon Atelier",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/creative/prod-oregon-stripe-overshirt.jpg"
+      ]
+    },
+    {
+      "handle": "corduroy-gallery-jacket",
+      "title": "Вельветовая куртка Gallery",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/creative/prod-forest-corduroy-jacket.jpg"
+      ]
+    },
+    {
+      "handle": "jumbo-cord-atelier-overshirt",
+      "title": "Овершот из крупного вельвета",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/creative/prod-avocado-jumbo-cord.jpg"
+      ]
+    },
+    {
+      "handle": "soft-check-atelier-overshirt",
+      "title": "Фланелевый овершот в мягкую клетку",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/creative/prod-soft-check-overshirt.jpg"
+      ]
+    },
+    {
+      "handle": "lightweight-check-atelier-overshirt",
+      "title": "Лёгкий клетчатый овершот терракота",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/creative/prod-terracotta-check-overshirt.jpg"
+      ]
+    },
+    {
+      "handle": "indigo-denim-studio-overshirt",
+      "title": "Джинсовый овершот Studio селвидж",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/creative/prod-indigo-denim-overshirt.jpg"
+      ]
+    },
+    {
+      "handle": "chambray-liner-jacket",
+      "title": "Стёганая куртка-лайнер из шамбре",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/creative/prod-chambray-liner.jpg"
+      ]
+    },
+    {
+      "handle": "travel-jacket",
+      "title": "Техническая дорожная куртка",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/creative/prod-navy-travel-jacket.jpg"
+      ]
+    },
+    {
+      "handle": "oregon-utility-baseball-overshirt",
+      "title": "Шерстяной овершот-бейсболка Oregon",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/creative/prod-oregon-baseball.jpg"
+      ]
+    },
+    {
+      "handle": "stack-fleece-jacket",
+      "title": "Флисовая куртка Stack высокого ворса",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/creative/prod-navy-stack-fleece.jpg"
+      ]
+    },
+    {
+      "handle": "pyramid-fleece-jacket",
+      "title": "Фактурная флисовая куртка Pyramid",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/creative/prod-pyramid-fleece.jpg"
+      ]
+    },
+    {
+      "handle": "cord-liner-jacket",
+      "title": "Вельветовый лайнер горчичного оттенка",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/creative/prod-dijon-cord-liner.jpg"
+      ]
+    },
+    {
+      "handle": "lightweight-sweatshirt",
+      "title": "Лёгкий свитшот из органического хлопка",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/creative/prod-smoke-sweatshirt.jpg"
+      ]
+    },
+    {
+      "handle": "twill-casual-blazer",
+      "title": "Неструктурированный блейзер из твила",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/creative/prod-navy-casual-blazer.jpg"
+      ]
+    },
+    {
+      "handle": "essential-sweatshirt-mew",
+      "title": "Плотный органический свитшот экрю",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/creative/prod-coconut-sweatshirt.jpg"
+      ]
+    },
+    {
+      "handle": "twill-double-pleated-trouser",
+      "title": "Твиловые брюки с двумя защипами",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/creative/prod-navy-pleated-pant.jpg"
+      ]
+    },
+    {
+      "handle": "triple-twists-pack-004",
+      "title": "Набор из 3 пар фактурных носков",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/creative/prod-triple-twist-socks.jpg"
+      ]
+    },
+    {
+      "handle": "chambray-kyoto-shirt",
+      "title": "Рубашка Kyoto с воротником-стойкой",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/creative/prod-chambray-kyoto-shirt.jpg"
+      ]
+    },
+    {
+      "handle": "indigo-dyed-drawstring-trouser",
+      "title": "Брюки индиго на кулиске",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/creative/prod-indigo-drawstring-pant.jpg"
+      ]
+    },
+    {
+      "handle": "twill-double-pleated-trouser-1",
+      "title": "Оливковые брюки с двумя защипами",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/creative/prod-olive-pleated-pant.jpg"
+      ]
+    },
+    {
+      "handle": "cord-double-pleated-trouser",
+      "title": "Вельветовые брюки с двумя защипами",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/creative/prod-cord-pleated-trouser.jpg",
+        "/images/bespoke/creative/panel-bottoms-model.jpg"
+      ]
+    },
+    {
+      "handle": "twill-draw-short",
+      "title": "Твиловые шорты на кулиске",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/creative/prod-navy-draw-short.jpg"
+      ]
+    }
+  ],
+  "camellia-demo": [
+    {
+      "handle": "barrier-luxe-cream",
+      "title": "Барьерный крем-люкс",
+      "priceKopecks": 3010000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/camellia/prod-barrier-luxe.jpg",
+        "/images/bespoke/camellia/cutout-step2-barrier.png",
+        "/images/bespoke/camellia/prod-silk-veil.jpg"
+      ]
+    },
+    {
+      "handle": "cloud-hydration-cream",
+      "title": "Облачный увлажняющий крем",
+      "priceKopecks": 2350000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/camellia/prod-cloud-hydration.jpg",
+        "/images/bespoke/camellia/prod-barrier-luxe.jpg",
+        "/images/bespoke/camellia/prod-velvet-recovery.jpg"
+      ]
+    },
+    {
+      "handle": "daily-balance-cleanser",
+      "title": "Гель для ежедневного баланса",
+      "priceKopecks": 2810000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/camellia/prod-daily-balance.jpg",
+        "/images/bespoke/camellia/prod-cloud-hydration.jpg",
+        "/images/bespoke/camellia/cutout-step1-cleanse.png",
+        "/images/bespoke/camellia/prod-rose-cleanser.jpg"
+      ]
+    },
+    {
+      "handle": "daily-radiance-cream",
+      "title": "Дневной крем для сияния",
+      "priceKopecks": 3280000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/camellia/prod-daily-radiance-cream.jpg",
+        "/images/bespoke/camellia/prod-daily-balance.jpg",
+        "/images/bespoke/camellia/prod-velvet-milk.jpg"
+      ]
+    },
+    {
+      "handle": "balancing-hydration-toner",
+      "title": "Балансирующий увлажняющий тоник",
+      "priceKopecks": 3010000,
+      "compareAtPriceKopecks": 3670000,
+      "images": [
+        "/images/bespoke/camellia/prod-balancing-toner.jpg"
+      ]
+    },
+    {
+      "handle": "daily-radiance-elixir",
+      "title": "Эликсир ежедневного сияния",
+      "priceKopecks": 1130000,
+      "compareAtPriceKopecks": 1410000,
+      "images": [
+        "/images/bespoke/camellia/prod-radiance-elixir.jpg",
+        "/images/bespoke/camellia/concern-dry.jpg",
+        "/images/bespoke/camellia/blog-2-peach.jpg"
+      ]
+    },
+    {
+      "handle": "peptide-lift-serum",
+      "title": "Пептидная лифтинг-сыворотка",
+      "priceKopecks": 1870000,
+      "compareAtPriceKopecks": 2060000,
+      "images": [
+        "/images/bespoke/camellia/prod-peptide-serum.jpg",
+        "/images/bespoke/camellia/concern-oily.jpg",
+        "/images/bespoke/camellia/blog-3-matcha.jpg"
+      ]
+    },
+    {
+      "handle": "lumiere-glow-serum",
+      "title": "Сыворотка для сияния Lumière",
+      "priceKopecks": 2070000,
+      "compareAtPriceKopecks": 2350000,
+      "images": [
+        "/images/bespoke/camellia/prod-lumiere-serum.jpg",
+        "/images/bespoke/camellia/concern-sensitive.jpg",
+        "/images/bespoke/camellia/blog-1-rockies.jpg"
+      ]
+    },
+    {
+      "handle": "hydra-silk-serum",
+      "title": "Шелковая гидро-сыворотка",
+      "priceKopecks": 1870000,
+      "compareAtPriceKopecks": 2150000,
+      "images": [
+        "/images/bespoke/camellia/prod-hydra-silk-serum.jpg",
+        "/images/bespoke/camellia/concern-acne.jpg"
+      ]
+    },
+    {
+      "handle": "velvet-renewal-serum",
+      "title": "Ночная обновляющая сыворотка",
+      "priceKopecks": 1690000,
+      "compareAtPriceKopecks": 2070000,
+      "images": [
+        "/images/bespoke/camellia/prod-velvet-renewal-serum.jpg",
+        "/images/bespoke/camellia/concern-dull.jpg"
+      ]
+    },
+    {
+      "handle": "radiance-elixir",
+      "title": "Эликсир сияния",
+      "priceKopecks": 1130000,
+      "compareAtPriceKopecks": 1410000,
+      "images": [
+        "/images/bespoke/camellia/story-1-lab.jpg",
+        "/images/bespoke/camellia/story-2-clinical.jpg",
+        "/images/bespoke/camellia/prod-radiance-elixir.jpg",
+        "/images/bespoke/camellia/story-3-breakthrough.jpg",
+        "/images/bespoke/camellia/cutout-step3-elixir.png"
+      ]
+    },
+    {
+      "handle": "gentle-foam-cleanser",
+      "title": "Нежная очищающая пенка",
+      "priceKopecks": 2340000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/camellia/prod-gentle-foam.jpg",
+        "/images/bespoke/camellia/prod-daily-balance.jpg"
+      ]
+    },
+    {
+      "handle": "silk-veil-moisturizer",
+      "title": "Увлажняющий флюид «Шелковая вуаль»",
+      "priceKopecks": 3280000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/camellia/prod-silk-veil.jpg",
+        "/images/bespoke/camellia/bundle-lifestyle.jpg",
+        "/images/bespoke/camellia/cutout-step4-silk.png",
+        "/images/bespoke/camellia/prod-cloud-hydration.jpg"
+      ]
+    },
+    {
+      "handle": "depuffing-eye-cream-copy",
+      "title": "Ночной крем «Защита и совершенство»",
+      "priceKopecks": 10330000,
+      "compareAtPriceKopecks": 11270000,
+      "images": [
+        "/images/bespoke/camellia/story-2-clinical.jpg"
+      ]
+    },
+    {
+      "handle": "depuffing-eye-cream",
+      "title": "Противоотечный крем для век",
+      "priceKopecks": 10330000,
+      "compareAtPriceKopecks": 11270000,
+      "images": [
+        "/images/bespoke/camellia/prod-depuff-eye.jpg"
+      ]
+    },
+    {
+      "handle": "cooling-eye-gel",
+      "title": "Охлаждающий роллер-гель для глаз",
+      "priceKopecks": 7510000,
+      "compareAtPriceKopecks": 9390000,
+      "images": [
+        "/images/bespoke/camellia/prod-depuff-eye.jpg",
+        "/images/bespoke/camellia/prod-cooling-eye-gel.jpg"
+      ]
+    },
+    {
+      "handle": "under-eye-recovery-cream",
+      "title": "Восстанавливающий крем вокруг глаз",
+      "priceKopecks": 5630000,
+      "compareAtPriceKopecks": 7510000,
+      "images": [
+        "/images/bespoke/camellia/prod-cooling-eye-gel.jpg",
+        "/images/bespoke/camellia/prod-undereye-recovery.jpg"
+      ]
+    },
+    {
+      "handle": "firming-eye-cream",
+      "title": "Укрепляющая сыворотка для контура глаз",
+      "priceKopecks": 8450000,
+      "compareAtPriceKopecks": 10330000,
+      "images": [
+        "/images/bespoke/camellia/prod-undereye-recovery.jpg",
+        "/images/bespoke/camellia/prod-firming-eye.jpg"
+      ]
+    },
+    {
+      "handle": "rose-cream-cleanser",
+      "title": "Крем для умывания с экстрактом розы",
+      "priceKopecks": 1870000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/camellia/prod-firming-eye.jpg",
+        "/images/bespoke/camellia/prod-rose-cleanser.jpg"
+      ]
+    },
+    {
+      "handle": "pure-cloud-cleanser",
+      "title": "Воздушный крем-мусс для умывания",
+      "priceKopecks": 1130000,
+      "compareAtPriceKopecks": 1410000,
+      "images": [
+        "/images/bespoke/camellia/prod-gentle-foam.jpg",
+        "/images/bespoke/camellia/prod-pure-cloud-cleanser.jpg"
+      ]
+    },
+    {
+      "handle": "velvet-milk-cleanser",
+      "title": "Бархатное очищающее молочко",
+      "priceKopecks": 2340000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/camellia/prod-pure-cloud-cleanser.jpg",
+        "/images/bespoke/camellia/prod-velvet-milk.jpg"
+      ]
+    },
+    {
+      "handle": "velvet-recovery-cream",
+      "title": "Бархатный восстанавливающий крем",
+      "priceKopecks": 3750000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/camellia/prod-daily-radiance-cream.jpg",
+        "/images/bespoke/camellia/prod-velvet-recovery.jpg",
+        "/images/bespoke/camellia/story-2-clinical.jpg",
+        "/images/bespoke/camellia/story-bg-wide.jpg",
+        "/images/bespoke/camellia/story-3-breakthrough.jpg",
+        "/images/bespoke/camellia/story-4-duo.jpg"
+      ]
+    }
+  ],
+  "bass-demo": [
+    {
+      "handle": "bass-one",
+      "title": "Bass One",
+      "priceKopecks": 3280000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/bass/hero-2-turntable.jpg",
+        "/images/bespoke/bass/prod-bass-one-carbon.jpg",
+        "/images/bespoke/bass/prod-bass-deck.jpg",
+        "/images/bespoke/bass/prod-bass-one-bone.jpg",
+        "/images/bespoke/bass/ed-lineup.jpg"
+      ]
+    },
+    {
+      "handle": "bass-shelf",
+      "title": "Bass Shelf",
+      "priceKopecks": 5160000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/bass/hero-2-turntable.jpg",
+        "/images/bespoke/bass/prod-bass-go.jpg",
+        "/images/bespoke/bass/prod-bass-shelf.jpg",
+        "/images/bespoke/bass/prod-bass-room.jpg"
+      ]
+    },
+    {
+      "handle": "bass-deck",
+      "title": "Bass Deck",
+      "priceKopecks": 4030000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/bass/hero-2-turntable.jpg",
+        "/images/bespoke/bass/hero-3-outdoor.jpg",
+        "/images/bespoke/bass/prod-bass-bar.jpg",
+        "/images/bespoke/bass/prod-bass-deck.jpg",
+        "/images/bespoke/bass/prod-bass-shelf.jpg",
+        "/images/bespoke/bass/prod-bass-room.jpg"
+      ]
+    },
+    {
+      "handle": "bass-go",
+      "title": "Bass Go",
+      "priceKopecks": 1210000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/bass/hero-3-outdoor.jpg",
+        "/images/bespoke/bass/hero-1-sound-weight.jpg",
+        "/images/bespoke/bass/hero-2-turntable.jpg",
+        "/images/bespoke/bass/prod-bass-buds.jpg",
+        "/images/bespoke/bass/prod-bass-go.jpg",
+        "/images/bespoke/bass/prod-bass-buds-sport.jpg"
+      ]
+    },
+    {
+      "handle": "bass-sub",
+      "title": "Bass Sub",
+      "priceKopecks": 3750000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/bass/ed-film.jpg",
+        "/images/bespoke/bass/prod-bass-sub.jpg"
+      ]
+    },
+    {
+      "handle": "bass-buds",
+      "title": "Bass Buds",
+      "priceKopecks": 1680000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/bass/prod-bass-one-carbon.jpg",
+        "/images/bespoke/bass/prod-bass-buds.jpg"
+      ]
+    },
+    {
+      "handle": "bass-bar",
+      "title": "Bass Bar",
+      "priceKopecks": 4220000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/bass/prod-bass-shelf.jpg",
+        "/images/bespoke/bass/prod-bass-bar.jpg"
+      ]
+    },
+    {
+      "handle": "bass-buds-sport",
+      "title": "Bass Buds Sport",
+      "priceKopecks": 1400000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/bass/prod-bass-buds.jpg",
+        "/images/bespoke/bass/prod-bass-buds-sport.jpg"
+      ]
+    },
+    {
+      "handle": "bass-room",
+      "title": "Bass Room",
+      "priceKopecks": 2810000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/bass/prod-bass-go.jpg",
+        "/images/bespoke/bass/prod-bass-room.jpg",
+        "/images/bespoke/bass/prod-bass-amp.jpg"
+      ]
+    },
+    {
+      "handle": "bass-amp",
+      "title": "Bass Amp",
+      "priceKopecks": 2340000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/bass/prod-bass-deck.jpg",
+        "/images/bespoke/bass/prod-bass-amp.jpg"
+      ]
+    },
+    {
+      "handle": "bass-stand",
+      "title": "Подставка Bass Stand",
+      "priceKopecks": 542000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/bass/hero-3-outdoor.jpg"
+      ]
+    },
+    {
+      "handle": "bass-case",
+      "title": "Чехол Bass Case",
+      "priceKopecks": 358000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/bass/hero-3-outdoor.jpg"
+      ]
+    },
+    {
+      "handle": "bass-cable",
+      "title": "Аудиокабель Bass Cable",
+      "priceKopecks": 267000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/bass/hero-3-outdoor.jpg"
+      ]
+    },
+    {
+      "handle": "bass-one-studio",
+      "title": "Bass One Studio",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/bass/hero-3-outdoor.jpg"
+      ]
+    }
+  ],
+  "nuxio-demo": [
+    {
+      "handle": "bellagio-3-seater-sofa-sofas",
+      "title": "Трёхместный диван Bellagio 3",
+      "priceKopecks": 13430000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/nuxio/prod_bellagio_3_seater_sofa_sofas_c359ee.jpg",
+        "/images/bespoke/nuxio/prod_fusion_armchair_chairs_914647.jpg",
+        "/images/bespoke/nuxio/prod_bergamo_3_seater_sofa_sofas_4e2bb8.jpg",
+        "/images/bespoke/nuxio/prod_amsterdam_sofa_sofas_de98fc.jpg",
+        "/images/bespoke/nuxio/prod_bolzano_2_5_seater_brown_lazio_bbf92e.jpg"
+      ]
+    },
+    {
+      "handle": "bolzano-armchair-chairs",
+      "title": "Кресло Bolzano",
+      "priceKopecks": 7040000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/nuxio/prod_bellagio_3_seater_sofa_sofas_c359ee.jpg",
+        "/images/bespoke/nuxio/prod_bolzano_armchair_chairs_cfae7e.jpg",
+        "/images/bespoke/nuxio/prod_billund_round_dining_table_tab_329346.jpg"
+      ]
+    },
+    {
+      "handle": "bolzano-armchair-with-swivel-function-chairs",
+      "title": "Поворотное кресло Bolzano",
+      "priceKopecks": 8450000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/nuxio/prod_bolzano_armchair_chairs_cfae7e.jpg",
+        "/images/bespoke/nuxio/prod_bolzano_armchair_with_swivel_f_751b02.jpg"
+      ]
+    },
+    {
+      "handle": "charlotte-armchair-chairs",
+      "title": "Подробнее",
+      "priceKopecks": 10330000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/nuxio/prod_bolzano_armchair_with_swivel_f_751b02.jpg",
+        "/images/bespoke/nuxio/prod_charlotte_armchair_chairs_774938.jpg",
+        "/images/bespoke/nuxio/prod_bolzano_armchair_chairs_cfae7e.jpg"
+      ]
+    },
+    {
+      "handle": "bolzano-chaise-longue-sofa-left-sofas",
+      "title": "Диван с оттоманкой Bolzano",
+      "priceKopecks": 12680000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/nuxio/prod_charlotte_armchair_chairs_774938.jpg",
+        "/images/bespoke/nuxio/prod_bolzano_chaise_longue_sofa_lef_95a5e4.jpg"
+      ]
+    },
+    {
+      "handle": "luna-metal-dish-accessories",
+      "title": "По умолчанию",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/nuxio/slot_2_product_billund_round_dini.jpg"
+      ]
+    },
+    {
+      "handle": "billund-round-dining-table-tables-2",
+      "title": "Круглый обеденный стол Billund",
+      "priceKopecks": 12400000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/nuxio/prod_augusta_extendable_dining_tabl_b1d8e0.jpg",
+        "/images/bespoke/nuxio/prod_billund_round_dining_table_tab_329346.jpg",
+        "/images/bespoke/nuxio/prod_bolzano_2_5_seater_brown_lazio_bbf92e.jpg"
+      ]
+    },
+    {
+      "handle": "bolzano-2-5-seater-mustard-tomelilla",
+      "title": "Диван 2,5-местный Bolzano — горчичный Tomelilla",
+      "priceKopecks": 3060000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/nuxio/prod_adelaide_armchair_chairs_e0861e.jpg",
+        "/images/bespoke/nuxio/prod_bolzano_2_5_seater_mustard_tom_88c1aa.jpg",
+        "/images/bespoke/nuxio/prod_bolzano_2_5_seater_white_tusca_99a12e.jpg",
+        "/images/bespoke/nuxio/slot_2_product_billund_round_dini.jpg"
+      ]
+    },
+    {
+      "handle": "cancun-seat-and-back-cushion-for-lounge-sofa-outdoor",
+      "title": "Самовывоз",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/nuxio/slot_2_product_billund_round_dini.jpg"
+      ]
+    },
+    {
+      "handle": "gift-card",
+      "title": "Подарочный сертификат",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/nuxio/slot_2_product_billund_round_dini.jpg"
+      ]
+    },
+    {
+      "handle": "cord-cushion-accessories",
+      "title": "На заказ",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/nuxio/slot_2_product_billund_round_dini.jpg"
+      ]
+    },
+    {
+      "handle": "modena-25-seater-sofa-sofas",
+      "title": "Крупный план",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/nuxio/slot_2_product_billund_round_dini.jpg"
+      ]
+    },
+    {
+      "handle": "cancun-coffee-table-outdoor",
+      "title": "Журнальный столик Cancun",
+      "priceKopecks": 4500000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/nuxio/prod_bornholm_dining_table_tables_2_67c87f.jpg",
+        "/images/bespoke/nuxio/prod_bolzano_3_seater_sofas_4091ff.jpg"
+      ]
+    },
+    {
+      "handle": "adelaide-armchair-chairs",
+      "title": "Кресло Adelaide",
+      "priceKopecks": 10330000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/nuxio/prod_adelaide_armchair_chairs_e0861e.jpg",
+        "/images/bespoke/nuxio/prod_fusion_armchair_chairs_914647.jpg",
+        "/images/bespoke/nuxio/prod_amsterdam_25_seating_module_ar_9c91d3.jpg",
+        "/images/bespoke/nuxio/prod_adelaide_dining_chair_with_swi_0b69ce.jpg"
+      ]
+    },
+    {
+      "handle": "adelaide-barstool-chairs",
+      "title": "Барный стул Adelaide",
+      "priceKopecks": 2150000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/nuxio/prod_adelaide_armchair_chairs_e0861e.jpg",
+        "/images/bespoke/nuxio/prod_adelaide_barstool_chairs_6f8284.jpg"
+      ]
+    },
+    {
+      "handle": "adelaide-footstool-chairs",
+      "title": "Пуф-оттоманка Adelaide",
+      "priceKopecks": 2060000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/nuxio/prod_adelaide_barstool_chairs_6f8284.jpg",
+        "/images/bespoke/nuxio/prod_adelaide_footstool_chairs_51e914.jpg",
+        "/images/bespoke/nuxio/prod_cancun_seat_and_back_cushion_f_cdd951.jpg",
+        "/images/bespoke/nuxio/prod_bolzano_2_5_seater_mustard_tom_88c1aa.jpg",
+        "/images/bespoke/nuxio/prod_adelaide_armchair_chairs_e0861e.jpg",
+        "/images/bespoke/nuxio/prod_bellagio_3_seater_sofa_sofas_c359ee.jpg"
+      ]
+    },
+    {
+      "handle": "adelaide-office-chair-chairs",
+      "title": "Рабочее кресло Adelaide",
+      "priceKopecks": 4220000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/nuxio/prod_adelaide_footstool_chairs_51e914.jpg",
+        "/images/bespoke/nuxio/prod_adelaide_office_chair_chairs_c13239.jpg"
+      ]
+    },
+    {
+      "handle": "adelaide-dining-chair-with-swivel-function-chairs",
+      "title": "Поворотный обеденный стул Adelaide",
+      "priceKopecks": 2620000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/nuxio/prod_adelaide_office_chair_chairs_c13239.jpg",
+        "/images/bespoke/nuxio/prod_adelaide_dining_chair_with_swi_0b69ce.jpg"
+      ]
+    },
+    {
+      "handle": "amsterdam-25-seating-module-armrest-right-sofa-sofas",
+      "title": "Диван 2,5-местный Amsterdam",
+      "priceKopecks": 9480000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/nuxio/prod_adelaide_dining_chair_with_swi_0b69ce.jpg",
+        "/images/bespoke/nuxio/prod_amsterdam_25_seating_module_ar_9c91d3.jpg",
+        "/images/bespoke/nuxio/prod_bolzano_2_5_seater_brown_lazio_bbf92e.jpg",
+        "/images/bespoke/nuxio/prod_modena_armchair_chairs_39566d.jpg"
+      ]
+    },
+    {
+      "handle": "cradle-lounge-chair",
+      "title": "Лаунж-кресло Cradle",
+      "priceKopecks": 6570000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/nuxio/prod_bolzano_armchair_with_swivel_f_751b02.jpg",
+        "/images/bespoke/nuxio/prod_cradle_lounge_chair_6044a9.jpg",
+        "/images/bespoke/nuxio/prod_adelaide_footstool_chairs_51e914.jpg"
+      ]
+    },
+    {
+      "handle": "fusion-armchair-chairs",
+      "title": "Кресло Fusion",
+      "priceKopecks": 10330000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/nuxio/prod_cradle_lounge_chair_6044a9.jpg",
+        "/images/bespoke/nuxio/prod_fusion_armchair_chairs_914647.jpg",
+        "/images/bespoke/nuxio/prod_charlotte_armchair_chairs_774938.jpg"
+      ]
+    },
+    {
+      "handle": "modena-armchair-chairs",
+      "title": "Кресло Modena",
+      "priceKopecks": 7980000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/nuxio/prod_adelaide_armchair_chairs_e0861e.jpg",
+        "/images/bespoke/nuxio/prod_modena_armchair_chairs_39566d.jpg",
+        "/images/bespoke/nuxio/prod_princeton_dining_chair_chairs_ea01bd.jpg"
+      ]
+    },
+    {
+      "handle": "lounge-chair-chairs",
+      "title": "Лаунж-кресло",
+      "priceKopecks": 8450000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/nuxio/prod_modena_armchair_chairs_39566d.jpg",
+        "/images/bespoke/nuxio/prod_lounge_chair_chairs_3c9eae.jpg"
+      ]
+    },
+    {
+      "handle": "seoul-dining-chair-chairs",
+      "title": "Обеденный стул Seoul",
+      "priceKopecks": 2150000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/nuxio/prod_lounge_chair_chairs_3c9eae.jpg",
+        "/images/bespoke/nuxio/prod_seoul_dining_chair_chairs_cef004.jpg",
+        "/images/bespoke/nuxio/prod_ottawa_extendable_dining_table_8a8b77.jpg"
+      ]
+    },
+    {
+      "handle": "cancun-seat-and-back-cushion-for-dining-chair-outdoor",
+      "title": "Комплект подушек на стулья Cancun",
+      "priceKopecks": 542000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/nuxio/prod_seoul_dining_chair_chairs_cef004.jpg",
+        "/images/bespoke/nuxio/prod_cancun_seat_and_back_cushion_f_cdd951.jpg",
+        "/images/bespoke/nuxio/prod_adelaide_footstool_chairs_51e914.jpg"
+      ]
+    },
+    {
+      "handle": "amsterdam-resting-module-for-sofa-armrest-left-open-end-right-sofas",
+      "title": "Диван-кушетка Amsterdam",
+      "priceKopecks": 2180000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/nuxio/prod_bellagio_3_seater_sofa_sofas_c359ee.jpg",
+        "/images/bespoke/nuxio/prod_amsterdam_resting_module_for_s_dd40a7.jpg",
+        "/images/bespoke/nuxio/prod_amsterdam_25_seating_module_ar_9c91d3.jpg",
+        "/images/bespoke/nuxio/prod_billund_round_dining_table_tab_329346.jpg"
+      ]
+    },
+    {
+      "handle": "bergamo-3-seater-sofa-sofas",
+      "title": "Трёхместный диван Bergamo 3",
+      "priceKopecks": 8830000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/nuxio/prod_amsterdam_resting_module_for_s_dd40a7.jpg",
+        "/images/bespoke/nuxio/prod_bergamo_3_seater_sofa_sofas_4e2bb8.jpg",
+        "/images/bespoke/nuxio/prod_adelaide_footstool_chairs_51e914.jpg",
+        "/images/bespoke/nuxio/prod_bellagio_3_seater_sofa_sofas_c359ee.jpg",
+        "/images/bespoke/nuxio/prod_cancun_seat_and_back_cushion_f_cdd951.jpg"
+      ]
+    },
+    {
+      "handle": "bolzano-2-5-seater-brown-lazio",
+      "title": "Диван 2,5-местный Bolzano — коричневый Lazio",
+      "priceKopecks": 3060000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/nuxio/prod_bergamo_3_seater_sofa_sofas_4e2bb8.jpg",
+        "/images/bespoke/nuxio/prod_bolzano_2_5_seater_brown_lazio_bbf92e.jpg",
+        "/images/bespoke/nuxio/prod_bergamo_sofa_with_round_loungi_d1603c.jpg",
+        "/images/bespoke/nuxio/prod_bolzano_3_seater_sofas_4091ff.jpg",
+        "/images/bespoke/nuxio/prod_adelaide_armchair_chairs_e0861e.jpg"
+      ]
+    },
+    {
+      "handle": "terni-armchair-chairs",
+      "title": "Кресло Terni",
+      "priceKopecks": 7980000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/nuxio/prod_amsterdam_25_seating_module_ar_9c91d3.jpg",
+        "/images/bespoke/nuxio/prod_terni_armchair_chairs_927051.jpg"
+      ]
+    },
+    {
+      "handle": "nawabari-armchair",
+      "title": "Кресло Nawabari",
+      "priceKopecks": 10330000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/nuxio/prod_terni_armchair_chairs_927051.jpg",
+        "/images/bespoke/nuxio/prod_nawabari_armchair_ca21fb.jpg"
+      ]
+    },
+    {
+      "handle": "porto-armchair-with-swivel-function-chairs",
+      "title": "Поворотное кресло Porto",
+      "priceKopecks": 11270000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/nuxio/prod_nawabari_armchair_ca21fb.jpg",
+        "/images/bespoke/nuxio/prod_porto_armchair_with_swivel_fun_f29731.jpg"
+      ]
+    },
+    {
+      "handle": "cancun-dining-chair-with-arm-outdoor",
+      "title": "Обеденное кресло Cancun",
+      "priceKopecks": 2530000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/nuxio/prod_porto_armchair_with_swivel_fun_f29731.jpg",
+        "/images/bespoke/nuxio/prod_cancun_dining_chair_with_arm_o_2e2638.jpg"
+      ]
+    },
+    {
+      "handle": "sweet-art-armchair-with-swivel-function-chairs",
+      "title": "Поворотное кресло Sweet Art",
+      "priceKopecks": 10330000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/nuxio/prod_cancun_dining_chair_with_arm_o_2e2638.jpg",
+        "/images/bespoke/nuxio/prod_sweet_art_armchair_with_swivel_d692c6.jpg"
+      ]
+    },
+    {
+      "handle": "veneto-armchair-with-swivel-function-chairs",
+      "title": "Поворотное кресло Veneto",
+      "priceKopecks": 10330000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/nuxio/prod_sweet_art_armchair_with_swivel_d692c6.jpg",
+        "/images/bespoke/nuxio/prod_veneto_armchair_with_swivel_fu_9ba12d.jpg",
+        "/images/bespoke/nuxio/prod_fusion_armchair_chairs_914647.jpg",
+        "/images/bespoke/nuxio/prod_amsterdam_25_seating_module_ar_9c91d3.jpg"
+      ]
+    },
+    {
+      "handle": "princeton-dining-chair-chairs",
+      "title": "Обеденный стул Princeton",
+      "priceKopecks": 3090000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/nuxio/prod_veneto_armchair_with_swivel_fu_9ba12d.jpg",
+        "/images/bespoke/nuxio/prod_princeton_dining_chair_chairs_ea01bd.jpg"
+      ]
+    },
+    {
+      "handle": "bolzano-3-seater-sofas",
+      "title": "Трёхместный диван Bolzano 3",
+      "priceKopecks": 3330000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/nuxio/prod_bolzano_armchair_chairs_cfae7e.jpg",
+        "/images/bespoke/nuxio/prod_bolzano_3_seater_sofas_4091ff.jpg",
+        "/images/bespoke/nuxio/prod_bolzano_2_5_seater_brown_lazio_bbf92e.jpg"
+      ]
+    },
+    {
+      "handle": "bornholm-dining-table-tables-2",
+      "title": "Обеденный стол Bornholm",
+      "priceKopecks": 1076000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/nuxio/prod_bolzano_3_seater_sofas_4091ff.jpg",
+        "/images/bespoke/nuxio/prod_bornholm_dining_table_tables_2_67c87f.jpg",
+        "/images/bespoke/nuxio/prod_billund_round_dining_table_tab_329346.jpg"
+      ]
+    },
+    {
+      "handle": "new-york-dining-table-tables-2",
+      "title": "Обеденный стол New York",
+      "priceKopecks": 674000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/nuxio/prod_bornholm_dining_table_tables_2_67c87f.jpg",
+        "/images/bespoke/nuxio/prod_new_york_dining_table_tables_2_ddc158.jpg"
+      ]
+    },
+    {
+      "handle": "ottawa-extendable-dining-table-tables-2",
+      "title": "Раздвижной обеденный стол Ottawa",
+      "priceKopecks": 674000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/nuxio/prod_new_york_dining_table_tables_2_ddc158.jpg",
+        "/images/bespoke/nuxio/prod_ottawa_extendable_dining_table_8a8b77.jpg"
+      ]
+    },
+    {
+      "handle": "augusta-extendable-dining-table-tables-2",
+      "title": "Раздвижной обеденный стол Augusta",
+      "priceKopecks": 12300000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/nuxio/prod_seoul_dining_chair_chairs_cef004.jpg",
+        "/images/bespoke/nuxio/prod_augusta_extendable_dining_tabl_b1d8e0.jpg"
+      ]
+    },
+    {
+      "handle": "santiago-dining-table-tables-2",
+      "title": "Обеденный стол Santiago",
+      "priceKopecks": 1034000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/nuxio/prod_billund_round_dining_table_tab_329346.jpg",
+        "/images/bespoke/nuxio/prod_santiago_dining_table_tables_2_c95261.jpg"
+      ]
+    },
+    {
+      "handle": "santiago-extendable-dining-table-tables-2",
+      "title": "Раздвижной обеденный стол Santiago",
+      "priceKopecks": 2250000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/nuxio/prod_santiago_dining_table_tables_2_c95261.jpg",
+        "/images/bespoke/nuxio/prod_santiago_extendable_dining_tab_ebe56a.jpg"
+      ]
+    },
+    {
+      "handle": "curved-ivory-lounge-chair",
+      "title": "Изогнутое лаунж-кресло цвета слоновой кости",
+      "priceKopecks": 15970000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/nuxio/prod_curved_ivory_lounge_chair_14f0b3.jpg",
+        "/images/bespoke/nuxio/prod_solid_wood_chair_base_1_a747b7.jpg",
+        "/images/bespoke/nuxio/prod_cradle_lounge_chair_6044a9.jpg",
+        "/images/bespoke/nuxio/prod_adelaide_dining_chair_with_swi_0b69ce.jpg"
+      ]
+    },
+    {
+      "handle": "solid-wood-chair-base-1",
+      "title": "Основание кресла из массива дерева",
+      "priceKopecks": 1400000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/nuxio/prod_solid_wood_chair_base_1_a747b7.jpg"
+      ]
+    },
+    {
+      "handle": "amsterdam-sofa-sofas",
+      "title": "Диван Amsterdam",
+      "priceKopecks": 1180000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/nuxio/prod_amsterdam_resting_module_for_s_dd40a7.jpg",
+        "/images/bespoke/nuxio/prod_amsterdam_sofa_sofas_de98fc.jpg",
+        "/images/bespoke/nuxio/prod_veneto_armchair_with_swivel_fu_9ba12d.jpg"
+      ]
+    },
+    {
+      "handle": "bergamo-sofa-with-round-lounging-unit-right-sofas",
+      "title": "Диван Bergamo",
+      "priceKopecks": 15500000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/nuxio/prod_bergamo_3_seater_sofa_sofas_4e2bb8.jpg",
+        "/images/bespoke/nuxio/prod_bergamo_sofa_with_round_loungi_d1603c.jpg",
+        "/images/bespoke/nuxio/prod_bolzano_2_5_seater_brown_lazio_bbf92e.jpg",
+        "/images/bespoke/nuxio/prod_cradle_lounge_chair_6044a9.jpg"
+      ]
+    },
+    {
+      "handle": "bolzano-2-5-seater-white-tuscany",
+      "title": "Диван 2,5-местный Bolzano — белый Tuscany",
+      "priceKopecks": 3060000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/nuxio/prod_amsterdam_sofa_sofas_de98fc.jpg",
+        "/images/bespoke/nuxio/prod_bolzano_2_5_seater_white_tusca_99a12e.jpg"
+      ]
+    }
+  ],
+  "blaze-demo": [
+    {
+      "handle": "wild-strawberry-chill",
+      "title": "Все характеристики",
+      "priceKopecks": 96500,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/blaze/prod-wild-strawberry.jpg"
+      ]
+    },
+    {
+      "handle": "cinna-buns-of-steel",
+      "title": "Все характеристики",
+      "priceKopecks": 110500,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/blaze/prod-cinna-buns.jpg",
+        "/images/bespoke/blaze/vid-test-5.jpg"
+      ]
+    },
+    {
+      "handle": "minty-coco-shiver",
+      "title": "Все характеристики",
+      "priceKopecks": 96500,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/blaze/prod-minty-coco.jpg",
+        "/images/bespoke/blaze/vid-test-3.jpg",
+        "/images/bespoke/blaze/vid-test-4.jpg"
+      ]
+    },
+    {
+      "handle": "pistachio-plot-twist",
+      "title": "Все характеристики",
+      "priceKopecks": 101000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/blaze/prod-pistachio-twist.jpg"
+      ]
+    },
+    {
+      "handle": "pro-flare",
+      "title": "Все характеристики",
+      "priceKopecks": 110500,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/blaze/prod-pro-flare.jpg",
+        "/images/bespoke/blaze/vid-test-2.jpg"
+      ]
+    },
+    {
+      "handle": "sweet-salty-drama",
+      "title": "Все характеристики",
+      "priceKopecks": 83000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/blaze/prod-sweet-salty.jpg"
+      ]
+    },
+    {
+      "handle": "vanilla-crush",
+      "title": "Все характеристики",
+      "priceKopecks": 82000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/blaze/prod-vanilla-crush.jpg"
+      ]
+    },
+    {
+      "handle": "berry-crush-on",
+      "title": "Ягодное искушение",
+      "priceKopecks": 92000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/blaze/vid-test-2.jpg",
+        "/images/bespoke/blaze/prod-berry-crush.jpg",
+        "/images/bespoke/blaze/vid-test-3.jpg"
+      ]
+    },
+    {
+      "handle": "blueberry-pro-boost",
+      "title": "Черничный протеин Pro-Boost",
+      "priceKopecks": 101000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/blaze/vid-test-4.jpg",
+        "/images/bespoke/blaze/prod-blueberry-boost.jpg",
+        "/images/bespoke/blaze/vid-test-5.jpg"
+      ]
+    }
+  ],
+  "ignite-demo": [
+    {
+      "handle": "pixa-9",
+      "title": "Купить Pixa 9",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/ignite/prod_notebook_9_pro_b03eba.jpg",
+        "/images/bespoke/ignite/prod_pixa_9_9293e9.jpg",
+        "/images/bespoke/ignite/slot_8_p36qx5usyk3wt25k2k05u8a4k9.jpg",
+        "/images/bespoke/ignite/slot_54_phone_02_33_42_pm_58e852a1.jpg",
+        "/images/bespoke/ignite/slot_55_phone_03_05_34_pm_jpg.jpg",
+        "/images/bespoke/ignite/slot_56_phone_02_35_34_pm_2_jpg.jpg",
+        "/images/bespoke/ignite/slot_57_phone_02_23_06_pm_5_png.jpg",
+        "/images/bespoke/ignite/prod_solar_z_flip_4_ac5a79.jpg",
+        "/images/bespoke/ignite/prod_pixa_watch_e9472b.jpg",
+        "/images/bespoke/ignite/prod_buds_pro_205cc7.jpg"
+      ]
+    },
+    {
+      "handle": "solar-s24-plus",
+      "title": "Prime Solar S24 Plus",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/ignite/prod_solar_s24_plus_0c0514.jpg"
+      ]
+    },
+    {
+      "handle": "solar-z-flip-4",
+      "title": "Уведомление о поступлении",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/ignite/prod_solar_z_flip_4_ac5a79.jpg",
+        "/images/bespoke/ignite/prod_white_sound_on_headphones_c71f20.jpg"
+      ]
+    },
+    {
+      "handle": "s24-ultra",
+      "title": "Узнать больше",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/ignite/prod_pixa_9_9293e9.jpg",
+        "/images/bespoke/ignite/prod_white_sound_on_headphones_c71f20.jpg"
+      ]
+    },
+    {
+      "handle": "fit-charge-6",
+      "title": "Fit Charge 6",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/ignite/prod_notebook_9_pro_b03eba.jpg"
+      ]
+    },
+    {
+      "handle": "pixa-watch-3-xl",
+      "title": "Pixa Watch 3 XL",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/ignite/prod_notebook_9_pro_b03eba.jpg"
+      ]
+    },
+    {
+      "handle": "prime-solar-watch-fe",
+      "title": "Prime Solar Watch FE",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/ignite/prod_notebook_9_pro_b03eba.jpg"
+      ]
+    },
+    {
+      "handle": "fit-sense-3-sapphire",
+      "title": "Fit Sense 3 Sapphire",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/ignite/prod_notebook_9_pro_b03eba.jpg"
+      ]
+    },
+    {
+      "handle": "prime-solar-fit-3-band",
+      "title": "Фитнес-браслет Prime Solar Fit 3",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/ignite/prod_notebook_9_pro_b03eba.jpg"
+      ]
+    },
+    {
+      "handle": "ultrasharp-34-curved-thunderbolt-hub-monitor-u3425we",
+      "title": "Apex UltraSharp 34",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/ignite/prod_notebook_9_pro_b03eba.jpg"
+      ]
+    },
+    {
+      "handle": "27-360hz-qd-oled-gaming-monitor-aw2725df",
+      "title": "Aware 27\" 360 Гц",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/ignite/prod_notebook_9_pro_b03eba.jpg"
+      ]
+    },
+    {
+      "handle": "odyssey-oled-g8-monitor",
+      "title": "Odyssey OLED G8",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/ignite/prod_notebook_9_pro_b03eba.jpg"
+      ]
+    },
+    {
+      "handle": "neo-qled-8v-tv",
+      "title": "Prime Neo QLED 8K",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/ignite/prod_notebook_9_pro_b03eba.jpg"
+      ]
+    },
+    {
+      "handle": "buds-pro",
+      "title": "Показать",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/ignite/prod_pixa_watch_e9472b.jpg",
+        "/images/bespoke/ignite/prod_pixa_9_9293e9.jpg"
+      ]
+    },
+    {
+      "handle": "prime-buds",
+      "title": "Prime Buds",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/ignite/prod_notebook_9_pro_b03eba.jpg"
+      ]
+    },
+    {
+      "handle": "white-sound-on-headphones",
+      "title": "Наушники Sound On",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/ignite/prod_buds_pro_205cc7.jpg",
+        "/images/bespoke/ignite/prod_pixa_9_9293e9.jpg"
+      ]
+    },
+    {
+      "handle": "video-hub-max-pro",
+      "title": "Умный дисплей Video Hub Max Pro",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/ignite/prod_notebook_9_pro_b03eba.jpg"
+      ]
+    },
+    {
+      "handle": "x16-r2-gaming-laptop",
+      "title": "Игровой ноутбук Aware x16 R2",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/ignite/prod_notebook_9_pro_b03eba.jpg"
+      ]
+    },
+    {
+      "handle": "m18-gaming-laptop",
+      "title": "Игровой ноутбук Apex Aware M18",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/ignite/prod_notebook_9_pro_b03eba.jpg"
+      ]
+    },
+    {
+      "handle": "xps-16-touch-laptop",
+      "title": "Сенсорный ноутбук Apex XPS 16",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/ignite/prod_notebook_9_pro_b03eba.jpg"
+      ]
+    },
+    {
+      "handle": "notebook-9-pro",
+      "title": "Prime Notebook 9 Pro",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/ignite/prod_notebook_9_pro_b03eba.jpg"
+      ]
+    },
+    {
+      "handle": "pro-wireless-mouse",
+      "title": "Беспроводная мышь Aware Pro",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/ignite/prod_notebook_9_pro_b03eba.jpg"
+      ]
+    },
+    {
+      "handle": "wifi-booster-max",
+      "title": "Усилитель сигнала Wi-Fi Booster Max",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/ignite/prod_notebook_9_pro_b03eba.jpg"
+      ]
+    },
+    {
+      "handle": "tv-box-and-remote",
+      "title": "Предзаказ",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/ignite/prod_notebook_9_pro_b03eba.jpg"
+      ]
+    },
+    {
+      "handle": "edge-pixa-9-obsidian",
+      "title": "Выбор по цвету",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/ignite/prod_notebook_9_pro_b03eba.jpg"
+      ]
+    },
+    {
+      "handle": "screen-wipes-20-pack",
+      "title": "Показать ещё",
+      "priceKopecks": 45000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/ignite/prod_notebook_9_pro_b03eba.jpg"
+      ]
+    },
+    {
+      "handle": "screen-repairs-touch-fixes-a-beginner-s-guide-to-displays",
+      "title": "Цифровая версия",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/ignite/prod_notebook_9_pro_b03eba.jpg"
+      ]
+    },
+    {
+      "handle": "32-4k-qd-oled-gaming-monitor-aw3225qf",
+      "title": "Игровой монитор Aware 4K QD-OLED",
+      "priceKopecks": 10499000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/ignite/prod_notebook_9_pro_b03eba.jpg"
+      ]
+    },
+    {
+      "handle": "bitcore-zx-compact-single-board-computer",
+      "title": "BitCore ZX — компактный одноплатный компьютер",
+      "priceKopecks": 225000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/ignite/prod_notebook_9_pro_b03eba.jpg"
+      ]
+    },
+    {
+      "handle": "thermoscope-x1-usb-powered-thermal-inspection-camera",
+      "title": "ThermoScope X1 — USB-тепловизор для диагностики",
+      "priceKopecks": 795000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/ignite/prod_notebook_9_pro_b03eba.jpg"
+      ]
+    },
+    {
+      "handle": "pixa-watch",
+      "title": "Pixa Watch",
+      "priceKopecks": 1760000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/ignite/prod_solar_z_flip_4_ac5a79.jpg"
+      ]
+    },
+    {
+      "handle": "pixa-watch-3",
+      "title": "Pixa Watch 3",
+      "priceKopecks": 2630000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/ignite/prod_notebook_9_pro_b03eba.jpg"
+      ]
+    },
+    {
+      "handle": "sense-2",
+      "title": "Подробнее о Sense 2",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/ignite/prod_sense_2_542fff.jpg"
+      ]
+    },
+    {
+      "handle": "charge-5",
+      "title": "Показать",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/ignite/prod_notebook_9_pro_b03eba.jpg"
+      ]
+    }
+  ],
+  "impact-demo": [
+    {
+      "handle": "mg20-galactic-white",
+      "title": "Игровые наушники MG20",
+      "priceKopecks": 4165000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/impact/hero-slide-headphones.jpg",
+        "/images/bespoke/impact/prod-mg20-white.jpg",
+        "/images/bespoke/impact/video-mg20.jpg"
+      ]
+    },
+    {
+      "handle": "mw08-black-ceramic-matte-black-case",
+      "title": "MW08: созданы для комфорта",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/impact/hero-slide-headphones.jpg",
+        "/images/bespoke/impact/prod-mg20-white.jpg"
+      ]
+    },
+    {
+      "handle": "mc100-wireless-charge-pad-silver-aluminum-grey-coated-canvas",
+      "title": "MC100: стильная беспроводная зарядка",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/impact/prod-mg20-white.jpg",
+        "/images/bespoke/impact/prod-mw08-black.jpg"
+      ]
+    },
+    {
+      "handle": "mw65-silver-metal-navy-leather",
+      "title": "MW65",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/impact/prod-mh40-navy.jpg"
+      ]
+    },
+    {
+      "handle": "mh40-wireless-silver-metal-brown-coated-canvas",
+      "title": "MH40 Wireless",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/impact/prod-mh40-brown.jpg"
+      ]
+    },
+    {
+      "handle": "mw50-silver-metal-black-leather",
+      "title": "Серебристый металл / Чёрная кожа",
+      "priceKopecks": 2775000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/impact/prod-mw65-silver.jpg"
+      ]
+    },
+    {
+      "handle": "mw08-sport-green-sapphire-glass-black-kevlar-r-case",
+      "title": "Узнать больше",
+      "priceKopecks": 3245000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/impact/hero-sport-runner.jpg",
+        "/images/bespoke/impact/hero-slide-headphones.jpg",
+        "/images/bespoke/impact/hero-mw08-sport.jpg",
+        "/images/bespoke/impact/video-mg20.jpg",
+        "/images/bespoke/impact/prod-mh40-brown.jpg"
+      ]
+    },
+    {
+      "handle": "mw08-blue-ceramic-polished-graphite-case",
+      "title": "MW08",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/impact/prod-mh40-navy.jpg"
+      ]
+    },
+    {
+      "handle": "mw07-plus-tortoiseshell-stainless-steel-case",
+      "title": "Все характеристики",
+      "priceKopecks": 2310000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/impact/prod-mw07-tortoise.jpg"
+      ]
+    },
+    {
+      "handle": "mw07-plus-leica",
+      "title": "MW07 Plus Leica",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/impact/prod-mh40-navy.jpg"
+      ]
+    },
+    {
+      "handle": "mw07-plus-paris-saint-germain",
+      "title": "MW07 Plus Paris Saint-Germain",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/impact/prod-mh40-navy.jpg"
+      ]
+    },
+    {
+      "handle": "mh40-wireless-paris-saint-germain",
+      "title": "MH40 Wireless Paris Saint-Germain",
+      "priceKopecks": 2775000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/impact/prod-psg-collab.jpg"
+      ]
+    },
+    {
+      "handle": "mh40-wireless-silver-metal-navy-coated-canvas",
+      "title": "4.6",
+      "priceKopecks": 2775000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/impact/prod-mh40-navy.jpg"
+      ]
+    },
+    {
+      "handle": "mw50-silver-metal-brown-leather",
+      "title": "4.8",
+      "priceKopecks": 2775000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/impact/prod-mw50-silver.jpg"
+      ]
+    },
+    {
+      "handle": "mh40-wireless-ear-pads-black",
+      "title": "4.5",
+      "priceKopecks": 460000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/impact/prod-earpads.jpg"
+      ]
+    },
+    {
+      "handle": "mw65-silver-metal-brown-leather",
+      "title": "Серебристый металл / Коричневая кожа",
+      "priceKopecks": 4635000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/impact/prod-mw65-silver.jpg"
+      ]
+    }
+  ],
+  "prestige-demo": [
+    {
+      "handle": "le-nouveau-cartable-navy",
+      "title": "Портфель Le Nouveau Cartable",
+      "priceKopecks": 3990000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/prestige/prod_le_nouveau_cartable_navy_78207c.jpg"
+      ]
+    },
+    {
+      "handle": "le-porte-cartes-black-liege",
+      "title": "аксессуары",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/prestige/prod_le_nouveau_cartable_navy_78207c.jpg",
+        "/images/bespoke/prestige/prod_le_porte_cartes_black_liege_cce02b.jpg"
+      ]
+    },
+    {
+      "handle": "le-sac-baguette-black-liege",
+      "title": "Le Sac Baguette Black Liege",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/prestige/prod_le_sac_baguette_black_liege_3210f9.jpg"
+      ]
+    },
+    {
+      "handle": "le-mini-dalia-black-liege",
+      "title": "Мини-сумка Le Mini Dalia, чёрная текстурированная кожа",
+      "priceKopecks": 3290000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/prestige/prod_le_mini_dalia_black_liege_1adf1a.jpg"
+      ]
+    },
+    {
+      "handle": "le-gina-petrol-liege",
+      "title": "Сумка Le Gina, текстурированная кожа цвета петроль",
+      "priceKopecks": 3570000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/prestige/prod_le_gina_petrol_liege_5928b0.jpg"
+      ]
+    },
+    {
+      "handle": "le-sac-elegant-brown-patent-leather",
+      "title": "Сумка Le Sac Élégant, коричневая лакированная кожа",
+      "priceKopecks": 3570000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/prestige/prod_le_sac_elegant_brown_patent_le_5259e7.jpg"
+      ]
+    },
+    {
+      "handle": "le-grand-nova-ivory-liege",
+      "title": "Смотреть товар",
+      "priceKopecks": 4230000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/prestige/prod_le_grand_nova_ivory_liege_06384f.jpg",
+        "/images/bespoke/prestige/prod_le_primo_greige_pebbled_leathe_a15e94.jpg",
+        "/images/bespoke/prestige/slot_16_shop_the_look_home_2_jpg.jpg"
+      ]
+    },
+    {
+      "handle": "le-dalia-ivory-liege",
+      "title": "Сумка Le Dalia, текстурированная кожа, слоновая кость",
+      "priceKopecks": 3570000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/prestige/prod_le_dalia_ivory_liege_751b5c.jpg"
+      ]
+    },
+    {
+      "handle": "le-slim-briefcase-black-pebbled-leather",
+      "title": "Тонкий портфель Le Slim Briefcase, чёрная зернистая кожа",
+      "priceKopecks": 3950000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/prestige/prod_le_slim_briefcase_black_pebble_7ae730.jpg"
+      ]
+    },
+    {
+      "handle": "le-portfolio-navy",
+      "title": "Папка-портфолио Le Portfolio, тёмно-синяя кожа",
+      "priceKopecks": 3010000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/prestige/prod_le_portfolio_navy_61fbd1.jpg"
+      ]
+    },
+    {
+      "handle": "le-nouveau-cartable-buffalo-khaki",
+      "title": "Портфель Le Nouveau Cartable, кожа буйвола цвета хаки",
+      "priceKopecks": 3950000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/prestige/prod_le_nouveau_cartable_buffalo_kh_2ae7e1.jpg"
+      ]
+    },
+    {
+      "handle": "le-compact-weekender-black-pebbled-leather",
+      "title": "Дорожная сумка Le Compact Weekender, чёрная зернистая кожа",
+      "priceKopecks": 4420000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/prestige/prod_le_compact_weekender_black_peb_3db8ba.jpg"
+      ]
+    },
+    {
+      "handle": "le-nouveau-backpack-black",
+      "title": "Рюкзак Le Nouveau, чёрная кожа",
+      "priceKopecks": 3950000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/prestige/prod_le_nouveau_backpack_black_8c5703.jpg"
+      ]
+    },
+    {
+      "handle": "le-backpack-black-liege",
+      "title": "Магазин",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/prestige/prod_le_backpack_black_liege_ffceb2.jpg"
+      ]
+    },
+    {
+      "handle": "le-sac-baguette-printed-lizard-camel",
+      "title": "Новинка: сумка-багет Le Sac Baguette",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/prestige/prod_le_sac_baguette_printed_lizard_c66c2a.jpg"
+      ]
+    },
+    {
+      "handle": "le-compact-weekender-buffalo-black",
+      "title": "Дорожная сумка Le Compact Weekender, чёрная кожа буйвола",
+      "priceKopecks": 4420000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/prestige/prod_le_compact_weekender_buffalo_b_bdb8e2.jpg"
+      ]
+    },
+    {
+      "handle": "le-compact-weekender-blue-pebbled-leather",
+      "title": "Дорожная сумка Le Compact Weekender, синяя зернистая кожа",
+      "priceKopecks": 4420000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/prestige/prod_le_compact_weekender_blue_pebb_286946.jpg"
+      ]
+    },
+    {
+      "handle": "le-compact-weekender-buffalo-brown",
+      "title": "Дорожная сумка Le Compact Weekender, коричневая кожа буйвола",
+      "priceKopecks": 4420000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/prestige/prod_le_compact_weekender_buffalo_b_479de7.jpg"
+      ]
+    },
+    {
+      "handle": "le-compact-weekender-buffalo-khaki",
+      "title": "Дорожная сумка Le Compact Weekender, кожа буйвола цвета хаки",
+      "priceKopecks": 4420000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/prestige/prod_le_compact_weekender_buffalo_k_11f168.jpg"
+      ]
+    },
+    {
+      "handle": "le-primo-greige-pebbled-leather",
+      "title": "Сумка Le Primo, зернистая кожа цвета грейдж",
+      "priceKopecks": 3950000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/prestige/prod_le_primo_greige_pebbled_leathe_a15e94.jpg",
+        "/images/bespoke/prestige/slot_16_shop_the_look_home_2_jpg.jpg"
+      ]
+    },
+    {
+      "handle": "le-slim-briefcase-khaki-pebbled-leather",
+      "title": "Смотреть товар",
+      "priceKopecks": 3950000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/prestige/prod_le_slim_briefcase_khaki_pebble_d1d838.jpg",
+        "/images/bespoke/prestige/prod_le_nova_petrol_liege_2527c2.jpg"
+      ]
+    },
+    {
+      "handle": "le-nova-petrol-liege",
+      "title": "Сумка Le Nova, текстурированная кожа цвета петроль",
+      "priceKopecks": 3950000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/prestige/prod_le_nova_petrol_liege_2527c2.jpg",
+        "/images/bespoke/prestige/slot_15_shop_the_look_mini_primo_j.jpg"
+      ]
+    },
+    {
+      "handle": "le-dalia-almond-green-liege",
+      "title": "Смотреть товар",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/prestige/prod_le_dalia_almond_green_liege_d451ae.jpg"
+      ]
+    },
+    {
+      "handle": "le-dalia-blue-denim-liege",
+      "title": "Смотреть товар",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/prestige/prod_le_dalia_almond_green_liege_d451ae.jpg"
+      ]
+    },
+    {
+      "handle": "le-continental-camel-liege",
+      "title": "Портмоне Le Continental, текстурированная кожа цвета кэмел",
+      "priceKopecks": 1880000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/prestige/slot_6_prestige_strass_png.jpg"
+      ]
+    }
+  ],
+  "broadcast-demo": [
+    {
+      "handle": "gift-card",
+      "title": "Подарочный сертификат",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/broadcast/prod_copy_of_matisse_pendant_in_gol_a32e3b.jpg"
+      ]
+    },
+    {
+      "handle": "miro-signet-in-gold",
+      "title": "Кольцо-печатка Miro",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/broadcast/prod_copy_of_matisse_pendant_in_gol_a32e3b.jpg"
+      ]
+    },
+    {
+      "handle": "sonder-ring-in-gold",
+      "title": "Кольцо Sonder из золота",
+      "priceKopecks": 1360000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/broadcast/slot_17_615a0183_2018_09_04_21_32_.jpg",
+        "/images/bespoke/broadcast/prod_sonder_ring_in_gold_b92919.jpg",
+        "/images/bespoke/broadcast/slot_18_615a0177_2018_09_04_21_32_.jpg"
+      ]
+    },
+    {
+      "handle": "rose-signet-ring-in-gold",
+      "title": "Кольцо-печатка Rose из золота",
+      "priceKopecks": 1360000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/broadcast/slot_16_615a0136_2018_09_04_21_32_.jpg",
+        "/images/bespoke/broadcast/prod_rose_signet_ring_in_gold_e57a4e.jpg",
+        "/images/bespoke/broadcast/slot_17_615a0183_2018_09_04_21_32_.jpg"
+      ]
+    },
+    {
+      "handle": "marcel-signet-ring-in-gold",
+      "title": "Кольцо-печатка Marcel",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/broadcast/prod_copy_of_matisse_pendant_in_gol_a32e3b.jpg"
+      ]
+    },
+    {
+      "handle": "ophidian-signet-ring-in-gold",
+      "title": "Кольцо-печатка Ophidian",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/broadcast/prod_copy_of_matisse_pendant_in_gol_a32e3b.jpg"
+      ]
+    },
+    {
+      "handle": "amphora-necklace-in-gold",
+      "title": "Колье Amphora из золота",
+      "priceKopecks": 1130000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/broadcast/slot_27_n_thekiss_s_2_3b1fdd82_cf8.jpg",
+        "/images/bespoke/broadcast/prod_amphora_necklace_in_gold_433ad8.jpg",
+        "/images/bespoke/broadcast/slot_28_n_amphora_g_2_0b1234dc_f8f.jpg"
+      ]
+    },
+    {
+      "handle": "ellsworth-necklace-in-sterling-silver",
+      "title": "Колье Elsworth",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/broadcast/prod_copy_of_matisse_pendant_in_gol_a32e3b.jpg"
+      ]
+    },
+    {
+      "handle": "ophidian-necklace-in-gold",
+      "title": "Колье Ophidian",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/broadcast/prod_copy_of_matisse_pendant_in_gol_a32e3b.jpg"
+      ]
+    },
+    {
+      "handle": "lumen-necklace-in-gold",
+      "title": "Колье Lumen",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/broadcast/prod_copy_of_matisse_pendant_in_gol_a32e3b.jpg"
+      ]
+    },
+    {
+      "handle": "copy-of-harris-long-pendant-in-gold",
+      "title": "Длинная подвеска Harris",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/broadcast/prod_copy_of_matisse_pendant_in_gol_a32e3b.jpg"
+      ]
+    },
+    {
+      "handle": "adelaide-hoops-in-gold",
+      "title": "Серьги-кольца Adelaide из золота",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/broadcast/prod_adelaide_hoops_in_gold_7a2479.jpg"
+      ]
+    },
+    {
+      "handle": "arp-hoops-in-gold",
+      "title": "Серьги-кольца Arp из золота",
+      "priceKopecks": 1012000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/broadcast/slot_15_615a0163_2018_09_04_21_32_.jpg",
+        "/images/bespoke/broadcast/prod_arp_hoops_in_gold_621e73.jpg",
+        "/images/bespoke/broadcast/slot_38_e_arp_g_2_2018_12_05_02_17.jpg"
+      ]
+    },
+    {
+      "handle": "gia-hoop-gold-1",
+      "title": "Серьга-кольцо Gia",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/broadcast/prod_copy_of_matisse_pendant_in_gol_a32e3b.jpg"
+      ]
+    },
+    {
+      "handle": "haile-earrings-in-gold",
+      "title": "Серьги Haile",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/broadcast/prod_copy_of_matisse_pendant_in_gol_a32e3b.jpg"
+      ]
+    },
+    {
+      "handle": "constance-earrings-in-gold",
+      "title": "Серьги Constance",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/broadcast/slot_1_magnifics_upscale_4vhu5nfu.jpg",
+        "/images/bespoke/broadcast/slot_2_250309_holuna_studioshoot1.jpg"
+      ]
+    },
+    {
+      "handle": "zephyr",
+      "title": "Зарина",
+      "priceKopecks": 1930000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/broadcast/slot_2_250309_holuna_studioshoot1.jpg",
+        "/images/bespoke/broadcast/prod_zephyr_779f8a.jpg",
+        "/images/bespoke/broadcast/prod_good_vibrations_ae2938.jpg"
+      ]
+    },
+    {
+      "handle": "lotti-hoops-in-gold",
+      "title": "Подарок к заказу",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/broadcast/slot_2_250309_holuna_studioshoot1.jpg"
+      ]
+    },
+    {
+      "handle": "the-gia-set",
+      "title": "Готовые ювелирные сеты",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/broadcast/slot_2_250309_holuna_studioshoot1.jpg"
+      ]
+    },
+    {
+      "handle": "copy-of-matisse-pendant-in-gold-waitlist",
+      "title": "Подвеска Femme",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/broadcast/prod_adelaide_hoops_in_gold_7a2479.jpg",
+        "/images/bespoke/broadcast/prod_copy_of_matisse_pendant_in_gol_a32e3b.jpg"
+      ]
+    },
+    {
+      "handle": "ilona-ring-in-sterling-silver",
+      "title": "Кольцо-печатка Ilona из стерлингового серебра",
+      "priceKopecks": 1320000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/broadcast/prod_ilona_ring_in_sterling_silver_16b8ac.jpg",
+        "/images/bespoke/broadcast/slot_14_615a0157_2018_09_04_21_32_.jpg"
+      ]
+    },
+    {
+      "handle": "ilona-ring-in-gold",
+      "title": "Кольцо-печатка Ilona из золота",
+      "priceKopecks": 1320000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/broadcast/slot_14_615a0157_2018_09_04_21_32_.jpg",
+        "/images/bespoke/broadcast/prod_ilona_ring_in_gold_b838aa.jpg",
+        "/images/bespoke/broadcast/slot_15_615a0163_2018_09_04_21_32_.jpg"
+      ]
+    },
+    {
+      "handle": "rose-signet-ring-in-sterling-silver",
+      "title": "Кольцо-печатка Rose из стерлингового серебра",
+      "priceKopecks": 1360000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/broadcast/slot_15_615a0163_2018_09_04_21_32_.jpg",
+        "/images/bespoke/broadcast/slot_3_broadcast_hero_gradient_jp.jpg",
+        "/images/bespoke/broadcast/prod_adelaide_hoops_in_gold_7a2479.jpg",
+        "/images/bespoke/broadcast/slot_16_615a0136_2018_09_04_21_32_.jpg"
+      ]
+    },
+    {
+      "handle": "sonder-ring-in-sterling-silver",
+      "title": "Кольцо Sonder из стерлингового серебра",
+      "priceKopecks": 1360000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/broadcast/slot_18_615a0177_2018_09_04_21_32_.jpg",
+        "/images/bespoke/broadcast/prod_sonder_ring_in_sterling_silver_38a1c3.jpg",
+        "/images/bespoke/broadcast/slot_19_615a0140_2018_09_04_21_32_.jpg"
+      ]
+    },
+    {
+      "handle": "assembly-ring-in-sterling-silver",
+      "title": "Кольцо Assembly из стерлингового серебра",
+      "priceKopecks": 902000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/broadcast/slot_19_615a0140_2018_09_04_21_32_.jpg",
+        "/images/bespoke/broadcast/prod_assembly_ring_in_sterling_silv_62389b.jpg",
+        "/images/bespoke/broadcast/slot_20_r_assembly_s_2018_12_05_02.jpg",
+        "/images/bespoke/broadcast/slot_21_250208_holuna_studioshoot0.jpg"
+      ]
+    },
+    {
+      "handle": "sonder-necklace-in-gold",
+      "title": "Колье Sonder из золота",
+      "priceKopecks": 1320000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/broadcast/slot_21_250208_holuna_studioshoot0.jpg",
+        "/images/bespoke/broadcast/prod_sonder_necklace_in_gold_635f6a.jpg",
+        "/images/bespoke/broadcast/slot_22_615a0003_copy_2018_09_04_2.jpg"
+      ]
+    },
+    {
+      "handle": "for-all-woman-kind-x-wc-necklace-in-gold",
+      "title": "Колье Womankind из золота",
+      "priceKopecks": 1320000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/broadcast/slot_22_615a0003_copy_2018_09_04_2.jpg",
+        "/images/bespoke/broadcast/prod_for_all_woman_kind_x_wc_neckla_7f436e.jpg",
+        "/images/bespoke/broadcast/slot_23_n_faw_g_2018_09_04_21_32_3.jpg"
+      ]
+    },
+    {
+      "handle": "for-all-woman-kind-x-wc-necklace-in-silver",
+      "title": "Колье Womankind из серебра",
+      "priceKopecks": 1320000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/broadcast/slot_23_n_faw_g_2018_09_04_21_32_3.jpg",
+        "/images/bespoke/broadcast/prod_for_all_woman_kind_x_wc_neckla_0965cf.jpg",
+        "/images/bespoke/broadcast/slot_24_n_faw_s_2018_09_04_21_32_3.jpg"
+      ]
+    },
+    {
+      "handle": "lumen-necklace-in-sterling-silver",
+      "title": "Колье Lumen из стерлингового серебра",
+      "priceKopecks": 1320000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/broadcast/slot_24_n_faw_s_2018_09_04_21_32_3.jpg",
+        "/images/bespoke/broadcast/prod_lumen_necklace_in_sterling_sil_ce80dc.jpg",
+        "/images/bespoke/broadcast/slot_25_n_lumen_s_c70f619d_e16f_4e.jpg"
+      ]
+    },
+    {
+      "handle": "amphora-necklace-in-sterling-silver",
+      "title": "Колье Amphora из стерлингового серебра",
+      "priceKopecks": 1130000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/broadcast/slot_25_n_lumen_s_c70f619d_e16f_4e.jpg",
+        "/images/bespoke/broadcast/prod_amphora_necklace_in_sterling_s_ae1405.jpg",
+        "/images/bespoke/broadcast/slot_26_n_amphora_s_2_359a9c31_e08.jpg"
+      ]
+    },
+    {
+      "handle": "the-kiss-necklace-in-sterling-silver",
+      "title": "Колье «Поцелуй» из стерлингового серебра",
+      "priceKopecks": 1180000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/broadcast/slot_26_n_amphora_s_2_359a9c31_e08.jpg",
+        "/images/bespoke/broadcast/prod_the_kiss_necklace_in_sterling__f3f545.jpg",
+        "/images/bespoke/broadcast/slot_27_n_thekiss_s_2_3b1fdd82_cf8.jpg"
+      ]
+    },
+    {
+      "handle": "good-vibrations",
+      "title": "Slide image",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/broadcast/prod_good_vibrations_ae2938.jpg"
+      ]
+    },
+    {
+      "handle": "cosmic-confetti",
+      "title": "Slide image",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/broadcast/prod_good_vibrations_ae2938.jpg",
+        "/images/bespoke/broadcast/prod_cosmic_confetti_4b48c5.jpg",
+        "/images/bespoke/broadcast/prod_marcel_signet_ring_in_sterling_406529.jpg"
+      ]
+    },
+    {
+      "handle": "marcel-signet-ring-in-sterling-silver",
+      "title": "Slide image",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/broadcast/prod_marcel_signet_ring_in_sterling_406529.jpg"
+      ]
+    },
+    {
+      "handle": "you-grow-girl",
+      "title": "Плавность линий",
+      "priceKopecks": 1930000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/broadcast/prod_good_vibrations_ae2938.jpg",
+        "/images/bespoke/broadcast/prod_you_grow_girl_4b2c0e.jpg",
+        "/images/bespoke/broadcast/slot_39_250208_holuna_studioshoot0.jpg"
+      ]
+    },
+    {
+      "handle": "sunbeam",
+      "title": "Солнцестояние",
+      "priceKopecks": 1880000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/broadcast/slot_39_250208_holuna_studioshoot0.jpg",
+        "/images/bespoke/broadcast/prod_sunbeam_d98d5d.jpg",
+        "/images/bespoke/broadcast/slot_40_250208_holuna_studioshoot2.jpg"
+      ]
+    },
+    {
+      "handle": "stand-strong",
+      "title": "Священный камень",
+      "priceKopecks": 2070000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/broadcast/slot_40_250208_holuna_studioshoot2.jpg",
+        "/images/bespoke/broadcast/prod_stand_strong_f812ad.jpg",
+        "/images/bespoke/broadcast/slot_41_250208_holuna_studioshoot2.jpg"
+      ]
+    },
+    {
+      "handle": "soul-motion",
+      "title": "Тихая муза",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/broadcast/slot_41_250208_holuna_studioshoot2.jpg",
+        "/images/bespoke/broadcast/prod_soul_motion_78609d.jpg",
+        "/images/bespoke/broadcast/slot_42_250208_holuna_studioshoot2.jpg"
+      ]
+    }
+  ],
+  "symmetry-demo": [
+    {
+      "handle": "sunsets-seaaq-77-forever-tankini",
+      "title": "Обычная цена",
+      "priceKopecks": 1010000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/symmetry/prod_sunsets_seaaq_77_forever_tanki_f47f5a.jpg"
+      ]
+    },
+    {
+      "handle": "sunsets-blck-51-muse-halter",
+      "title": "Предзаказ",
+      "priceKopecks": 940000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/symmetry/prod_sunsets_seaaq_77_forever_tanki_f47f5a.jpg",
+        "/images/bespoke/symmetry/prod_sunsets_blck_51_muse_halter_bf4d25.jpg"
+      ]
+    },
+    {
+      "handle": "sunsets-seaaq-24b-bali-bottom",
+      "title": "Обычная цена",
+      "priceKopecks": 675000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/symmetry/prod_sunsets_blck_51_muse_halter_bf4d25.jpg",
+        "/images/bespoke/symmetry/prod_sunsets_seaaq_24b_bali_bottom_7dd18d.jpg",
+        "/images/bespoke/symmetry/prod_swim_systems_momir_b310_hazel__d7d071.jpg"
+      ]
+    },
+    {
+      "handle": "swim-systems-momir-t525-bridget-bandeau",
+      "title": "Обычная цена",
+      "priceKopecks": 870000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/symmetry/prod_sunsets_seaaq_24b_bali_bottom_7dd18d.jpg",
+        "/images/bespoke/symmetry/prod_swim_systems_momir_t525_bridge_32e532.jpg"
+      ]
+    },
+    {
+      "handle": "sunsets-soupa-119-grace-one-piece",
+      "title": "Обычная цена",
+      "priceKopecks": 1390000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/symmetry/prod_swim_systems_momir_t525_bridge_32e532.jpg",
+        "/images/bespoke/symmetry/prod_sunsets_soupa_119_grace_one_pi_91c37c.jpg"
+      ]
+    },
+    {
+      "handle": "swim-systems-shadow-t570-nora-tankini",
+      "title": "Обычная цена",
+      "priceKopecks": 1060000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/symmetry/prod_sunsets_soupa_119_grace_one_pi_91c37c.jpg",
+        "/images/bespoke/symmetry/prod_swim_systems_shadow_t570_nora__10e62d.jpg"
+      ]
+    },
+    {
+      "handle": "sunsets-seaaq-68t-brandi-bralette",
+      "title": "Обычная цена",
+      "priceKopecks": 775000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/symmetry/prod_swim_systems_shadow_t570_nora__10e62d.jpg",
+        "/images/bespoke/symmetry/prod_sunsets_seaaq_68t_brandi_brale_7420db.jpg"
+      ]
+    },
+    {
+      "handle": "swim-systems-wildflower-meadow-b317-holly-tie-side",
+      "title": "Обычная цена",
+      "priceKopecks": 725000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/symmetry/prod_sunsets_seaaq_68t_brandi_brale_7420db.jpg",
+        "/images/bespoke/symmetry/prod_swim_systems_wildflower_meadow_d6191d.jpg"
+      ]
+    },
+    {
+      "handle": "sunsets-blck-23b-wild-thing-bottom",
+      "title": "Обычная цена",
+      "priceKopecks": 605000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/symmetry/prod_swim_systems_wildflower_meadow_d6191d.jpg",
+        "/images/bespoke/symmetry/prod_sunsets_blck_23b_wild_thing_bo_ed8940.jpg"
+      ]
+    },
+    {
+      "handle": "swim-systems-shadow-b375-cora-tie-back",
+      "title": "Обычная цена",
+      "priceKopecks": 870000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/symmetry/prod_sunsets_blck_23b_wild_thing_bo_ed8940.jpg",
+        "/images/bespoke/symmetry/prod_swim_systems_shadow_b375_cora__79e869.jpg"
+      ]
+    },
+    {
+      "handle": "sunsets-seaaq-40b-sporty-swim-skirt",
+      "title": "Обычная цена",
+      "priceKopecks": 795000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/symmetry/prod_swim_systems_shadow_b375_cora__79e869.jpg",
+        "/images/bespoke/symmetry/prod_sunsets_seaaq_40b_sporty_swim__6dbcca.jpg"
+      ]
+    },
+    {
+      "handle": "b-swim-benga-l38-cove-hi-waist",
+      "title": "Предзаказ",
+      "priceKopecks": 795000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/symmetry/prod_sunsets_seaaq_40b_sporty_swim__6dbcca.jpg",
+        "/images/bespoke/symmetry/prod_b_swim_benga_l38_cove_hi_waist_188f38.jpg"
+      ]
+    },
+    {
+      "handle": "b-swim-benga-l11-salty-side-tie",
+      "title": "Обычная цена",
+      "priceKopecks": 775000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/symmetry/prod_b_swim_benga_l38_cove_hi_waist_188f38.jpg",
+        "/images/bespoke/symmetry/prod_b_swim_benga_l11_salty_side_ti_7d1a37.jpg"
+      ]
+    },
+    {
+      "handle": "b-swim-cosde-l25-rip-tide-hipster",
+      "title": "Обычная цена",
+      "priceKopecks": 725000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/symmetry/prod_b_swim_benga_l11_salty_side_ti_7d1a37.jpg",
+        "/images/bespoke/symmetry/prod_b_swim_cosde_l25_rip_tide_hips_5da94b.jpg"
+      ]
+    },
+    {
+      "handle": "b-swim-fire-u64-deep-sea-tri",
+      "title": "Предзаказ",
+      "priceKopecks": 870000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/symmetry/prod_b_swim_cosde_l25_rip_tide_hips_5da94b.jpg",
+        "/images/bespoke/symmetry/prod_b_swim_fire_u64_deep_sea_tri_278816.jpg"
+      ]
+    },
+    {
+      "handle": "b-swim-fire-l10-valencia-v-bottom",
+      "title": "Обычная цена",
+      "priceKopecks": 870000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/symmetry/prod_b_swim_fire_u64_deep_sea_tri_278816.jpg",
+        "/images/bespoke/symmetry/prod_b_swim_fire_l10_valencia_v_bot_8289a1.jpg"
+      ]
+    },
+    {
+      "handle": "swim-systems-bebot-t516-maya-underwire",
+      "title": "Предзаказ",
+      "priceKopecks": 910000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/symmetry/prod_swim_systems_bebot_t516_maya_u_a09f43.jpg"
+      ]
+    },
+    {
+      "handle": "sunsets-cacod-50-carmen-underwire",
+      "title": "Обычная цена",
+      "priceKopecks": 960000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/symmetry/prod_swim_systems_bebot_t516_maya_u_a09f43.jpg",
+        "/images/bespoke/symmetry/prod_sunsets_cacod_50_carmen_underw_5279c7.jpg"
+      ]
+    },
+    {
+      "handle": "sunsets-gypbr-949-bora-board-short",
+      "title": "Предзаказ",
+      "priceKopecks": 655000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/symmetry/prod_sunsets_cacod_50_carmen_underw_5279c7.jpg",
+        "/images/bespoke/symmetry/prod_sunsets_gypbr_949_bora_board_s_aba154.jpg"
+      ]
+    },
+    {
+      "handle": "swim-systems-momir-b310-hazel-hipster",
+      "title": "Обычная цена",
+      "priceKopecks": 745000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/symmetry/prod_sunsets_gypbr_949_bora_board_s_aba154.jpg",
+        "/images/bespoke/symmetry/prod_swim_systems_momir_b310_hazel__d7d071.jpg"
+      ]
+    },
+    {
+      "handle": "gift-card",
+      "title": "Подарочный сертификат",
+      "priceKopecks": 2500000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/symmetry/prod_b_swim_fire_u64_deep_sea_tri_278816.jpg",
+        "/images/bespoke/symmetry/prod_gift_card_d76b35.jpg"
+      ]
+    }
+  ],
+  "borders-demo": [
+    {
+      "handle": "bomber-jacket",
+      "title": "Нейлоновый бомбер свободного кроя",
+      "priceKopecks": 1600000,
+      "compareAtPriceKopecks": 1880000,
+      "images": [
+        "/images/bespoke/borders/mega-city-trail.jpg",
+        "/images/bespoke/borders/prod-loose-knit-vest.jpg",
+        "/images/bespoke/borders/prod-bomber-jacket.jpg",
+        "/images/bespoke/borders/prod-loose-crewneck-forest.jpg"
+      ]
+    },
+    {
+      "handle": "fisherman-beanie-1",
+      "title": "Шапка-бини в рубчик · Чёрный",
+      "priceKopecks": 249000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/borders/prod-beanie-alt.jpg"
+      ]
+    },
+    {
+      "handle": "utility-overshirt-1",
+      "title": "Утилитарный овершот · Олива",
+      "priceKopecks": 828000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/borders/prod-utility-overshirt-olive.jpg"
+      ]
+    },
+    {
+      "handle": "shirts",
+      "title": "Классическая рубашка из поплина",
+      "priceKopecks": 828000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/borders/prod-utility-overshirt-olive.jpg",
+        "/images/bespoke/borders/prod-crisp-poplin-shirt.jpg",
+        "/images/bespoke/borders/prod-long-puffer-jacket.jpg"
+      ]
+    },
+    {
+      "handle": "utility-overshirt",
+      "title": "Утилитарный овершот · Графит",
+      "priceKopecks": 828000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/borders/prod-crisp-poplin-shirt.jpg",
+        "/images/bespoke/borders/prod-utility-overshirt-charcoal.jpg"
+      ]
+    },
+    {
+      "handle": "terry-cuban-shirt",
+      "title": "Махровая рубашка с кубинским воротником",
+      "priceKopecks": 644000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/borders/prod-utility-overshirt-charcoal.jpg",
+        "/images/bespoke/borders/prod-terry-cuban-shirt.jpg",
+        "/images/bespoke/borders/prod-crisp-poplin-shirt.jpg"
+      ]
+    },
+    {
+      "handle": "loose-t-shirt-2",
+      "title": "Свободная футболка · Сланец",
+      "priceKopecks": 368000,
+      "compareAtPriceKopecks": 460000,
+      "images": [
+        "/images/bespoke/borders/prod-terry-cuban-shirt.jpg",
+        "/images/bespoke/borders/prod-loose-tee-slate.jpg"
+      ]
+    },
+    {
+      "handle": "loose-knit-cardigan",
+      "title": "Объёмный вязаный кардиган",
+      "priceKopecks": 920000,
+      "compareAtPriceKopecks": 1270000,
+      "images": [
+        "/images/bespoke/borders/prod-loose-tee-slate.jpg",
+        "/images/bespoke/borders/prod-loose-knit-cardigan.jpg"
+      ]
+    },
+    {
+      "handle": "zipped-overshirt",
+      "title": "Овершот на металлической молнии",
+      "priceKopecks": 828000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/borders/prod-loose-knit-cardigan.jpg",
+        "/images/bespoke/borders/prod-zipped-overshirt-black.jpg"
+      ]
+    },
+    {
+      "handle": "utility-overshirt-2",
+      "title": "Утилитарный овершот · Песочный",
+      "priceKopecks": 828000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/borders/prod-zipped-overshirt-black.jpg",
+        "/images/bespoke/borders/prod-utility-overshirt-sand.jpg"
+      ]
+    },
+    {
+      "handle": "loose-knit-vest",
+      "title": "Свободный вязаный жилет",
+      "priceKopecks": 644000,
+      "compareAtPriceKopecks": 966000,
+      "images": [
+        "/images/bespoke/borders/prod-utility-overshirt-sand.jpg",
+        "/images/bespoke/borders/prod-loose-knit-vest.jpg"
+      ]
+    },
+    {
+      "handle": "overshirt-zip",
+      "title": "Плотный овершот на молнии",
+      "priceKopecks": 1320000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/borders/prod-bomber-jacket.jpg",
+        "/images/bespoke/borders/prod-overshirt-zip-fleece.jpg"
+      ]
+    },
+    {
+      "handle": "long-puffer-jacket",
+      "title": "Длинный зимний пуховик",
+      "priceKopecks": 2630000,
+      "compareAtPriceKopecks": 3010000,
+      "images": [
+        "/images/bespoke/borders/prod-overshirt-zip-fleece.jpg",
+        "/images/bespoke/borders/prod-long-puffer-jacket.jpg",
+        "/images/bespoke/borders/prod-loose-crewneck-heather.jpg"
+      ]
+    },
+    {
+      "handle": "loose-crewneck",
+      "title": "Свободный свитшот · Серый меланж",
+      "priceKopecks": 828000,
+      "compareAtPriceKopecks": 1130000,
+      "images": [
+        "/images/bespoke/borders/prod-bomber-jacket.jpg",
+        "/images/bespoke/borders/prod-loose-crewneck-heather.jpg"
+      ]
+    },
+    {
+      "handle": "terry-shorts",
+      "title": "Махровые шорты свободного кроя",
+      "priceKopecks": 460000,
+      "compareAtPriceKopecks": 598000,
+      "images": [
+        "/images/bespoke/borders/prod-long-puffer-jacket.jpg",
+        "/images/bespoke/borders/prod-terry-shorts.jpg"
+      ]
+    },
+    {
+      "handle": "fisherman-beanie",
+      "title": "Шапка-бини в рубчик · Графит",
+      "priceKopecks": 249000,
+      "compareAtPriceKopecks": 368000,
+      "images": [
+        "/images/bespoke/borders/prod-terry-shorts.jpg",
+        "/images/bespoke/borders/prod-fisherman-beanie.jpg"
+      ]
+    },
+    {
+      "handle": "brand-sock",
+      "title": "Высокие спортивные носки в рубчик",
+      "priceKopecks": 92000,
+      "compareAtPriceKopecks": 138000,
+      "images": [
+        "/images/bespoke/borders/prod-fisherman-beanie.jpg",
+        "/images/bespoke/borders/prod-brand-sock.jpg"
+      ]
+    },
+    {
+      "handle": "regular-t-shirt",
+      "title": "Базовая хлопковая футболка",
+      "priceKopecks": 368000,
+      "compareAtPriceKopecks": 460000,
+      "images": [
+        "/images/bespoke/borders/prod-brand-sock.jpg",
+        "/images/bespoke/borders/prod-regular-tshirt-white.jpg"
+      ]
+    },
+    {
+      "handle": "casual-trousers-herr",
+      "title": "Свободные брюки в ёлочку",
+      "priceKopecks": 828000,
+      "compareAtPriceKopecks": 1180000,
+      "images": [
+        "/images/bespoke/borders/prod-regular-tshirt-white.jpg",
+        "/images/bespoke/borders/prod-casual-trousers-herr.jpg"
+      ]
+    },
+    {
+      "handle": "loose-crewneck-2",
+      "title": "Свободный свитшот · Хвойный",
+      "priceKopecks": 828000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/borders/prod-loose-crewneck-heather.jpg",
+        "/images/bespoke/borders/prod-loose-crewneck-forest.jpg"
+      ]
+    },
+    {
+      "handle": "loose-t-shirt-1",
+      "title": "Свободная футболка · Песочный",
+      "priceKopecks": 368000,
+      "compareAtPriceKopecks": 460000,
+      "images": [
+        "/images/bespoke/borders/prod-terry-cuban-shirt.jpg",
+        "/images/bespoke/borders/prod-loose-tshirt-sand.jpg"
+      ]
+    }
+  ],
+  "copenhagen-demo": [
+    {
+      "handle": "copy-of-gentle-striped-shorts",
+      "title": "Мягкие шорты в полоску",
+      "priceKopecks": 325000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/copenhagen/prod_woven_shoulder_tote_9f23cb.jpg",
+        "/images/bespoke/copenhagen/prod_copy_of_gentle_striped_shorts_b5984b.jpg"
+      ]
+    },
+    {
+      "handle": "tailored-culottes",
+      "title": "Кюлоты классического кроя",
+      "priceKopecks": 225000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/copenhagen/prod_checked_tie_front_top_481932.jpg",
+        "/images/bespoke/copenhagen/prod_tailored_culottes_a27a05.jpg"
+      ]
+    },
+    {
+      "handle": "strap-midi-dress-with-gathered-waist",
+      "title": "Платье миди на бретелях",
+      "priceKopecks": 235000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/copenhagen/prod_life_print_shift_dress_with_lo_7b97c7.jpg",
+        "/images/bespoke/copenhagen/prod_strap_midi_dress_with_gathered_ff13d8.jpg"
+      ]
+    },
+    {
+      "handle": "sleeveless-knit-vest",
+      "title": "Классическая белая футболка",
+      "priceKopecks": 195000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/copenhagen/prod_sleeveless_knit_vest_8917e3.jpg"
+      ]
+    },
+    {
+      "handle": "oversized-utility-tote",
+      "title": "Объёмная практичная сумка-тоут",
+      "priceKopecks": 345000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/copenhagen/prod_sleeveless_knit_vest_8917e3.jpg",
+        "/images/bespoke/copenhagen/prod_oversized_utility_tote_71745b.jpg"
+      ]
+    },
+    {
+      "handle": "checked-tie-front-top",
+      "title": "Повседневное худи свободного кроя",
+      "priceKopecks": 195000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/copenhagen/prod_oversized_utility_tote_71745b.jpg",
+        "/images/bespoke/copenhagen/prod_checked_tie_front_top_481932.jpg",
+        "/images/bespoke/copenhagen/prod_casual_cap_sleeve_top_d76329.jpg"
+      ]
+    },
+    {
+      "handle": "life-print-shift-dress-with-long-sleeves",
+      "title": "Платье прямого кроя",
+      "priceKopecks": 360000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/copenhagen/prod_tailored_culottes_a27a05.jpg",
+        "/images/bespoke/copenhagen/prod_life_print_shift_dress_with_lo_7b97c7.jpg",
+        "/images/bespoke/copenhagen/prod_ribbed_mock_neck_top_bf2749.jpg",
+        "/images/bespoke/copenhagen/prod_stripe_texture_shift_dress_1a6123.jpg"
+      ]
+    },
+    {
+      "handle": "braided-handle-basket-tote",
+      "title": "Плетёная сумка-корзина с витыми ручками",
+      "priceKopecks": 390000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/copenhagen/prod_life_print_shift_dress_with_lo_7b97c7.jpg",
+        "/images/bespoke/copenhagen/prod_braided_handle_basket_tote_16bcea.jpg"
+      ]
+    },
+    {
+      "handle": "collared-button-up-shirt",
+      "title": "Нежная рубашка в полоску",
+      "priceKopecks": 205000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/copenhagen/prod_braided_handle_basket_tote_16bcea.jpg",
+        "/images/bespoke/copenhagen/prod_collared_button_up_shirt_7688ba.jpg",
+        "/images/bespoke/copenhagen/prod_stripe_texture_shift_dress_1a6123.jpg",
+        "/images/bespoke/copenhagen/prod_classic_straight_jeans_43fe0f.jpg"
+      ]
+    },
+    {
+      "handle": "stripe-texture-shift-dress",
+      "title": "Фактурное прямое платье в полоску",
+      "priceKopecks": 325000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/copenhagen/prod_collared_button_up_shirt_7688ba.jpg",
+        "/images/bespoke/copenhagen/prod_stripe_texture_shift_dress_1a6123.jpg",
+        "/images/bespoke/copenhagen/prod_copy_of_cloud_soft_shorts_8d80f0.jpg",
+        "/images/bespoke/copenhagen/prod_wide_collar_blouse_1b9a39.jpg"
+      ]
+    },
+    {
+      "handle": "sleeveless-scoop-neck-maxi-dress",
+      "title": "Платье миди без рукавов",
+      "priceKopecks": 235000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/copenhagen/prod_stripe_texture_shift_dress_1a6123.jpg",
+        "/images/bespoke/copenhagen/prod_sleeveless_scoop_neck_maxi_dre_6ee5f4.jpg",
+        "/images/bespoke/copenhagen/prod_strap_midi_dress_with_gathered_ff13d8.jpg"
+      ]
+    },
+    {
+      "handle": "embroidered-zip-pouch",
+      "title": "Косметичка на молнии с вышивкой",
+      "priceKopecks": 215000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/copenhagen/prod_sleeveless_scoop_neck_maxi_dre_6ee5f4.jpg",
+        "/images/bespoke/copenhagen/prod_embroidered_zip_pouch_69d299.jpg"
+      ]
+    },
+    {
+      "handle": "classic-white-tee",
+      "title": "Классическая белая футболка",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/copenhagen/slot_1_rectangle_5_10_jpg.jpg"
+      ]
+    },
+    {
+      "handle": "belted-paperbag-trousers",
+      "title": "Брюки с высокой талией и поясом",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/copenhagen/slot_1_rectangle_5_10_jpg.jpg"
+      ]
+    },
+    {
+      "handle": "ribbed-mock-neck-top",
+      "title": "Базовая футболка оливкового цвета",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/copenhagen/prod_ribbed_mock_neck_top_bf2749.jpg"
+      ]
+    },
+    {
+      "handle": "mini-zip-cord-bag",
+      "title": "Вельветовая мини-сумка на молнии",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/copenhagen/prod_life_print_shift_dress_with_lo_7b97c7.jpg",
+        "/images/bespoke/copenhagen/prod_mini_zip_cord_bag_4353a1.jpg"
+      ]
+    },
+    {
+      "handle": "copy-of-cloud-soft-shorts",
+      "title": "Лёгкие шорты Serenity",
+      "priceKopecks": 350000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/copenhagen/prod_copy_of_cloud_soft_shorts_8d80f0.jpg",
+        "/images/bespoke/copenhagen/prod_copy_of_casual_wide_leg_trouse_3c7484.jpg"
+      ]
+    },
+    {
+      "handle": "woven-shoulder-tote",
+      "title": "Плетёная сумка-тоут на плечо",
+      "priceKopecks": 360000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/copenhagen/prod_collared_button_up_shirt_7688ba.jpg",
+        "/images/bespoke/copenhagen/prod_woven_shoulder_tote_9f23cb.jpg"
+      ]
+    },
+    {
+      "handle": "copy-of-casual-wide-leg-trousers",
+      "title": "Повседневные широкие брюки",
+      "priceKopecks": 275000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/copenhagen/prod_copy_of_gentle_striped_shorts_b5984b.jpg",
+        "/images/bespoke/copenhagen/prod_copy_of_casual_wide_leg_trouse_3c7484.jpg"
+      ]
+    },
+    {
+      "handle": "classic-straight-jeans",
+      "title": "Ультрамягкие свободные шорты",
+      "priceKopecks": 350000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/copenhagen/prod_copy_of_cloud_soft_shorts_8d80f0.jpg",
+        "/images/bespoke/copenhagen/prod_classic_straight_jeans_43fe0f.jpg"
+      ]
+    },
+    {
+      "handle": "casual-cap-sleeve-top",
+      "title": "Струящаяся рубашка на пуговицах",
+      "priceKopecks": 145000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/copenhagen/prod_collared_button_up_shirt_7688ba.jpg",
+        "/images/bespoke/copenhagen/prod_casual_cap_sleeve_top_d76329.jpg"
+      ]
+    },
+    {
+      "handle": "wide-collar-blouse",
+      "title": "Базовый лонгслив нейтрального оттенка",
+      "priceKopecks": 225000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/copenhagen/prod_checked_tie_front_top_481932.jpg",
+        "/images/bespoke/copenhagen/prod_wide_collar_blouse_1b9a39.jpg"
+      ]
+    }
+  ],
+  "beyours-demo": [
+    {
+      "handle": "enzyme-cleanser",
+      "title": "Энзимное средство для умывания",
+      "priceKopecks": 590000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/beyours/prod_enzyme_cleanser_389fe3.jpg"
+      ]
+    },
+    {
+      "handle": "balancing-toner",
+      "title": "Магазин",
+      "priceKopecks": 540000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/beyours/prod_s_energy_d2d152.jpg",
+        "/images/bespoke/beyours/slot_36_dr_barbara_sturm_cleanser_.jpg"
+      ]
+    },
+    {
+      "handle": "nourishing-oil-cleanser",
+      "title": "Питательное гидрофильное масло",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/beyours/prod_glow_drops_fbe21d.jpg"
+      ]
+    },
+    {
+      "handle": "sun-drops",
+      "title": "Солнцезащитные капли",
+      "priceKopecks": 1225000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/beyours/prod_sun_drops_a0e7f3.jpg"
+      ]
+    },
+    {
+      "handle": "glow-drops",
+      "title": "Капли для сияния кожи",
+      "priceKopecks": 1225000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/beyours/prod_glow_drops_fbe21d.jpg"
+      ]
+    },
+    {
+      "handle": "calming-serum",
+      "title": "Магазин",
+      "priceKopecks": 1860000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/beyours/prod_calming_serum_ae12cd.jpg",
+        "/images/bespoke/beyours/prod_s_energy_d2d152.jpg"
+      ]
+    },
+    {
+      "handle": "resurfacing-serum",
+      "title": "Обновляющая сыворотка для кожи",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/beyours/prod_glow_drops_fbe21d.jpg"
+      ]
+    },
+    {
+      "handle": "snow-lotus-lifting-serum",
+      "title": "Цена со скидкой",
+      "priceKopecks": 590000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/beyours/prod_snow_lotus_lifting_serum_a7a23a.jpg",
+        "/images/bespoke/beyours/prod_the_good_c_vitamin_c_serum_6ddca7.jpg"
+      ]
+    },
+    {
+      "handle": "snow-lotus-lifting-cream",
+      "title": "Лифтинг-крем со снежным лотосом",
+      "priceKopecks": 610000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/beyours/prod_calming_serum_ae12cd.jpg"
+      ]
+    },
+    {
+      "handle": "water-lock-moisturizer",
+      "title": "Увлажняющий крем с фиксацией влаги",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/beyours/prod_glow_drops_fbe21d.jpg"
+      ]
+    },
+    {
+      "handle": "creme-riche",
+      "title": "Открыть коллекцию",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/beyours/prod_baby_kids_body_set_b9cbb4.jpg",
+        "/images/bespoke/beyours/prod_creme_riche_fe406f.jpg"
+      ]
+    },
+    {
+      "handle": "face-cream",
+      "title": "Крем для лица",
+      "priceKopecks": 1470000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/beyours/slot_35_dr_barbara_sturm_face_crea.jpg",
+        "/images/bespoke/beyours/prod_s_energy_d2d152.jpg",
+        "/images/bespoke/beyours/prod_creme_riche_fe406f.jpg",
+        "/images/bespoke/beyours/slot_20_hero_11_jpg.jpg",
+        "/images/bespoke/beyours/prod_cleanser_e47520.jpg",
+        "/images/bespoke/beyours/prod_face_cream_708d7e.jpg",
+        "/images/bespoke/beyours/prod_the_glow_kit_f21b76.jpg",
+        "/images/bespoke/beyours/slot_34_dr_barbara_sturm_hyaluroni.jpg"
+      ]
+    },
+    {
+      "handle": "baby-kids-body-set",
+      "title": "Детский набор для ухода за телом",
+      "priceKopecks": 980000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/beyours/prod_baby_kids_body_set_b9cbb4.jpg"
+      ]
+    },
+    {
+      "handle": "the-good-c-vitamin-c-serum",
+      "title": "Знакомьтесь: сыворотка The Good C",
+      "priceKopecks": 980000,
+      "compareAtPriceKopecks": 1225000,
+      "images": [
+        "/images/bespoke/beyours/prod_the_good_c_vitamin_c_serum_6ddca7.jpg",
+        "/images/bespoke/beyours/prod_night_serum_b6ea25.jpg"
+      ]
+    },
+    {
+      "handle": "hyaluronic-serum",
+      "title": "Гиалуроновая сыворотка",
+      "priceKopecks": 2550000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/beyours/slot_34_dr_barbara_sturm_hyaluroni.jpg",
+        "/images/bespoke/beyours/prod_hyaluronic_serum_91e3d3.jpg",
+        "/images/bespoke/beyours/slot_20_hero_11_jpg.jpg",
+        "/images/bespoke/beyours/prod_the_glow_kit_f21b76.jpg",
+        "/images/bespoke/beyours/slot_36_dr_barbara_sturm_cleanser_.jpg"
+      ]
+    },
+    {
+      "handle": "cleanser",
+      "title": "Очищение",
+      "priceKopecks": 540000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/beyours/slot_36_dr_barbara_sturm_cleanser_.jpg",
+        "/images/bespoke/beyours/slot_20_hero_11_jpg.jpg",
+        "/images/bespoke/beyours/prod_hyaluronic_serum_91e3d3.jpg",
+        "/images/bespoke/beyours/prod_cleanser_e47520.jpg",
+        "/images/bespoke/beyours/prod_the_glow_kit_f21b76.jpg"
+      ]
+    },
+    {
+      "handle": "anti-pollution-drops",
+      "title": "Защитные капли от стресса мегаполиса",
+      "priceKopecks": 1225000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/beyours/prod_anti_pollution_drops_e9412f.jpg"
+      ]
+    },
+    {
+      "handle": "night-serum",
+      "title": "Открыть ночной уход",
+      "priceKopecks": 2645000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/beyours/prod_night_serum_b6ea25.jpg",
+        "/images/bespoke/beyours/prod_face_cream_708d7e.jpg",
+        "/images/bespoke/beyours/prod_the_good_c_vitamin_c_serum_6ddca7.jpg",
+        "/images/bespoke/beyours/prod_hyaluronic_serum_91e3d3.jpg",
+        "/images/bespoke/beyours/prod_creme_riche_fe406f.jpg"
+      ]
+    },
+    {
+      "handle": "anti-aging-body-cream",
+      "title": "Антивозрастной крем для тела",
+      "priceKopecks": 930000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/beyours/prod_anti_aging_body_cream_cd7c7e.jpg"
+      ]
+    },
+    {
+      "handle": "body-brush-soft",
+      "title": "Щётка для тела — мягкая",
+      "priceKopecks": 295000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/beyours/prod_body_brush_soft_72382c.jpg"
+      ]
+    },
+    {
+      "handle": "body-brush-medium",
+      "title": "Щётка для тела — средняя жёсткость",
+      "priceKopecks": 295000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/beyours/prod_body_brush_medium_5788ec.jpg"
+      ]
+    },
+    {
+      "handle": "bouti-gua-sha",
+      "title": "Скребок гуаша Bouti",
+      "priceKopecks": 470000,
+      "compareAtPriceKopecks": 590000,
+      "images": [
+        "/images/bespoke/beyours/prod_bouti_gua_sha_4ca773.jpg"
+      ]
+    },
+    {
+      "handle": "balancing-shampoo",
+      "title": "Балансирующий шампунь",
+      "priceKopecks": 540000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/beyours/prod_balancing_shampoo_27130a.jpg"
+      ]
+    },
+    {
+      "handle": "super-anti-aging-shampoo",
+      "title": "Интенсивный антивозрастной шампунь",
+      "priceKopecks": 540000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/beyours/prod_super_anti_aging_shampoo_668e91.jpg"
+      ]
+    },
+    {
+      "handle": "anti-hair-fall-shampoo",
+      "title": "Шампунь против выпадения волос",
+      "priceKopecks": 540000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/beyours/prod_anti_hair_fall_shampoo_bc188a.jpg"
+      ]
+    },
+    {
+      "handle": "hydrating-conditioner",
+      "title": "Увлажняющий кондиционер",
+      "priceKopecks": 430000,
+      "compareAtPriceKopecks": 540000,
+      "images": [
+        "/images/bespoke/beyours/prod_hydrating_conditioner_e5c238.jpg"
+      ]
+    },
+    {
+      "handle": "repair-hair-mask",
+      "title": "Восстанавливающая маска для волос",
+      "priceKopecks": 590000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/beyours/prod_repair_hair_mask_05d6f8.jpg"
+      ]
+    },
+    {
+      "handle": "face-mask",
+      "title": "Маска для лица",
+      "priceKopecks": 930000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/beyours/prod_face_mask_8497d7.jpg"
+      ]
+    },
+    {
+      "handle": "discovery-kit",
+      "title": "Набор миниатюр для знакомства",
+      "priceKopecks": 930000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/beyours/prod_discovery_kit_0e878a.jpg"
+      ]
+    },
+    {
+      "handle": "the-glow-kit",
+      "title": "Воспользоваться предложением",
+      "priceKopecks": 1450000,
+      "compareAtPriceKopecks": 1815000,
+      "images": [
+        "/images/bespoke/beyours/prod_the_glow_kit_f21b76.jpg",
+        "/images/bespoke/beyours/prod_night_serum_b6ea25.jpg"
+      ]
+    },
+    {
+      "handle": "baby-kids-essentials-set",
+      "title": "Базовый набор для малышей и детей",
+      "priceKopecks": 635000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/beyours/prod_baby_kids_essentials_set_0f6c60.jpg"
+      ]
+    },
+    {
+      "handle": "x-lifting-mask",
+      "title": "Лифтинг-маска X-Lifting (набор из 5 шт.)",
+      "priceKopecks": 540000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/beyours/prod_x_lifting_mask_485f60.jpg"
+      ]
+    }
+  ],
+  "local-demo": [
+    {
+      "handle": "sliced-tomato-puree",
+      "title": "Пюре из резаных томатов",
+      "priceKopecks": 32000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/local/prod-tomato-puree.jpg"
+      ]
+    },
+    {
+      "handle": "keto-crunch",
+      "title": "Кето-кранч",
+      "priceKopecks": 46000,
+      "compareAtPriceKopecks": 55000,
+      "images": [
+        "/images/bespoke/local/prod-tomato-puree.jpg",
+        "/images/bespoke/local/prod-keto-crunch.jpg",
+        "/images/bespoke/local/recipe-vid-4.jpg",
+        "/images/bespoke/local/prod-pomegranate.jpg"
+      ]
+    },
+    {
+      "handle": "watermelon",
+      "title": "Арбуз",
+      "priceKopecks": 9500,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/local/prod-keto-crunch.jpg",
+        "/images/bespoke/local/prod-watermelon.jpg"
+      ]
+    },
+    {
+      "handle": "coconut-water-beverage",
+      "title": "Кокосовая вода",
+      "priceKopecks": 27500,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/local/prod-watermelon.jpg",
+        "/images/bespoke/local/prod-coconut-water.jpg"
+      ]
+    },
+    {
+      "handle": "power-breakfast",
+      "title": "Энергетический завтрак",
+      "priceKopecks": 19000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/local/prod-coconut-water.jpg",
+        "/images/bespoke/local/prod-power-breakfast.jpg",
+        "/images/bespoke/local/prod-hamburger.jpg"
+      ]
+    },
+    {
+      "handle": "chocolate-cookie",
+      "title": "Шоколадное печенье",
+      "priceKopecks": 83000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/local/prod-power-breakfast.jpg",
+        "/images/bespoke/local/prod-chocolate-cookie.jpg",
+        "/images/bespoke/local/prod-french-baguette.jpg"
+      ]
+    },
+    {
+      "handle": "pomegranate",
+      "title": "Гранат",
+      "priceKopecks": 46000,
+      "compareAtPriceKopecks": 64500,
+      "images": [
+        "/images/bespoke/local/prod-chocolate-cookie.jpg",
+        "/images/bespoke/local/prod-pomegranate.jpg",
+        "/images/bespoke/local/recipe-vid-5.jpg",
+        "/images/bespoke/local/prod-some-bread.jpg"
+      ]
+    },
+    {
+      "handle": "some-bread",
+      "title": "Ремесленный хлеб на закваске",
+      "priceKopecks": 23000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/local/prod-pomegranate.jpg",
+        "/images/bespoke/local/prod-some-bread.jpg",
+        "/images/bespoke/local/recipe-vid-6.jpg",
+        "/images/bespoke/local/prod-pantry-honey.jpg"
+      ]
+    },
+    {
+      "handle": "sandwitch-buns",
+      "title": "Булочка для сэндвича",
+      "priceKopecks": 9500,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/local/prod-some-bread.jpg",
+        "/images/bespoke/local/prod-sandwich-buns.jpg"
+      ]
+    },
+    {
+      "handle": "bread-sticks",
+      "title": "Хлебные палочки гриссини",
+      "priceKopecks": 60000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/local/prod-sandwich-buns.jpg",
+        "/images/bespoke/local/prod-bread-sticks.jpg"
+      ]
+    },
+    {
+      "handle": "white-sourdough",
+      "title": "Пшеничный хлеб на закваске",
+      "priceKopecks": 23000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/local/prod-bread-sticks.jpg",
+        "/images/bespoke/local/prod-white-sourdough.jpg"
+      ]
+    },
+    {
+      "handle": "french-baguette",
+      "title": "Французский багет",
+      "priceKopecks": 23000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/local/prod-white-sourdough.jpg",
+        "/images/bespoke/local/prod-french-baguette.jpg"
+      ]
+    },
+    {
+      "handle": "krownthemes-pizza",
+      "title": "Неаполитанская пицца",
+      "priceKopecks": 55000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/local/look-hot-pizza.jpg",
+        "/images/bespoke/local/cat-fresh-meals.jpg",
+        "/images/bespoke/local/recipe-vid-2.jpg",
+        "/images/bespoke/local/prod-greek-salad.jpg"
+      ]
+    },
+    {
+      "handle": "noodle-salad",
+      "title": "Салат с лапшой",
+      "priceKopecks": 55000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/local/cat-fresh-meals.jpg",
+        "/images/bespoke/local/prod-noodle-salad.jpg"
+      ]
+    },
+    {
+      "handle": "mega-sandwitch",
+      "title": "Мега-сэндвич",
+      "priceKopecks": 32000,
+      "compareAtPriceKopecks": 38500,
+      "images": [
+        "/images/bespoke/local/prod-noodle-salad.jpg",
+        "/images/bespoke/local/prod-mega-sandwich.jpg"
+      ]
+    },
+    {
+      "handle": "greek-salad",
+      "title": "Греческий салат",
+      "priceKopecks": 55000,
+      "compareAtPriceKopecks": 55000,
+      "images": [
+        "/images/bespoke/local/prod-mega-sandwich.jpg",
+        "/images/bespoke/local/prod-greek-salad.jpg",
+        "/images/bespoke/local/recipe-vid-3.jpg",
+        "/images/bespoke/local/prod-keto-crunch.jpg"
+      ]
+    },
+    {
+      "handle": "hamburger",
+      "title": "Гамбургер",
+      "priceKopecks": 32000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/local/prod-greek-salad.jpg",
+        "/images/bespoke/local/prod-hamburger.jpg"
+      ]
+    },
+    {
+      "handle": "cutting-board",
+      "title": "Разделочная доска",
+      "priceKopecks": 267000,
+      "compareAtPriceKopecks": 322000,
+      "images": [
+        "/images/bespoke/local/prod-cutting-board.jpg"
+      ]
+    },
+    {
+      "handle": "ptfe-trying-pan",
+      "title": "Антипригарная сковорода",
+      "priceKopecks": 736000,
+      "compareAtPriceKopecks": 1360000,
+      "images": [
+        "/images/bespoke/local/prod-cutting-board.jpg",
+        "/images/bespoke/local/prod-frying-pan.jpg"
+      ]
+    },
+    {
+      "handle": "solt-shakers",
+      "title": "Набор для соли и перца",
+      "priceKopecks": 138000,
+      "compareAtPriceKopecks": 276000,
+      "images": [
+        "/images/bespoke/local/prod-frying-pan.jpg",
+        "/images/bespoke/local/prod-salt-shakers.jpg"
+      ]
+    },
+    {
+      "handle": "kitchen-knifes",
+      "title": "Кухонные ножи",
+      "priceKopecks": 634000,
+      "compareAtPriceKopecks": 920000,
+      "images": [
+        "/images/bespoke/local/prod-salt-shakers.jpg",
+        "/images/bespoke/local/prod-kitchen-knives.jpg"
+      ]
+    },
+    {
+      "handle": "teapot",
+      "title": "Заварочный чайник",
+      "priceKopecks": 878000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/local/prod-kitchen-knives.jpg",
+        "/images/bespoke/local/prod-teapot.jpg"
+      ]
+    },
+    {
+      "handle": "kitchen-spoons",
+      "title": "Кухонные принадлежности",
+      "priceKopecks": 189000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/local/prod-teapot.jpg",
+        "/images/bespoke/local/prod-kitchen-spoons.jpg"
+      ]
+    },
+    {
+      "handle": "wooden-bowls",
+      "title": "Деревянные миски",
+      "priceKopecks": 138000,
+      "compareAtPriceKopecks": 230000,
+      "images": [
+        "/images/bespoke/local/prod-kitchen-spoons.jpg",
+        "/images/bespoke/local/prod-wooden-bowls.jpg"
+      ]
+    },
+    {
+      "handle": "potholder",
+      "title": "Кухонная прихватка",
+      "priceKopecks": 202500,
+      "compareAtPriceKopecks": 276000,
+      "images": [
+        "/images/bespoke/local/prod-wooden-bowls.jpg",
+        "/images/bespoke/local/prod-potholder.jpg"
+      ]
+    },
+    {
+      "handle": "chuck-eye-stea",
+      "title": "Стейк Чак Ай",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/local/prod-pantry-honey.jpg"
+      ]
+    }
+  ],
+  "pipeline-demo": [
+    {
+      "handle": "andre-luxe-cashmere-set",
+      "title": "Светлый чиа меланж",
+      "priceKopecks": 6560000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/pipeline/prod_andre_luxe_cashmere_set_2343c4.jpg"
+      ]
+    },
+    {
+      "handle": "cashmere-neck-square-black",
+      "title": "Чёрный оникс",
+      "priceKopecks": 910000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/pipeline/prod_andre_luxe_cashmere_set_2343c4.jpg",
+        "/images/bespoke/pipeline/prod_cashmere_neck_square_black_6c3db3.jpg",
+        "/images/bespoke/pipeline/prod_cashmere_neck_square_camel_48832b.jpg",
+        "/images/bespoke/pipeline/prod_layra_blouse_metallic_16dada.jpg"
+      ]
+    },
+    {
+      "handle": "cashmere-neck-square-camel",
+      "title": "Кэмел",
+      "priceKopecks": 910000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/pipeline/prod_cashmere_neck_square_black_6c3db3.jpg",
+        "/images/bespoke/pipeline/prod_cashmere_neck_square_camel_48832b.jpg"
+      ]
+    },
+    {
+      "handle": "anaise-vee-grey",
+      "title": "Устрично-серый меланж",
+      "priceKopecks": 3550000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/pipeline/prod_cashmere_neck_square_camel_48832b.jpg",
+        "/images/bespoke/pipeline/prod_anaise_vee_grey_99b382.jpg",
+        "/images/bespoke/pipeline/prod_anaise_vee_camel_brown_e7e2f0.jpg"
+      ]
+    },
+    {
+      "handle": "anaise-vee-camel-brown",
+      "title": "Tawny",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/pipeline/prod_anaise_vee_grey_99b382.jpg",
+        "/images/bespoke/pipeline/prod_anaise_vee_camel_brown_e7e2f0.jpg"
+      ]
+    },
+    {
+      "handle": "looker-layered-crop-crewneck-black-multi",
+      "title": "Black Multi",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/pipeline/prod_anaise_vee_camel_brown_e7e2f0.jpg",
+        "/images/bespoke/pipeline/prod_looker_layered_crop_crewneck_b_9b03f0.jpg",
+        "/images/bespoke/pipeline/prod_the_looker_layered_crop_crewne_503203.jpg"
+      ]
+    },
+    {
+      "handle": "looker-layered-crop-crewneck-camel",
+      "title": "Кэмел",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/pipeline/prod_looker_layered_crop_crewneck_b_9b03f0.jpg",
+        "/images/bespoke/pipeline/prod_looker_layered_crop_crewneck_c_533cdf.jpg"
+      ]
+    },
+    {
+      "handle": "looker-layered-crop-crewneck-grey-melange",
+      "title": "Grey Multi",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/pipeline/prod_looker_layered_crop_crewneck_c_533cdf.jpg",
+        "/images/bespoke/pipeline/prod_looker_layered_crop_crewneck_g_f5c480.jpg"
+      ]
+    },
+    {
+      "handle": "looker-layered-cropped-sweater-light-grey",
+      "title": "Серый меланж с белым нижним слоем",
+      "priceKopecks": 3080000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/pipeline/prod_looker_layered_crop_crewneck_g_f5c480.jpg",
+        "/images/bespoke/pipeline/prod_looker_layered_cropped_sweater_f2f143.jpg",
+        "/images/bespoke/pipeline/prod_the_looker_layered_crop_crewne_503203.jpg"
+      ]
+    },
+    {
+      "handle": "the-looker-layered-crop-crewneck",
+      "title": "Hessian with White",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/pipeline/prod_looker_layered_cropped_sweater_f2f143.jpg",
+        "/images/bespoke/pipeline/prod_the_looker_layered_crop_crewne_503203.jpg"
+      ]
+    },
+    {
+      "handle": "jenny-cardigan-ivory",
+      "title": "Кремовый меланж",
+      "priceKopecks": 4020000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/pipeline/prod_the_looker_layered_crop_crewne_503203.jpg",
+        "/images/bespoke/pipeline/prod_jenny_cardigan_ivory_a14832.jpg",
+        "/images/bespoke/pipeline/prod_jenny_cardigan_pink_5676b8.jpg"
+      ]
+    },
+    {
+      "handle": "jenny-cardigan-pink",
+      "title": "Nuevo Pink",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/pipeline/prod_jenny_cardigan_ivory_a14832.jpg",
+        "/images/bespoke/pipeline/prod_jenny_cardigan_pink_5676b8.jpg"
+      ]
+    },
+    {
+      "handle": "looker-layered-v-neck-taupe",
+      "title": "Otter Melange with White",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/pipeline/prod_jenny_cardigan_pink_5676b8.jpg",
+        "/images/bespoke/pipeline/prod_looker_layered_v_neck_taupe_892a29.jpg",
+        "/images/bespoke/pipeline/prod_looker_vneck_layered_sweater_l_1588ee.jpg"
+      ]
+    },
+    {
+      "handle": "looker-layered-v-neck-sail-blue",
+      "title": "Sail Blue",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/pipeline/prod_looker_layered_v_neck_taupe_892a29.jpg",
+        "/images/bespoke/pipeline/prod_looker_layered_v_neck_sail_blu_8fe4fe.jpg"
+      ]
+    },
+    {
+      "handle": "the-looker-layered-v-neck-damson-red",
+      "title": "Предзаказ",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/pipeline/prod_looker_layered_v_neck_sail_blu_8fe4fe.jpg",
+        "/images/bespoke/pipeline/prod_the_looker_layered_v_neck_dams_a62b56.jpg"
+      ]
+    },
+    {
+      "handle": "looker-vneck-layered-sweater-nude-white",
+      "title": "+10",
+      "priceKopecks": 3650000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/pipeline/prod_the_looker_layered_v_neck_dams_a62b56.jpg",
+        "/images/bespoke/pipeline/prod_looker_vneck_layered_sweater_n_455f22.jpg",
+        "/images/bespoke/pipeline/prod_looker_vneck_layered_sweater_l_1588ee.jpg"
+      ]
+    },
+    {
+      "handle": "looker-vneck-layered-sweater-light-pink-white-1",
+      "title": "Paloma W White Underlayer",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/pipeline/prod_looker_vneck_layered_sweater_n_455f22.jpg",
+        "/images/bespoke/pipeline/prod_looker_vneck_layered_sweater_l_1588ee.jpg"
+      ]
+    },
+    {
+      "handle": "eton-striped-looker-charcoal-ivory",
+      "title": "Pewter Melange Stripe",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/pipeline/prod_looker_vneck_layered_sweater_l_1588ee.jpg",
+        "/images/bespoke/pipeline/prod_eton_striped_looker_charcoal_i_b6ff80.jpg",
+        "/images/bespoke/pipeline/prod_eton_crew_looker_black_15eb82.jpg"
+      ]
+    },
+    {
+      "handle": "eton-crew-looker-cardamom",
+      "title": "Cardamom with White",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/pipeline/prod_eton_striped_looker_charcoal_i_b6ff80.jpg",
+        "/images/bespoke/pipeline/prod_eton_crew_looker_cardamom_16023a.jpg"
+      ]
+    },
+    {
+      "handle": "eton-crew-looker-brown",
+      "title": "Char Brown with White Underlayer",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/pipeline/prod_eton_crew_looker_cardamom_16023a.jpg",
+        "/images/bespoke/pipeline/prod_eton_crew_looker_brown_4f99db.jpg"
+      ]
+    },
+    {
+      "handle": "eton-crew-looker-beige",
+      "title": "Светлый чиа меланж с белым нижним слоем",
+      "priceKopecks": 3740000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/pipeline/prod_eton_crew_looker_brown_4f99db.jpg",
+        "/images/bespoke/pipeline/prod_eton_crew_looker_beige_85d58d.jpg",
+        "/images/bespoke/pipeline/prod_eton_crew_looker_black_15eb82.jpg"
+      ]
+    },
+    {
+      "handle": "eton-crew-looker-black",
+      "title": "Black Onyx with White Underlayer",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/pipeline/prod_eton_crew_looker_beige_85d58d.jpg",
+        "/images/bespoke/pipeline/prod_eton_crew_looker_black_15eb82.jpg"
+      ]
+    },
+    {
+      "handle": "thela-wrap-beige",
+      "title": "Сумеречный меланж",
+      "priceKopecks": 4680000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/pipeline/prod_eton_crew_looker_black_15eb82.jpg",
+        "/images/bespoke/pipeline/prod_thela_wrap_beige_8fd570.jpg"
+      ]
+    },
+    {
+      "handle": "havana-dress-washed-black",
+      "title": "Винтажный чёрный",
+      "priceKopecks": 3080000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/pipeline/prod_thela_wrap_beige_8fd570.jpg",
+        "/images/bespoke/pipeline/prod_havana_dress_washed_black_701f5b.jpg",
+        "/images/bespoke/pipeline/prod_havana_dress_washed_slate_24778e.jpg"
+      ]
+    },
+    {
+      "handle": "havana-dress-ivory",
+      "title": "Слоновая кость",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/pipeline/prod_havana_dress_washed_black_701f5b.jpg",
+        "/images/bespoke/pipeline/prod_havana_dress_ivory_96a603.jpg"
+      ]
+    },
+    {
+      "handle": "havana-dress-washed-slate",
+      "title": "Washed Slate",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/pipeline/prod_havana_dress_ivory_96a603.jpg",
+        "/images/bespoke/pipeline/prod_havana_dress_washed_slate_24778e.jpg"
+      ]
+    },
+    {
+      "handle": "roan-henley-looker-white",
+      "title": "Белый на белом",
+      "priceKopecks": 3080000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/pipeline/prod_havana_dress_washed_slate_24778e.jpg",
+        "/images/bespoke/pipeline/prod_roan_henley_looker_white_617ec0.jpg"
+      ]
+    },
+    {
+      "handle": "danon-shrunken-striped-crew",
+      "title": "Vermillion Stripe",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/pipeline/prod_roan_henley_looker_white_617ec0.jpg",
+        "/images/bespoke/pipeline/prod_danon_shrunken_striped_crew_477044.jpg",
+        "/images/bespoke/pipeline/prod_danon_shrunken_striped_crew_br_dabd13.jpg"
+      ]
+    },
+    {
+      "handle": "danon-shrunken-striped-crew-brown",
+      "title": "Полоска Таос",
+      "priceKopecks": 3460000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/pipeline/prod_danon_shrunken_striped_crew_477044.jpg",
+        "/images/bespoke/pipeline/prod_danon_shrunken_striped_crew_br_dabd13.jpg"
+      ]
+    },
+    {
+      "handle": "orian-tee-red",
+      "title": "Киноварь мультиколор",
+      "priceKopecks": 2800000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/pipeline/prod_danon_shrunken_striped_crew_br_dabd13.jpg",
+        "/images/bespoke/pipeline/prod_orian_tee_red_9afc98.jpg",
+        "/images/bespoke/pipeline/prod_orian_tee_white_0996e0.jpg"
+      ]
+    },
+    {
+      "handle": "orian-tee-white",
+      "title": "Морская соль",
+      "priceKopecks": 2800000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/pipeline/prod_orian_tee_red_9afc98.jpg",
+        "/images/bespoke/pipeline/prod_orian_tee_white_0996e0.jpg"
+      ]
+    },
+    {
+      "handle": "silvia-eyelet-vee-white",
+      "title": "Морская соль",
+      "priceKopecks": 3650000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/pipeline/prod_orian_tee_white_0996e0.jpg",
+        "/images/bespoke/pipeline/prod_silvia_eyelet_vee_white_8310d0.jpg"
+      ]
+    },
+    {
+      "handle": "elodie-ruffle-top-grey",
+      "title": "Устрично-серый меланж",
+      "priceKopecks": 2800000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/pipeline/prod_silvia_eyelet_vee_white_8310d0.jpg",
+        "/images/bespoke/pipeline/prod_elodie_ruffle_top_grey_25c7cb.jpg"
+      ]
+    },
+    {
+      "handle": "arya-vee-sweater-beige",
+      "title": "Гаванский меланж",
+      "priceKopecks": 4020000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/pipeline/prod_elodie_ruffle_top_grey_25c7cb.jpg",
+        "/images/bespoke/pipeline/prod_arya_vee_sweater_beige_fb9051.jpg",
+        "/images/bespoke/pipeline/prod_ina_wrap_tank_brown_e1908f.jpg"
+      ]
+    },
+    {
+      "handle": "ina-wrap-tank-gold",
+      "title": "Золото 750",
+      "priceKopecks": 2710000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/pipeline/prod_arya_vee_sweater_beige_fb9051.jpg",
+        "/images/bespoke/pipeline/prod_ina_wrap_tank_gold_c315d9.jpg",
+        "/images/bespoke/pipeline/prod_ina_wrap_tank_brown_e1908f.jpg"
+      ]
+    },
+    {
+      "handle": "ina-wrap-tank-brown",
+      "title": "Taos",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/pipeline/prod_ina_wrap_tank_gold_c315d9.jpg",
+        "/images/bespoke/pipeline/prod_ina_wrap_tank_brown_e1908f.jpg"
+      ]
+    },
+    {
+      "handle": "massa-scoop-neck-knit-tee-white",
+      "title": "Морская соль",
+      "priceKopecks": 1390000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/pipeline/prod_arya_vee_sweater_beige_fb9051.jpg",
+        "/images/bespoke/pipeline/prod_massa_scoop_neck_knit_tee_whit_c49e52.jpg"
+      ]
+    },
+    {
+      "handle": "caelan-tee-salt-white",
+      "title": "Морская соль",
+      "priceKopecks": 1490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/pipeline/prod_massa_scoop_neck_knit_tee_whit_c49e52.jpg",
+        "/images/bespoke/pipeline/prod_caelan_tee_salt_white_746229.jpg"
+      ]
+    },
+    {
+      "handle": "arlo-pant-grey",
+      "title": "Пемза",
+      "priceKopecks": 2900000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/pipeline/prod_caelan_tee_salt_white_746229.jpg",
+        "/images/bespoke/pipeline/prod_arlo_pant_grey_2f4d94.jpg"
+      ]
+    },
+    {
+      "handle": "elsie-off-shoulder-top-bronze",
+      "title": "Бронзовый",
+      "priceKopecks": 2800000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/pipeline/prod_elsie_off_shoulder_top_bronze_f15ae9.jpg"
+      ]
+    },
+    {
+      "handle": "nova-top-bronze",
+      "title": "Бронзовый",
+      "priceKopecks": 2520000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/pipeline/prod_elsie_off_shoulder_top_bronze_f15ae9.jpg",
+        "/images/bespoke/pipeline/prod_nova_top_bronze_f50656.jpg",
+        "/images/bespoke/pipeline/prod_nova_top_metallic_ee3ea0.jpg"
+      ]
+    },
+    {
+      "handle": "nova-top-metallic",
+      "title": "Безмятежность",
+      "priceKopecks": 2520000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/pipeline/prod_nova_top_bronze_f50656.jpg",
+        "/images/bespoke/pipeline/prod_nova_top_metallic_ee3ea0.jpg"
+      ]
+    },
+    {
+      "handle": "rita-pull-on-pant-bronze",
+      "title": "Бронзовый",
+      "priceKopecks": 3080000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/pipeline/prod_nova_top_metallic_ee3ea0.jpg",
+        "/images/bespoke/pipeline/prod_rita_pull_on_pant_bronze_693844.jpg"
+      ]
+    },
+    {
+      "handle": "lewes-fringe-off-shoulder-dulce-multi",
+      "title": "Карамельный мультиколор",
+      "priceKopecks": 4960000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/pipeline/prod_lewes_fringe_off_shoulder_dulc_a0e611.jpg"
+      ]
+    },
+    {
+      "handle": "adel-pant-latte-melange",
+      "title": "Латте меланж",
+      "priceKopecks": 3460000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/pipeline/prod_lewes_fringe_off_shoulder_dulc_a0e611.jpg",
+        "/images/bespoke/pipeline/prod_adel_pant_latte_melange_a0a590.jpg",
+        "/images/bespoke/pipeline/prod_cei_sueded_top_brown_1_cc02b9.jpg"
+      ]
+    },
+    {
+      "handle": "frida-cropped-pant-brown",
+      "title": "Тёмно-коричневый",
+      "priceKopecks": 3270000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/pipeline/prod_adel_pant_latte_melange_a0a590.jpg",
+        "/images/bespoke/pipeline/prod_frida_cropped_pant_brown_1c4702.jpg",
+        "/images/bespoke/pipeline/prod_frida_cropped_pant_black_487205.jpg"
+      ]
+    },
+    {
+      "handle": "frida-cropped-pant-black",
+      "title": "Чёрный оникс",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/pipeline/prod_frida_cropped_pant_brown_1c4702.jpg",
+        "/images/bespoke/pipeline/prod_frida_cropped_pant_black_487205.jpg"
+      ]
+    },
+    {
+      "handle": "deaville-fringe-sweater-light-grey",
+      "title": "Сумеречный меланж",
+      "priceKopecks": 5620000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/pipeline/prod_frida_cropped_pant_black_487205.jpg",
+        "/images/bespoke/pipeline/prod_deaville_fringe_sweater_light__4b1a4b.jpg"
+      ]
+    },
+    {
+      "handle": "thela-fringe-wrap",
+      "title": "Сумеречный меланж",
+      "priceKopecks": 902000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/pipeline/prod_orian_tee_white_0996e0.jpg",
+        "/images/bespoke/pipeline/prod_thela_fringe_wrap_246cc1.jpg"
+      ]
+    },
+    {
+      "handle": "eli-shirred-blouse-black",
+      "title": "Чёрный оникс",
+      "priceKopecks": 3460000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/pipeline/prod_thela_fringe_wrap_246cc1.jpg",
+        "/images/bespoke/pipeline/prod_eli_shirred_blouse_black_1c2cd6.jpg"
+      ]
+    },
+    {
+      "handle": "sasha-striped-vee",
+      "title": "Натуральный микс",
+      "priceKopecks": 4020000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/pipeline/prod_eli_shirred_blouse_black_1c2cd6.jpg",
+        "/images/bespoke/pipeline/prod_sasha_striped_vee_2fca84.jpg"
+      ]
+    },
+    {
+      "handle": "layra-blouse-metallic",
+      "title": "Металлизированный питон",
+      "priceKopecks": 3080000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/pipeline/prod_sasha_striped_vee_2fca84.jpg",
+        "/images/bespoke/pipeline/prod_layra_blouse_metallic_16dada.jpg"
+      ]
+    },
+    {
+      "handle": "cashmere-neck-tie-black",
+      "title": "Чёрный оникс",
+      "priceKopecks": 1200000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/pipeline/prod_cashmere_neck_square_camel_48832b.jpg",
+        "/images/bespoke/pipeline/prod_cashmere_neck_tie_black_bde213.jpg",
+        "/images/bespoke/pipeline/prod_cashmere_neck_tie_camel_65db8f.jpg"
+      ]
+    },
+    {
+      "handle": "cashmere-neck-tie-camel",
+      "title": "Кэмел",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/pipeline/prod_cashmere_neck_tie_black_bde213.jpg",
+        "/images/bespoke/pipeline/prod_cashmere_neck_tie_camel_65db8f.jpg"
+      ]
+    },
+    {
+      "handle": "cei-sueded-top-brown-1",
+      "title": "Серо-бежевый Таос",
+      "priceKopecks": 3740000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/pipeline/prod_cei_sueded_top_brown_1_cc02b9.jpg"
+      ]
+    },
+    {
+      "handle": "marfa-suede-ankle-boot-tan",
+      "title": "Песочно-бежевый",
+      "priceKopecks": 4680000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/pipeline/prod_adel_pant_latte_melange_a0a590.jpg",
+        "/images/bespoke/pipeline/prod_marfa_suede_ankle_boot_tan_f47e99.jpg",
+        "/images/bespoke/pipeline/prod_marfa_suede_ankle_boot_brown_08848a.jpg"
+      ]
+    },
+    {
+      "handle": "marfa-suede-ankle-boot-brown",
+      "title": "Saddle Brown",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/pipeline/prod_marfa_suede_ankle_boot_tan_f47e99.jpg",
+        "/images/bespoke/pipeline/prod_marfa_suede_ankle_boot_brown_08848a.jpg",
+        "/images/bespoke/pipeline/slot_7_clothes_spr21_3_jpg.jpg"
+      ]
+    },
+    {
+      "handle": "austin-tie-dress-white",
+      "title": "Белый",
+      "priceKopecks": 4020000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/pipeline/prod_austin_tie_dress_white_d6858f.jpg",
+        "/images/bespoke/pipeline/prod_austin_tie_dress_peach_3ef899.jpg"
+      ]
+    },
+    {
+      "handle": "austin-tie-dress-peach",
+      "title": "Samoa Peach",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/pipeline/prod_austin_tie_dress_white_d6858f.jpg",
+        "/images/bespoke/pipeline/prod_austin_tie_dress_peach_3ef899.jpg"
+      ]
+    },
+    {
+      "handle": "lowe-hoodie-ivory",
+      "title": "Миндальный меланж",
+      "priceKopecks": 4210000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/pipeline/prod_austin_tie_dress_peach_3ef899.jpg",
+        "/images/bespoke/pipeline/prod_lowe_hoodie_ivory_32ebc2.jpg"
+      ]
+    },
+    {
+      "handle": "the-nohr-off-shoulder-truffle-melange",
+      "title": "Truffle Melange",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/pipeline/prod_lowe_hoodie_ivory_32ebc2.jpg",
+        "/images/bespoke/pipeline/prod_the_nohr_off_shoulder_truffle__bae5b6.jpg",
+        "/images/bespoke/pipeline/prod_nohr_off_shoulder_orange_c161a0.jpg"
+      ]
+    },
+    {
+      "handle": "nohr-off-shoulder-black",
+      "title": "Чёрный оникс",
+      "priceKopecks": 2900000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/pipeline/prod_the_nohr_off_shoulder_truffle__bae5b6.jpg",
+        "/images/bespoke/pipeline/prod_nohr_off_shoulder_black_db8dd0.jpg",
+        "/images/bespoke/pipeline/prod_nohr_off_shoulder_orange_c161a0.jpg"
+      ]
+    },
+    {
+      "handle": "nohr-off-shoulder-ivory",
+      "title": "Белый",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/pipeline/prod_nohr_off_shoulder_black_db8dd0.jpg",
+        "/images/bespoke/pipeline/prod_nohr_off_shoulder_ivory_be8e93.jpg"
+      ]
+    },
+    {
+      "handle": "nohr-off-shoulder-beige",
+      "title": "Light Chia Mélange",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/pipeline/prod_nohr_off_shoulder_ivory_be8e93.jpg",
+        "/images/bespoke/pipeline/prod_nohr_off_shoulder_beige_66371e.jpg"
+      ]
+    },
+    {
+      "handle": "nohr-off-shoulder-orange",
+      "title": "Masala",
+      "priceKopecks": 490000,
+      "compareAtPriceKopecks": null,
+      "images": [
+        "/images/bespoke/pipeline/prod_nohr_off_shoulder_beige_66371e.jpg",
+        "/images/bespoke/pipeline/prod_nohr_off_shoulder_orange_c161a0.jpg"
+      ]
+    }
+  ]
+}

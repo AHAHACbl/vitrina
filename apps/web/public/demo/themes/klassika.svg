@@ -1,0 +1,225 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1120" width="900" height="1120" role="img" aria-label="Превью темы Prestige — редакционный глянец для моды и аксессуаров">
+  <defs>
+    <linearGradient id="prestige-hero-bg" x1="0" y1="0" x2="0.6" y2="1">
+      <stop offset="0%" stop-color="#141210"/>
+      <stop offset="48%" stop-color="#272019"/>
+      <stop offset="100%" stop-color="#12100E"/>
+    </linearGradient>
+    <radialGradient id="prestige-bronze-glow" cx="50%" cy="44%" r="48%">
+      <stop offset="0%" stop-color="#B08D63" stop-opacity="0.46"/>
+      <stop offset="52%" stop-color="#7B5E3F" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#141210" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="prestige-hero-scrim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#141210" stop-opacity="0.42"/>
+      <stop offset="45%" stop-color="#141210" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#141210" stop-opacity="0.72"/>
+    </linearGradient>
+    <linearGradient id="prestige-gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E6CFA8"/>
+      <stop offset="50%" stop-color="#B99665"/>
+      <stop offset="100%" stop-color="#8A6B42"/>
+    </linearGradient>
+    <linearGradient id="prestige-card-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#EFECE5"/>
+      <stop offset="100%" stop-color="#E4DDD2"/>
+    </linearGradient>
+    <filter id="prestige-phone-shadow" x="-25%" y="-15%" width="150%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#141210" flood-opacity="0.28"/>
+    </filter>
+    <clipPath id="prestige-hero-clip">
+      <rect x="0" y="34" width="900" height="552"/>
+    </clipPath>
+    <clipPath id="prestige-phone-screen">
+      <rect x="708" y="762" width="164" height="328" rx="18"/>
+    </clipPath>
+  </defs>
+
+  <!-- Warm Ivory Canvas -->
+  <rect width="900" height="1120" fill="#F6F4F0"/>
+
+  <!-- Dark #1C1C1C Top Countdown Bar -->
+  <rect x="0" y="0" width="900" height="34" fill="#1C1C1C"/>
+  <text x="386" y="21" text-anchor="end" font-family="'Inter', -apple-system, sans-serif" font-size="9.5" font-weight="500" letter-spacing="2.2" fill="#DDD5C9">ЗАКРЫТЫЙ ПРЕДЗАКАЗ  ·</text>
+  <rect x="400" y="7" width="108" height="20" fill="#2A2622" stroke="#9A7B56" stroke-opacity="0.6" stroke-width="0.9"/>
+  <text x="454" y="21" text-anchor="middle" font-family="'Inter', -apple-system, monospace" font-size="10.5" font-weight="600" letter-spacing="2" fill="#F6F4F0">00 : 12 : 45</text>
+  <text x="524" y="21" font-family="'Inter', -apple-system, sans-serif" font-size="9.5" letter-spacing="1.8" fill="#C9AD88">ДОСТАВКА С ПРИМЕРКОЙ</text>
+
+  <!-- Full-Bleed Dark Moody Luxury Editorial Hero (y=34..586) -->
+  <g clip-path="url(#prestige-hero-clip)">
+    <rect x="0" y="34" width="900" height="552" fill="url(#prestige-hero-bg)"/>
+    <!-- Atmospheric warm bronze studio light -->
+    <rect x="0" y="34" width="900" height="552" fill="url(#prestige-bronze-glow)"/>
+
+    <!-- Subtle pleated atelier backdrop drapery & bronze architectural arch -->
+    <g opacity="0.14" stroke="#C9AD88" stroke-width="1" fill="none">
+      <path d="M210 586 V250 C210 118, 690 118, 690 250 V586"/>
+      <path d="M240 586 V260 C240 148, 660 148, 660 260 V586" stroke-opacity="0.55"/>
+    </g>
+    <g fill="#0E0C0A" opacity="0.28">
+      <rect x="0" y="34" width="84" height="552"/>
+      <rect x="114" y="34" width="42" height="552"/>
+      <rect x="748" y="34" width="48" height="552"/>
+      <rect x="822" y="34" width="78" height="552"/>
+    </g>
+
+    <!-- Moody Editorial Couture Silhouette & Structured Luxury Bag -->
+    <!-- Sculpted couture coat figure in warm bronze chiaroscuro -->
+    <g opacity="0.88">
+      <!-- Model head/neck silhouette -->
+      <ellipse cx="450" cy="176" rx="22" ry="28" fill="#231D18"/>
+      <path d="M438 196 L462 196 L466 226 L434 226 Z" fill="#2B231C"/>
+      <!-- Dramatic architectural structured shoulders & belted wool coat -->
+      <path d="M352 246 C380 222, 418 218, 450 218 C482 218, 520 222, 548 246 L592 436 L552 444 L528 334 L544 586 L356 586 L372 334 L348 444 L308 436 Z" fill="#1F1A16"/>
+      <!-- Warm bronze studio rim highlight on right shoulder & lapel -->
+      <path d="M450 218 C484 218, 520 224, 548 246 L578 378" fill="none" stroke="#C8AB86" stroke-width="2" opacity="0.5"/>
+      <!-- Deep tailored coat lapels -->
+      <polygon points="410,224 450,330 434,220" fill="#2E261F"/>
+      <polygon points="490,224 450,330 466,220" fill="#3A2F26"/>
+      <!-- Silk waist sash & bronze buckle -->
+      <rect x="374" y="346" width="152" height="16" fill="#2B231D"/>
+      <rect x="440" y="344" width="20" height="20" fill="none" stroke="url(#prestige-gold)" stroke-width="2"/>
+    </g>
+    <!-- Editorial sculptural handbag resting on warm marble pedestal (left foreground depth) -->
+    <g transform="translate(104, 376)" opacity="0.52">
+      <path d="M34 40 C34 10, 86 10, 86 40" fill="none" stroke="#8C6E4B" stroke-width="5"/>
+      <polygon points="10,40 110,40 118,136 2,136" fill="#251E18" stroke="#9A7B56" stroke-opacity="0.35"/>
+      <rect x="52" y="76" width="16" height="12" fill="url(#prestige-gold)"/>
+    </g>
+
+    <!-- Soft Editorial Scrim for Crisp Typography -->
+    <rect x="0" y="34" width="900" height="552" fill="url(#prestige-hero-scrim)"/>
+
+    <!-- Overlay Luxury Header -->
+    <line x1="0" y1="104" x2="900" y2="104" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1"/>
+    <g font-family="'Inter', -apple-system, sans-serif" font-size="10.5" font-weight="500" letter-spacing="2" fill="#ECE6DC">
+      <text x="42" y="74">ЖЕНЩИНАМ</text>
+      <text x="142" y="74">МУЖЧИНАМ</text>
+      <text x="242" y="74">СУМКИ</text>
+    </g>
+    <!-- Centered Monumental Serif PRESTIGE -->
+    <text x="450" y="80" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="27" font-weight="400" letter-spacing="8.5" fill="#FAF8F4">PRESTIGE</text>
+    <!-- Right Delicate White Icons -->
+    <g stroke="#FAF8F4" stroke-width="1.25" fill="none" stroke-linecap="round">
+      <circle cx="786" cy="69" r="5.5"/>
+      <line x1="790" y1="73" x2="794" y2="77"/>
+      <circle cx="820" cy="66" r="3"/>
+      <path d="M814 76 C814 72.5 816.5 71 820 71 C823.5 71 826 72.5 826 76"/>
+      <rect x="846" y="66" width="11" height="10"/>
+      <path d="M849 66 V64 C849 62.5 850 61.5 851.5 61.5 C853 61.5 854 62.5 854 64 V66"/>
+    </g>
+
+    <!-- Centered Luxury Hero Copy -->
+    <text x="450" y="318" text-anchor="middle" font-family="'Inter', -apple-system, sans-serif" font-size="10.5" font-weight="500" letter-spacing="5" fill="#D4B892">НОВАЯ КОЛЛЕКЦИЯ</text>
+    <text x="450" y="382" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="54" font-weight="400" letter-spacing="5" fill="#FFFFFF">AUTUMN / WINTER</text>
+    <text x="450" y="418" text-anchor="middle" font-family="'Inter', -apple-system, sans-serif" font-size="13" font-weight="300" letter-spacing="1.2" fill="#E6DFD5">Двусторонний кашемир, итальянская кожа и тихая роскошь</text>
+
+    <!-- Dual Sharp 0px Rectangular Buttons -->
+    <!-- Solid White Button -->
+    <rect x="268" y="450" width="172" height="44" fill="#FFFFFF"/>
+    <text x="354" y="476" text-anchor="middle" font-family="'Inter', -apple-system, sans-serif" font-size="11" font-weight="600" letter-spacing="2.4" fill="#1C1C1C">ЖЕНЩИНАМ</text>
+    <!-- Crisp Outline Button -->
+    <rect x="460" y="450" width="172" height="44" fill="none" stroke="#FFFFFF" stroke-width="1.25"/>
+    <text x="546" y="476" text-anchor="middle" font-family="'Inter', -apple-system, sans-serif" font-size="11" font-weight="500" letter-spacing="2.4" fill="#FFFFFF">МУЖЧИНАМ</text>
+
+    <!-- Carousel Dots -->
+    <circle cx="436" cy="558" r="3" fill="#FFFFFF"/>
+    <circle cx="450" cy="558" r="2.5" fill="#FFFFFF" fill-opacity="0.38"/>
+    <circle cx="464" cy="558" r="2.5" fill="#FFFFFF" fill-opacity="0.38"/>
+  </g>
+
+  <!-- Warm #F6F4F0 Editorial Gallery Below -->
+  <text x="450" y="624" text-anchor="middle" font-family="'Inter', -apple-system, sans-serif" font-size="9.5" font-weight="500" letter-spacing="4" fill="#9A7B56">ИЗБРАННОЕ</text>
+  <text x="450" y="654" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="25" font-weight="400" letter-spacing="2.6" fill="#1C1C1C">ЗНАКОВЫЕ ИЗДЕЛИЯ</text>
+
+  <!-- 3 Tall 3:4 Studio Portrait Product Cards (254x338) -->
+  <!-- Card 1: Camel Cashmere Coat -->
+  <g>
+    <rect x="42" y="676" width="254" height="338" fill="url(#prestige-card-bg)"/>
+    <ellipse cx="169" cy="968" rx="64" ry="8" fill="#6E6A63" opacity="0.14"/>
+    <!-- Tailored Camel Cashmere Coat Illustration -->
+    <path d="M138 746 L169 736 L200 746 L236 768 L248 906 L218 910 L208 824 L214 962 L124 962 L130 824 L120 910 L90 906 L102 768 Z" fill="#B69570"/>
+    <polygon points="150,744 169,808 188,744" fill="#9A7B56"/>
+    <rect x="128" y="844" width="82" height="12" fill="#967753"/>
+    <rect x="163" y="842" width="12" height="16" fill="none" stroke="#E5D1B3" stroke-width="1.5"/>
+    <!-- Centered Uppercase Caption -->
+    <text x="169" y="1038" text-anchor="middle" font-family="'Inter', -apple-system, sans-serif" font-size="11" font-weight="500" letter-spacing="2" fill="#1C1C1C">ПАЛЬТО PALAZZO</text>
+    <text x="169" y="1057" text-anchor="middle" font-family="'Inter', -apple-system, sans-serif" font-size="11.5" fill="#6E6A63">68 000 ₽</text>
+    <!-- Swatches -->
+    <circle cx="155" cy="1074" r="4" fill="#B69570" stroke="#1C1C1C" stroke-width="0.9"/>
+    <circle cx="169" cy="1074" r="4" fill="#1C1C1C"/>
+    <circle cx="183" cy="1074" r="4" fill="#DCD6CC"/>
+  </g>
+
+  <!-- Card 2: Structured Atelier Handbag -->
+  <g>
+    <rect x="323" y="676" width="254" height="338" fill="url(#prestige-card-bg)"/>
+    <ellipse cx="450" cy="960" rx="68" ry="8" fill="#6E6A63" opacity="0.16"/>
+    <!-- Structured Espresso Calfskin Handbag with Gold Clasp -->
+    <g transform="translate(370, 768)">
+      <path d="M44 64 C44 12, 116 12, 116 64" fill="none" stroke="#2D1D19" stroke-width="9" stroke-linecap="round"/>
+      <polygon points="14,62 146,62 158,184 2,184" fill="#3B231E"/>
+      <polygon points="14,62 146,62 140,124 20,124" fill="#4A2D27"/>
+      <line x1="20" y1="124" x2="140" y2="124" stroke="#68433B" stroke-width="1"/>
+      <rect x="68" y="114" width="24" height="20" fill="url(#prestige-gold)"/>
+      <circle cx="80" cy="124" r="3" fill="#3B231E"/>
+    </g>
+    <!-- Centered Uppercase Caption -->
+    <text x="450" y="1038" text-anchor="middle" font-family="'Inter', -apple-system, sans-serif" font-size="11" font-weight="500" letter-spacing="2" fill="#1C1C1C">СУМКА ATELIER</text>
+    <text x="450" y="1057" text-anchor="middle" font-family="'Inter', -apple-system, sans-serif" font-size="11.5" fill="#6E6A63">44 500 ₽</text>
+    <!-- Swatches -->
+    <circle cx="436" cy="1074" r="4" fill="#3B231E" stroke="#1C1C1C" stroke-width="0.9"/>
+    <circle cx="450" cy="1074" r="4" fill="#9A7B56"/>
+    <circle cx="464" cy="1074" r="4" fill="#1C1C1C"/>
+  </g>
+
+  <!-- Card 3: Sculptural Vermeil Cuff & Silk Scarf -->
+  <g>
+    <rect x="604" y="676" width="254" height="338" fill="url(#prestige-card-bg)"/>
+    <!-- Travertine plinth & gold vermeil cuff -->
+    <rect x="652" y="886" width="158" height="128" fill="#DFD8CC"/>
+    <ellipse cx="731" cy="886" rx="79" ry="12" fill="#E9E3D8"/>
+    <path d="M686 854 C686 804, 776 804, 776 854 C776 878, 756 890, 731 890 C706 890, 686 878, 686 854 Z" fill="none" stroke="url(#prestige-gold)" stroke-width="18"/>
+    <path d="M700 848 C706 824, 756 824, 762 848" fill="none" stroke="#F8ECCF" stroke-width="2.5" opacity="0.7"/>
+    <!-- Centered Uppercase Caption -->
+    <text x="731" y="1038" text-anchor="middle" font-family="'Inter', -apple-system, sans-serif" font-size="11" font-weight="500" letter-spacing="2" fill="#1C1C1C">БРАСЛЕТ VERMEIL</text>
+    <text x="731" y="1057" text-anchor="middle" font-family="'Inter', -apple-system, sans-serif" font-size="11.5" fill="#6E6A63">19 800 ₽</text>
+  </g>
+
+  <!-- Floating Mobile Storefront Preview (Prestige Responsive) -->
+  <g filter="url(#prestige-phone-shadow)">
+    <rect x="702" y="756" width="176" height="340" rx="24" fill="#181614"/>
+    <rect x="705" y="759" width="170" height="334" rx="21" fill="none" stroke="#9A7B56" stroke-opacity="0.45" stroke-width="1"/>
+  </g>
+  <g clip-path="url(#prestige-phone-screen)">
+    <rect x="708" y="762" width="164" height="328" fill="#F6F4F0"/>
+    <!-- Mobile Dark Countdown Bar -->
+    <rect x="708" y="762" width="164" height="26" fill="#1C1C1C"/>
+    <rect x="768" y="767" width="44" height="6.5" rx="3.25" fill="#2F2B27"/>
+    <text x="790" y="783" text-anchor="middle" font-family="'Inter', monospace" font-size="7" letter-spacing="1.4" fill="#D4B892">00 : 12 : 45</text>
+
+    <!-- Mobile Dark Moody Luxury Hero + Overlay PRESTIGE -->
+    <rect x="708" y="788" width="164" height="176" fill="url(#prestige-hero-bg)"/>
+    <circle cx="790" cy="868" r="74" fill="#B08D63" opacity="0.22"/>
+    <line x1="708" y1="812" x2="872" y2="812" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="0.8"/>
+    <text x="790" y="805" text-anchor="middle" font-family="'Georgia', serif" font-size="10.5" letter-spacing="3.5" fill="#FAF8F4">PRESTIGE</text>
+    <text x="790" y="866" text-anchor="middle" font-family="'Inter', sans-serif" font-size="6.5" letter-spacing="2.2" fill="#D4B892">НОВАЯ КОЛЛЕКЦИЯ</text>
+    <text x="790" y="888" text-anchor="middle" font-family="'Georgia', serif" font-size="16" letter-spacing="1.6" fill="#FFFFFF">AUTUMN /</text>
+    <text x="790" y="906" text-anchor="middle" font-family="'Georgia', serif" font-size="16" letter-spacing="1.6" fill="#FFFFFF">WINTER</text>
+    <rect x="745" y="922" width="90" height="22" fill="#FFFFFF"/>
+    <text x="790" y="936" text-anchor="middle" font-family="'Inter', sans-serif" font-size="7.5" font-weight="600" letter-spacing="1.6" fill="#1C1C1C">ЖЕНЩИНАМ</text>
+
+    <!-- Mobile Warm Ivory 2-Col 3:4 Portrait Cards -->
+    <rect x="718" y="976" width="68" height="86" fill="#EAE4DB"/>
+    <path d="M740 996 L752 992 L764 996 L772 1046 L732 1046 Z" fill="#B69570"/>
+    <text x="752" y="1073" text-anchor="middle" font-family="'Inter', sans-serif" font-size="6.5" letter-spacing="1" fill="#1C1C1C">PALAZZO</text>
+
+    <rect x="794" y="976" width="68" height="86" fill="#EAE4DB"/>
+    <rect x="812" y="1012" width="32" height="30" fill="#3B231E"/>
+    <rect x="824" y="1024" width="8" height="5" fill="#D4B892"/>
+    <text x="828" y="1073" text-anchor="middle" font-family="'Inter', sans-serif" font-size="6.5" letter-spacing="1" fill="#1C1C1C">ATELIER</text>
+
+    <!-- Home indicator -->
+    <rect x="766" y="1081" width="48" height="3.2" rx="1.6" fill="#1C1C1C" opacity="0.24"/>
+  </g>
+</svg>

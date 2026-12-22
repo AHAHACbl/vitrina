@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F1F1EF"/>
+      <stop offset="100%" stop-color="#DEDED9"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="42%" r="46%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="22" stdDeviation="20" flood-color="#1E2A24" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <rect width="800" height="1000" fill="url(#glow)"/>
+  <rect x="34" y="34" width="732" height="932" fill="none" stroke="#1E2A24" stroke-opacity="0.09" stroke-width="1.5"/>
+  <text x="64" y="88" font-family="Georgia, serif" font-size="18" letter-spacing="5" fill="#1E2A24" fill-opacity="0.55">СЕВЕРНАЯ ФОРМА</text>
+  <circle cx="716" cy="80" r="10" fill="#595E5B" fill-opacity="0.85"/>
+  <g filter="url(#shadow)">
+    
+      <path d="M322 182 Q400 132 478 182 L492 252 Q400 282 308 252 Z" fill="#4E5350"/>
+      <path d="M300 245 L500 245 L588 312 L615 572 L536 584 L502 385 L510 732 L290 732 L298 385 L264 584 L185 572 L212 312 Z" fill="#636864"/>
+      <path d="M325 535 L475 535 L492 645 L308 645 Z" fill="#545956"/>
+      <line x1="378" y1="258" x2="378" y2="352" stroke="#E5E0D6" stroke-width="4" stroke-linecap="round"/>
+      <line x1="422" y1="258" x2="422" y2="352" stroke="#E5E0D6" stroke-width="4" stroke-linecap="round"/>
+    
+  </g>
+  <line x1="64" y1="848" x2="736" y2="848" stroke="#1E2A24" stroke-opacity="0.14" stroke-width="1"/>
+  <text x="64" y="896" font-family="Georgia, serif" font-size="34" fill="#181B18">Худи из плотного футера «Ладога»</text>
+  <text x="64" y="932" font-family="system-ui, sans-serif" font-size="18" letter-spacing="1.5" fill="#686B66">ХЛОПОК 460 Г/М² · КАМЕННЫЙ СЕРЫЙ</text>
+</svg>

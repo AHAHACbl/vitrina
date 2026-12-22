@@ -1,0 +1,260 @@
+.entry {
+  min-height: 100dvh;
+}
+.account,
+.setup-body {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+.account-art {
+  position: relative;
+  min-height: 100%;
+  border: 14px solid white;
+}
+.account-art img {
+  position: absolute;
+  inset: 0;
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  border-radius: 16px;
+}
+.account-pane {
+  padding: clamp(24px, 4vw, 72px) 11%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 60px;
+}
+.account-pane > div {
+  margin: auto;
+  max-width: 435px;
+  width: 100%;
+}
+.entry h1 {
+  font-size: clamp(36px, 3.15vw, 58px);
+  margin-bottom: 14px;
+}
+.entry-fields {
+  margin-top: 28px;
+  display: grid;
+  gap: 18px;
+  grid-template-columns: minmax(0, 1fr);
+}
+.entry-fields label {
+  font-size: 14px;
+  font-weight: 530;
+  display: block;
+  color: #30312d;
+}
+.entry-fields :is(input, select) {
+  width: 100%;
+  min-width: 0;
+  display: block;
+  background: white;
+  border: 1px solid #c9ccc6;
+  border-radius: 10px;
+  padding: 0 14px;
+  height: 49px;
+  margin-top: 7px;
+  color: var(--ink);
+  font-size: 15px;
+  font-weight: 400;
+  outline: none;
+}
+.entry-fields :is(input, select):focus {
+  border-color: var(--ink);
+  box-shadow: 0 0 0 3px #33352b15;
+}
+.entry-fields .v-pill {
+  min-height: 50px;
+  margin-top: 5px;
+}
+.entry-fields [role="alert"] {
+  color: #98270f;
+  font-size: 14px;
+}
+.password-field,
+.addr {
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+.password-field input {
+  padding-right: 45px;
+}
+.password-field button,
+.addr > span {
+  position: absolute;
+  right: 0;
+  top: 7px;
+  display: flex;
+  align-items: center;
+  padding: 0 15px;
+  color: #646960;
+  height: 49px;
+}
+.account-alt {
+  margin-top: 25px;
+  font-size: 15px;
+  text-align: center;
+}
+.account-alt a {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  color: var(--ink);
+}
+.account-pane nav {
+  display: flex;
+  gap: 25px;
+  color: #676861;
+  font-size: 14px;
+}
+.setup > header {
+  height: 75px;
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 5%;
+  font-size: 14px;
+}
+.setup-body {
+  grid-template-columns: 48% 52%;
+  min-height: calc(100dvh - 75px);
+}
+.setup-body > div {
+  padding: 44px 7%;
+  margin: auto;
+  max-width: 550px;
+  width: 100%;
+}
+.setup-progress {
+  font-size: 14px;
+  color: var(--quiet);
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-bottom: 24px;
+}
+.setup-progress progress {
+  height: 5px;
+  width: 100px;
+  accent-color: #333;
+}
+.setup-progress progress::-webkit-progress-bar {
+  background: #e7e9e6;
+}
+.setup-progress progress::-webkit-progress-value {
+  background: var(--ink);
+}
+.setup-body aside {
+  background: #f0f1ec;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 6%;
+  min-width: 0;
+  overflow: hidden;
+}
+.setup-body aside > span {
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-size: 14px;
+  color: #595b55;
+  padding-bottom: 20px;
+}
+.setup-body aside > div {
+  overflow: hidden;
+  border-radius: 12px;
+  box-shadow: 0 12px 40px #373c3121;
+  width: 100%;
+  aspect-ratio: 1.45;
+}
+.setup-body aside > p {
+  font-size: 14px;
+  text-align: center;
+  margin-top: 20px;
+}
+.addr input {
+  padding-right: 100px;
+}
+.setup-options {
+  display: grid;
+  gap: 7px;
+}
+.setup-options button,
+.setup-controls,
+.setup-controls > button:first-child {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.setup-options button {
+  border: 1px solid var(--line);
+  padding: 7px 14px 7px 8px;
+  border-radius: 10px;
+  text-align: left;
+  font-size: 15px;
+  font-weight: 600;
+}
+.setup-options button:hover {
+  background: #f7f8f6;
+}
+.setup-options button[aria-pressed="true"] {
+  border-color: var(--ink);
+  box-shadow: inset 0 0 0 1px var(--ink);
+}
+.setup-options svg {
+  margin-left: auto;
+}
+.setup-options img {
+  width: 68px;
+  height: 43px;
+  object-fit: cover;
+  border-radius: 5px;
+}
+.setup-options small {
+  display: block;
+  font-size: 12px;
+  font-weight: 400;
+}
+.setup-controls .v-pill {
+  flex: 1;
+}
+.entry-fields small {
+  color: var(--quiet);
+}
+@media (max-width: 850px) {
+  .account,
+  .setup-body {
+    display: block;
+  }
+  .account-art {
+    display: none;
+  }
+  .account-pane {
+    padding: 32px 6%;
+    min-height: 100dvh;
+  }
+  .setup-body > div {
+    padding: 34px 6%;
+  }
+  .setup-body aside {
+    padding: 28px 6%;
+  }
+  .setup > header {
+    height: 68px;
+  }
+  .setup > header > a:last-child {
+    font-size: 13px;
+  }
+  .setup-controls .v-pill {
+    font-size: 14px;
+    gap: 9px;
+    padding-inline: 18px;
+  }
+}

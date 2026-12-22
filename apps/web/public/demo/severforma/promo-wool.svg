@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <linearGradient id="pbg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ECE4D7"/>
+      <stop offset="100%" stop-color="#D7C9B4"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#pbg)"/>
+  <circle cx="600" cy="440" r="280" fill="#F7F3EC"/>
+  <circle cx="600" cy="440" r="220" fill="none" stroke="#8B6F4E" stroke-width="2" stroke-dasharray="10 10"/>
+  <path d="M470 300 L730 300 L790 420 L745 640 L455 640 L410 420 Z" fill="#324B3C"/>
+  <text x="600" y="790" text-anchor="middle" font-family="Georgia, serif" font-size="36" fill="#1E2A24">100% НАТУРАЛЬНАЯ ШЕРСТЬ И ЛЁН</text>
+</svg>

@@ -1,0 +1,61 @@
+# ==============================================================================
+# Caddyfile — Reverse Proxy + Wildcard & On-Demand TLS для «Витрины»
+# ==============================================================================
+{
+	email {$ACME_EMAIL:ops@vitrina.ru}
+
+	on_demand_tls {
+		# API возвращает HTTP 200 только для зарегистрированных и подтверждённых доменов
+		ask http://api:4000/api/internal/domains/verify
+	}
+}
+
+# Общий шаблон маршрутизации для SaaS и мультитенантных витрин
+(vitrina_proxy) {
+	encode zstd gzip
+
+	header {
+		X-Content-Type-Options "nosniff"
+		X-Frame-Options "SAMEORIGIN"
+		Referrer-Policy "strict-origin-when-cross-origin"
+		-Server
+	}
+
+	respond /api/internal/* 404
+	handle /api/* {
+		reverse_proxy api:4000 {
+			header_up Host {http.request.host}
+			header_up X-Forwarded-Host {http.request.host}
+			header_up X-Real-IP {remote_host}
+		}
+	}
+
+	handle {
+		reverse_proxy web:3000 {
+			header_up Host {http.request.host}
+			header_up X-Forwarded-Host {http.request.host}
+			header_up X-Real-IP {remote_host}
+		}
+	}
+}
+
+# Основной домен платформы (маркетинг, регистрация, панель продавца, админка)
+{$PLATFORM_DOMAIN:vitrina.ru}, www.{$PLATFORM_DOMAIN:vitrina.ru} {
+	import vitrina_proxy
+}
+
+# Поддомены магазинов (*.vitrina.ru)
+*.{$PLATFORM_DOMAIN:vitrina.ru} {
+	tls {
+		on_demand
+	}
+	import vitrina_proxy
+}
+
+# Подключённые пользовательские домены магазинов (CNAME / A -> сервер Витрины)
+https:// {
+	tls {
+		on_demand
+	}
+	import vitrina_proxy
+}

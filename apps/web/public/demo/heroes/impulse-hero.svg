@@ -1,0 +1,190 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" width="1440" height="900" role="img" aria-label="Стритвир-галерея и лукбук Impulse">
+  <defs>
+    <linearGradient id="ih-wall" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#17171C"/>
+      <stop offset="48%" stop-color="#272730"/>
+      <stop offset="100%" stop-color="#121216"/>
+    </linearGradient>
+    <linearGradient id="ih-beam" x1="0" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.14"/>
+      <stop offset="55%" stop-color="#FFFFFF" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="ih-floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#18181E"/>
+      <stop offset="40%" stop-color="#121216"/>
+      <stop offset="100%" stop-color="#0B0B0E"/>
+    </linearGradient>
+    <linearGradient id="ih-shell" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0%" stop-color="#2B2B34"/>
+      <stop offset="45%" stop-color="#1A1A20"/>
+      <stop offset="100%" stop-color="#0F0F13"/>
+    </linearGradient>
+    <linearGradient id="ih-cargo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2F2F38"/>
+      <stop offset="50%" stop-color="#202027"/>
+      <stop offset="100%" stop-color="#141419"/>
+    </linearGradient>
+    <linearGradient id="ih-concrete-block" x1="0" y1="0" x2="1" y2="0.8">
+      <stop offset="0%" stop-color="#35353F"/>
+      <stop offset="55%" stop-color="#25252D"/>
+      <stop offset="100%" stop-color="#17171D"/>
+    </linearGradient>
+    <linearGradient id="ih-sneaker-sole" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#EAEAEF"/>
+      <stop offset="55%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#D4D4DC"/>
+    </linearGradient>
+    <radialGradient id="ih-crimson-ambient" cx="96%" cy="46%" r="26%">
+      <stop offset="0%" stop-color="#E11D48" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#E11D48" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="ih-blur-shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+  </defs>
+
+  <!-- Stark Brutalist Concrete Gallery Wall -->
+  <rect width="1440" height="900" fill="url(#ih-wall)"/>
+  <rect width="1440" height="900" fill="url(#ih-crimson-ambient)"/>
+
+  <!-- Architectural Poured Concrete Wall Panel Seams & Tie-Rod Holes -->
+  <g stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="1">
+    <line x1="360" y1="0" x2="360" y2="718"/>
+    <line x1="720" y1="0" x2="720" y2="718"/>
+    <line x1="1080" y1="0" x2="1080" y2="718"/>
+    <line x1="0" y1="240" x2="1440" y2="240"/>
+    <line x1="0" y1="480" x2="1440" y2="480"/>
+  </g>
+  <g fill="#0A0A0D" opacity="0.45">
+    <circle cx="384" cy="216" r="3.5"/><circle cx="696" cy="216" r="3.5"/><circle cx="744" cy="216" r="3.5"/><circle cx="1056" cy="216" r="3.5"/>
+    <circle cx="384" cy="456" r="3.5"/><circle cx="696" cy="456" r="3.5"/><circle cx="744" cy="456" r="3.5"/><circle cx="1056" cy="456" r="3.5"/>
+  </g>
+
+  <!-- Architectural Left Brutalist Pillar Shadow (clean dark space for bottom-left HTML headline) -->
+  <polygon points="0,0 380,0 220,718 0,718" fill="#101014" opacity="0.62"/>
+
+  <!-- Dramatic Diagonal Studio Light Beam -->
+  <polygon points="340,0 790,0 1320,900 740,900" fill="url(#ih-beam)"/>
+  <polygon points="860,0 1050,0 1440,660 1440,900 1240,900" fill="#FFFFFF" opacity="0.04"/>
+
+  <!-- Recessed Architectural Crimson LED Light Slit on Far-Right Concrete Column -->
+  <rect x="1352" y="0" width="88" height="718" fill="#131318"/>
+  <rect x="1350" y="0" width="5" height="718" fill="#E11D48" opacity="0.88"/>
+
+  <!-- Dark Honed Concrete Gallery Floor -->
+  <rect x="0" y="718" width="1440" height="182" fill="url(#ih-floor)"/>
+  <line x1="0" y1="718" x2="1440" y2="718" stroke="#3F3F4C" stroke-width="1.2"/>
+  <polygon points="0,718 540,718 320,900 0,900" fill="#08080A" opacity="0.68"/>
+
+  <!-- PIECE A (aligned to Desktop Pin 2 at 40%, 26% -> x=576, y=234):
+       Floating Matte Steel Gallery Shelf + Sculpted Chunky Street Runner Sneaker -->
+  <g>
+    <!-- Cast shadow beneath shelf -->
+    <polygon points="462,306 694,306 742,356 498,356" fill="#08080B" opacity="0.52" filter="url(#ih-blur-shadow)"/>
+    <!-- Floating brushed-black steel display shelf -->
+    <rect x="460" y="290" width="234" height="16" fill="#1B1B22" stroke="#454552" stroke-width="1"/>
+    <line x1="460" y1="291" x2="694" y2="291" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="1"/>
+    <!-- Contact shadow under sneaker -->
+    <ellipse cx="578" cy="290" rx="84" ry="7" fill="#050507" opacity="0.72"/>
+
+    <!-- Sculpted Chunky Street Core Sneaker -->
+    <g transform="translate(486, 176)">
+      <!-- Rear collar & crimson heel pull loop -->
+      <path d="M22 44 C14 34, 18 22, 30 22 L42 36" fill="none" stroke="#E11D48" stroke-width="6" stroke-linecap="round"/>
+      <!-- Technical upper silhouette -->
+      <path d="M24 88 L36 38 C46 28, 66 28, 78 40 L108 66 L156 72 C176 74, 188 84, 186 96 L20 96 Z" fill="#18181E" stroke="#4B4B58" stroke-width="1.4"/>
+      <!-- Layered tonal suede & ripstop side panels -->
+      <path d="M40 78 L72 48 L108 72 L152 84 L40 88 Z" fill="#2A2A34"/>
+      <path d="M74 52 L98 70" stroke="#71717F" stroke-width="2" stroke-linecap="round"/>
+      <path d="M84 46 L108 64" stroke="#71717F" stroke-width="2" stroke-linecap="round"/>
+      <path d="M94 42 L116 58" stroke="#71717F" stroke-width="2" stroke-linecap="round"/>
+      <!-- Bold sculptural chunky bone-white architectural midsole -->
+      <path d="M12 88 L190 88 C194 98, 188 112, 176 114 L22 114 C12 114, 8 102, 12 88 Z" fill="url(#ih-sneaker-sole)"/>
+      <!-- Molded midsole groove & crimson air-pod accent -->
+      <path d="M46 102 L148 102" stroke="#B8B8C4" stroke-width="3" stroke-linecap="round"/>
+      <rect x="26" y="96" width="24" height="9" rx="2" fill="#E11D48"/>
+      <!-- Dark rubber tread outsole -->
+      <path d="M18 111 L180 111 L176 116 L22 116 Z" fill="#141418"/>
+    </g>
+  </g>
+
+  <!-- PIECE B (aligned to Desktop Pin 0 at 58%, 34% -> x=835, y=306):
+       Centerpiece Oversized Sculptural Technical Outerwear / Heavy Hoodie + Wide Ripstop Cargo -->
+  <g>
+    <!-- Ground floor shadow -->
+    <ellipse cx="835" cy="792" rx="164" ry="22" fill="#050507" opacity="0.72" filter="url(#ih-blur-shadow)"/>
+
+    <!-- Wide Architectural Ripstop Cargo Trousers -->
+    <path d="M760 442 L910 442 L958 758 L874 758 L842 560 L812 758 L724 758 Z" fill="url(#ih-cargo)" stroke="#3E3E4B" stroke-width="1.4"/>
+    <!-- Bellowed ripstop cargo side pockets -->
+    <rect x="738" y="544" width="52" height="72" rx="3" fill="#18181F" stroke="#484856" stroke-width="1.3"/>
+    <line x1="738" y1="560" x2="790" y2="560" stroke="#5A5A6B" stroke-width="1.2"/>
+    <rect x="880" y="544" width="52" height="72" rx="3" fill="#18181F" stroke="#484856" stroke-width="1.3"/>
+    <line x1="880" y1="560" x2="932" y2="560" stroke="#5A5A6B" stroke-width="1.2"/>
+    <!-- Articulated knee seams -->
+    <path d="M744 654 L816 654" stroke="#3E3E4B" stroke-width="1.4"/>
+    <path d="M856 654 L930 654" stroke="#3E3E4B" stroke-width="1.4"/>
+
+    <!-- Grounded Chunky Streetwear Sneakers on Floor -->
+    <path d="M708 754 L806 754 L812 786 L698 786 C698 768, 704 754, 708 754 Z" fill="#F4F4F6"/>
+    <rect x="712" y="754" width="76" height="14" fill="#16161B"/>
+    <path d="M866 754 L966 754 L976 786 L860 786 Z" fill="#F4F4F6"/>
+    <rect x="872" y="754" width="76" height="14" fill="#16161B"/>
+    <rect x="866" y="766" width="16" height="8" fill="#E11D48"/>
+
+    <!-- Oversized Sculptural Matte-Black Technical Outerwear / Storm Hoodie -->
+    <!-- Structured high storm hood -->
+    <path d="M782 178 C782 112, 888 112, 888 178 L898 220 L772 220 Z" fill="#1B1B22" stroke="#444452" stroke-width="1.4"/>
+    <path d="M798 176 C798 134, 872 134, 872 176" fill="none" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="2"/>
+    <!-- Exaggerated dropped-shoulder oversized bomber/hoodie body -->
+    <path d="M736 212 C780 192, 890 192, 934 212 L1006 276 L992 464 L932 468 L920 354 L928 474 L742 474 L750 354 L738 468 L678 464 L664 276 Z" fill="url(#ih-shell)" stroke="#444452" stroke-width="1.6"/>
+    <!-- Architectural studio specular rim along right shoulder & sleeve -->
+    <path d="M934 212 L1002 276 L988 450" fill="none" stroke="#FFFFFF" stroke-opacity="0.2" stroke-width="2.4"/>
+    <!-- Matte storm placket, sealed zip & crimson pull-tab -->
+    <line x1="835" y1="208" x2="835" y2="474" stroke="#444452" stroke-width="2.4"/>
+    <rect x="832" y="232" width="6" height="22" rx="1" fill="#E11D48"/>
+    <!-- Angled architectural chest pockets -->
+    <line x1="766" y1="296" x2="812" y2="306" stroke="#525261" stroke-width="2.4" stroke-linecap="round"/>
+    <line x1="904" y1="296" x2="858" y2="306" stroke="#525261" stroke-width="2.4" stroke-linecap="round"/>
+    <!-- Heavy ribbed hem & cuffs -->
+    <rect x="744" y="454" width="182" height="20" fill="#131318" stroke="#363642" stroke-width="1"/>
+  </g>
+
+  <!-- PIECE C (aligned to Desktop Pin 1 at 76%, 54% -> x=1094, y=486):
+       Brutalist Concrete Monolith Pedestal + Sculptural Tactical Crossbody Utility Bag -->
+  <g>
+    <!-- Cast floor shadow behind monolith -->
+    <polygon points="1002,772 1226,772 1326,842 1072,842" fill="#060608" opacity="0.72" filter="url(#ih-blur-shadow)"/>
+    <!-- Poured Concrete Monolith Plinth -->
+    <rect x="1002" y="548" width="224" height="228" fill="url(#ih-concrete-block)" stroke="#464654" stroke-width="1"/>
+    <rect x="1174" y="548" width="52" height="228" fill="#15151B"/>
+    <line x1="1002" y1="548" x2="1226" y2="548" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="1.4"/>
+    <!-- Contact shadow under utility bag -->
+    <ellipse cx="1096" cy="548" rx="82" ry="9" fill="#050507" opacity="0.7"/>
+
+    <!-- Structured Tactical Matte-Black Ripstop Crossbody Utility Bag -->
+    <g transform="translate(1012, 418)">
+      <!-- Heavy woven nylon strap draping over concrete corner -->
+      <path d="M36 44 C12 2, 148 2, 136 44" fill="none" stroke="#111116" stroke-width="16" stroke-linecap="round"/>
+      <path d="M132 48 C170 76, 178 134, 174 206" fill="none" stroke="#111116" stroke-width="14" stroke-linecap="round"/>
+      <path d="M132 48 C170 76, 178 134, 174 206" fill="none" stroke="#3E3E4B" stroke-width="1.5" stroke-dasharray="5 5"/>
+      <!-- Main ripstop utility body -->
+      <rect x="10" y="34" width="152" height="96" rx="8" fill="#191920" stroke="#4D4D5C" stroke-width="1.6"/>
+      <!-- Top storm flap & matte anodized buckle -->
+      <path d="M10 42 C10 36, 16 34, 22 34 L150 34 C156 34, 162 36, 162 42 L158 84 L14 84 Z" fill="#23232C" stroke="#4B4B5A" stroke-width="1.2"/>
+      <!-- Subtle ripstop grid weave accent -->
+      <g stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="1">
+        <line x1="40" y1="36" x2="40" y2="128"/>
+        <line x1="70" y1="36" x2="70" y2="128"/>
+        <line x1="100" y1="36" x2="100" y2="128"/>
+        <line x1="130" y1="36" x2="130" y2="128"/>
+      </g>
+      <!-- Matte anodized tactical quick-release buckle -->
+      <rect x="66" y="72" width="40" height="24" rx="3" fill="#0F0F13" stroke="#71717F" stroke-width="1.4"/>
+      <rect x="74" y="80" width="24" height="8" rx="1.5" fill="#E11D48"/>
+      <!-- Crimson micro woven side tab -->
+      <rect x="162" y="54" width="8" height="18" fill="#E11D48"/>
+    </g>
+  </g>
+</svg>

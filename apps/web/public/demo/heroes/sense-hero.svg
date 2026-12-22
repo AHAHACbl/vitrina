@@ -1,0 +1,192 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" width="1440" height="900" role="img" aria-label="Органическая бьюти-композиция Sense">
+  <defs>
+    <linearGradient id="sh-backdrop" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E7F1E8"/>
+      <stop offset="48%" stop-color="#F6F0E8"/>
+      <stop offset="100%" stop-color="#F6E3DA"/>
+    </linearGradient>
+    <radialGradient id="sh-sun-glow" cx="72%" cy="28%" r="54%">
+      <stop offset="0%" stop-color="#FFFBF5" stop-opacity="0.88"/>
+      <stop offset="45%" stop-color="#F9EAE0" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#E7F1E8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="sh-sage-glow" cx="22%" cy="76%" r="48%">
+      <stop offset="0%" stop-color="#D4E8D8" stop-opacity="0.62"/>
+      <stop offset="100%" stop-color="#F6F0E8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sh-arch-alcove" x1="0" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#EFE7DC"/>
+      <stop offset="55%" stop-color="#E5DACB"/>
+      <stop offset="100%" stop-color="#DDD0BF"/>
+    </linearGradient>
+    <linearGradient id="sh-travertine" x1="0" y1="0" x2="1" y2="0.4">
+      <stop offset="0%" stop-color="#F4EEE5"/>
+      <stop offset="52%" stop-color="#EAE1D4"/>
+      <stop offset="100%" stop-color="#DDD1C0"/>
+    </linearGradient>
+    <linearGradient id="sh-amber-glass" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#BA8E62"/>
+      <stop offset="28%" stop-color="#E7C49E"/>
+      <stop offset="68%" stop-color="#CFA071"/>
+      <stop offset="100%" stop-color="#9E7349"/>
+    </linearGradient>
+    <linearGradient id="sh-sage-glass" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#769A7F"/>
+      <stop offset="34%" stop-color="#AEC8B4"/>
+      <stop offset="72%" stop-color="#87AA8F"/>
+      <stop offset="100%" stop-color="#5E8167"/>
+    </linearGradient>
+    <linearGradient id="sh-collar-gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#B88E61"/>
+      <stop offset="35%" stop-color="#E9CFAF"/>
+      <stop offset="70%" stop-color="#CFA375"/>
+      <stop offset="100%" stop-color="#9A7248"/>
+    </linearGradient>
+    <linearGradient id="sh-wood-lid" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#B5895D"/>
+      <stop offset="40%" stop-color="#D9B38B"/>
+      <stop offset="80%" stop-color="#C3966A"/>
+      <stop offset="100%" stop-color="#9D7249"/>
+    </linearGradient>
+    <linearGradient id="sh-ceramic" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#EFE9DF"/>
+      <stop offset="35%" stop-color="#FFFFFF"/>
+      <stop offset="78%" stop-color="#F3EDE4"/>
+      <stop offset="100%" stop-color="#DDD4C7"/>
+    </linearGradient>
+    <filter id="sh-leaf-shadow-blur" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="11"/>
+    </filter>
+    <filter id="sh-soft-drop" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="9"/>
+    </filter>
+  </defs>
+
+  <!-- Soft Sage-to-Blush Sunlit Studio Wall -->
+  <rect width="1440" height="900" fill="url(#sh-backdrop)"/>
+  <rect width="1440" height="900" fill="url(#sh-sun-glow)"/>
+  <rect width="1440" height="900" fill="url(#sh-sage-glow)"/>
+
+  <!-- Warm Recessed Travertine Arch Alcove -->
+  <path d="M472 686 V410 C472 178, 1208 178, 1208 410 V686 Z" fill="url(#sh-arch-alcove)" opacity="0.72"/>
+  <path d="M510 686 V422 C510 218, 1170 218, 1170 422 V686 Z" fill="#F8F3EC" opacity="0.56"/>
+
+  <!-- Dappled Sunlit Eucalyptus Leaf Shadows on Wall -->
+  <g fill="#6E8F76" opacity="0.16" filter="url(#sh-leaf-shadow-blur)">
+    <path d="M210 -20 C280 120, 340 240, 460 360" stroke="#6E8F76" stroke-width="6" fill="none"/>
+    <ellipse cx="290" cy="118" rx="64" ry="26" transform="rotate(-24 290 118)"/>
+    <ellipse cx="382" cy="176" rx="70" ry="28" transform="rotate(32 382 176)"/>
+    <ellipse cx="322" cy="246" rx="66" ry="26" transform="rotate(-18 322 246)"/>
+    <ellipse cx="428" cy="296" rx="62" ry="24" transform="rotate(26 428 296)"/>
+
+    <path d="M1280 40 C1180 180, 1110 280, 1020 380" stroke="#6E8F76" stroke-width="6" fill="none"/>
+    <ellipse cx="1192" cy="156" rx="68" ry="26" transform="rotate(24 1192 156)"/>
+    <ellipse cx="1116" cy="242" rx="62" ry="24" transform="rotate(-30 1116 242)"/>
+    <ellipse cx="1220" cy="292" rx="72" ry="28" transform="rotate(18 1220 292)"/>
+  </g>
+
+  <!-- Subtle Diagonal Warm Morning Sunlight Beams -->
+  <polygon points="880,0 1320,0 760,900 320,900" fill="#FFFDF9" opacity="0.22"/>
+  <polygon points="1160,0 1440,0 1080,900 840,900" fill="#FFF8F0" opacity="0.15"/>
+
+  <!-- Soft Botanical Eucalyptus Foliage Behind Plinth -->
+  <g opacity="0.74">
+    <path d="M1134 656 C1126 510, 1178 378, 1272 246" fill="none" stroke="#5D8468" stroke-width="3.2" stroke-linecap="round"/>
+    <ellipse cx="1150" cy="492" rx="34" ry="17" transform="rotate(-34 1150 492)" fill="#7EA688"/>
+    <ellipse cx="1112" cy="426" rx="36" ry="18" transform="rotate(28 1112 426)" fill="#6B9476"/>
+    <ellipse cx="1186" cy="374" rx="38" ry="18" transform="rotate(-26 1186 374)" fill="#8CB395"/>
+    <ellipse cx="1152" cy="316" rx="34" ry="16" transform="rotate(24 1152 316)" fill="#759E80"/>
+    <ellipse cx="1234" cy="284" rx="32" ry="15" transform="rotate(-20 1234 284)" fill="#94BA9C"/>
+    <ellipse cx="1272" cy="246" rx="24" ry="12" transform="rotate(-38 1272 246)" fill="#A1C5A8"/>
+
+    <!-- Delicate left background botanical stem -->
+    <path d="M558 656 C526 520, 480 412, 412 312" fill="none" stroke="#6E9477" stroke-width="2.6" stroke-linecap="round"/>
+    <ellipse cx="514" cy="472" rx="32" ry="15" transform="rotate(34 514 472)" fill="#94B89B"/>
+    <ellipse cx="468" cy="410" rx="34" ry="16" transform="rotate(-24 468 410)" fill="#80A789"/>
+    <ellipse cx="436" cy="348" rx="28" ry="13" transform="rotate(28 436 348)" fill="#9EC1A5"/>
+  </g>
+
+  <!-- Warm Honed Travertine Stone Tabletop & Stepped Plinth -->
+  <rect x="0" y="676" width="1440" height="224" fill="#EFE7DC"/>
+  <line x1="0" y1="676" x2="1440" y2="676" stroke="#DFD4C4" stroke-width="1.5"/>
+
+  <!-- Curved Sculpted Travertine Pedestal Block -->
+  <ellipse cx="838" cy="706" rx="374" ry="30" fill="#B5A48F" opacity="0.24" filter="url(#sh-soft-drop)"/>
+  <rect x="498" y="636" width="680" height="68" rx="20" fill="url(#sh-travertine)" stroke="#DDD1C0" stroke-width="1.2"/>
+  <!-- Subtle travertine porous stone lines -->
+  <g stroke="#CBBBA7" stroke-width="1" opacity="0.45">
+    <line x1="544" y1="664" x2="646" y2="664"/>
+    <line x1="780" y1="678" x2="914" y2="678"/>
+    <line x1="1010" y1="658" x2="1126" y2="658"/>
+  </g>
+  <!-- Upper Round Travertine Podium for Main Serum -->
+  <rect x="688" y="606" width="214" height="36" rx="14" fill="#F5EFE7" stroke="#DFD3C3" stroke-width="1"/>
+
+  <!-- Soft Ground Contact Shadows Under Vessels -->
+  <ellipse cx="604" cy="642" rx="68" ry="10" fill="#8C7B68" opacity="0.22"/>
+  <ellipse cx="794" cy="610" rx="82" ry="11" fill="#8C7B68" opacity="0.26"/>
+  <ellipse cx="998" cy="644" rx="76" ry="10" fill="#8C7B68" opacity="0.24"/>
+
+  <!-- Vessel 1 (Left Background): Frosted Sage Glass Botanical Mist Bottle -->
+  <g transform="translate(546, 354)">
+    <!-- Frosted alabaster sphere cap -->
+    <circle cx="58" cy="36" r="24" fill="#FAF7F2" stroke="#E4DDD2" stroke-width="1"/>
+    <circle cx="50" cy="28" r="8" fill="#FFFFFF" opacity="0.8"/>
+    <!-- Brushed gold neck ring -->
+    <rect x="42" y="56" width="32" height="14" rx="3" fill="url(#sh-collar-gold)"/>
+    <!-- Frosted sage cylinder bottle -->
+    <path d="M40 70 L76 70 L80 86 C100 94, 112 110, 112 132 L112 268 C112 280, 102 288, 90 288 L26 288 C14 288, 4 280, 4 268 L4 132 C4 110, 16 94, 36 86 Z" fill="url(#sh-sage-glass)" opacity="0.92"/>
+    <!-- Glass specular reflection -->
+    <rect x="16" y="114" width="12" height="156" rx="6" fill="#FFFFFF" opacity="0.3"/>
+    <!-- Blank minimalist tactile paper wrap (zero text) -->
+    <rect x="12" y="148" width="92" height="96" rx="6" fill="#FAF8F4" fill-opacity="0.9"/>
+    <circle cx="58" cy="196" r="14" fill="none" stroke="#4A7C59" stroke-opacity="0.45" stroke-width="1.4"/>
+    <path d="M58 186 C64 192, 64 200, 58 206 C52 200, 52 192, 58 186 Z" fill="#4A7C59" fill-opacity="0.35"/>
+  </g>
+
+  <!-- Vessel 2 (Centerpiece): Luxury Frosted Amber Glass Dropper Serum Bottle -->
+  <g transform="translate(716, 206)">
+    <!-- Matte ivory rubber dropper bulb -->
+    <path d="M56 64 C56 12, 100 12, 100 64 Z" fill="#FAF6F0" stroke="#E2D9CC" stroke-width="1.2"/>
+    <path d="M66 54 C66 26, 76 22, 78 54" fill="none" stroke="#FFFFFF" stroke-width="3" opacity="0.7" stroke-linecap="round"/>
+    <!-- Ribbed brushed champagne-gold collar -->
+    <rect x="46" y="64" width="64" height="34" rx="5" fill="url(#sh-collar-gold)"/>
+    <g stroke="#9B7249" stroke-opacity="0.4" stroke-width="1.2">
+      <line x1="56" y1="64" x2="56" y2="98"/>
+      <line x1="68" y1="64" x2="68" y2="98"/>
+      <line x1="80" y1="64" x2="80" y2="98"/>
+      <line x1="92" y1="64" x2="92" y2="98"/>
+      <line x1="100" y1="64" x2="100" y2="98"/>
+    </g>
+    <!-- Glass bottle shoulders & frosted amber body -->
+    <path d="M52 98 L104 98 L108 118 C136 128, 150 148, 150 176 L150 374 C150 390, 138 402, 122 402 L34 402 C18 402, 6 390, 6 374 L6 176 C6 148, 20 128, 48 118 Z" fill="url(#sh-amber-glass)"/>
+    <!-- Thick clear glass base refraction -->
+    <path d="M12 372 L144 372 L144 380 C144 391, 134 398, 122 398 L34 398 C22 398, 12 391, 12 380 Z" fill="#F8E2C8" opacity="0.34"/>
+    <!-- Left vertical frosted glass specular highlight -->
+    <rect x="20" y="156" width="16" height="216" rx="8" fill="#FFFFFF" opacity="0.34"/>
+    <!-- Blank minimalist tactile cotton paper band with abstract botanical mark (ZERO text) -->
+    <rect x="16" y="194" width="124" height="148" rx="8" fill="#FAF8F4" fill-opacity="0.94"/>
+    <line x1="48" y1="224" x2="108" y2="224" stroke="#D4A373" stroke-width="1.2" opacity="0.7"/>
+    <!-- Abstract minimal botanical emblem -->
+    <path d="M78 246 C90 258, 90 278, 78 292 C66 278, 66 258, 78 246 Z" fill="none" stroke="#4A7C59" stroke-width="1.6"/>
+    <line x1="78" y1="246" x2="78" y2="298" stroke="#4A7C59" stroke-width="1.2"/>
+    <line x1="48" y1="316" x2="108" y2="316" stroke="#EAE4DC" stroke-width="1.2"/>
+  </g>
+
+  <!-- Vessel 3 (Right Foreground): Matte Ceramic Botanical Cream Jar with Warm Oak Lid -->
+  <g transform="translate(920, 496)">
+    <!-- Sculpted warm oak wooden lid -->
+    <rect x="14" y="0" width="128" height="34" rx="10" fill="url(#sh-wood-lid)"/>
+    <line x1="22" y1="12" x2="134" y2="12" stroke="#F4DFC4" stroke-opacity="0.35" stroke-width="1.5"/>
+    <!-- Matte porcelain ceramic jar body -->
+    <rect x="4" y="30" width="148" height="118" rx="26" fill="url(#sh-ceramic)" stroke="#E3DACD" stroke-width="1.2"/>
+    <!-- Soft pastel sage band (zero text) -->
+    <rect x="20" y="60" width="116" height="58" rx="10" fill="#E9F2EA" opacity="0.72"/>
+    <circle cx="78" cy="89" r="12" fill="none" stroke="#4A7C59" stroke-opacity="0.5" stroke-width="1.3"/>
+    <circle cx="78" cy="89" r="4" fill="#D4A373" opacity="0.75"/>
+  </g>
+
+  <!-- Sculpted Travertine Organic Pebble Dish -->
+  <ellipse cx="1128" cy="672" rx="46" ry="20" fill="#DDD2C2"/>
+  <ellipse cx="1124" cy="666" rx="34" ry="12" fill="#EFE8DC"/>
+</svg>

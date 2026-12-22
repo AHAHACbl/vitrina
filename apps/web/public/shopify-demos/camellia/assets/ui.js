@@ -1,0 +1,22 @@
+class UIController{constructor(){this.init()}init(){this.initAddToCartButtons(),this.initCartNotifications(),this.initProductCards(),this.initButtonFloodScale()}initButtonFloodScale(){const SELECTOR=".button--primary, .button--secondary",setFloodScale=btn=>{const rect=btn.getBoundingClientRect();if(!rect.width||!rect.height)return;const ballSize=parseFloat(getComputedStyle(btn).fontSize)*1.15;if(!ballSize)return;const diagonal=Math.hypot(rect.width,rect.height),scale=Math.ceil(diagonal/ballSize*1.15);btn.style.setProperty("--flood-scale",scale)};document.addEventListener("mouseover",e=>{const btn=e.target.closest(SELECTOR);!btn||btn.contains(e.relatedTarget)||setFloodScale(btn)}),document.addEventListener("focusin",e=>{const btn=e.target.closest(SELECTOR);btn&&setFloodScale(btn)})}initAddToCartButtons(){document.addEventListener("click",async e=>{const button=e.target.closest("[data-add]");if(!button)return;e.preventDefault();const productCard=button.closest("[data-product-id], [data-product-handle], .product-card-new, article"),quickViewModal=document.getElementById("quick-view-modal");if(button.getAttribute("data-has-variants")==="true"&&button.getAttribute("data-no-quickview")!=="true"&&!button.closest(".product-card-sequence")&&quickViewModal){!window.quickView&&typeof QuickViewModal<"u"&&(window.quickView=new QuickViewModal);const dataEl=productCard?.querySelector("[data-product-json]");if(dataEl&&window.quickView)try{const productData=JSON.parse(dataEl.textContent);window.quickView.open(productData,productCard?.dataset.cardMediaRatio);return}catch(error){console.error("[quick-view] failed to parse product data JSON:",error)}}const variantId=button.getAttribute("data-variant-id")||productCard?.getAttribute("data-product-id")||productCard?.querySelector('[name="id"]')?.value;if(!variantId)return;const productName=productCard?.getAttribute("data-product-name")||"";button.disabled=!0,button.classList.add("btn-loading");try{window.cartStore&&await window.cartStore.add(variantId,1)}catch(err){console.error("Add to cart failed:",err)}finally{button.disabled=!1,button.classList.remove("btn-loading")}window.cartDrawer&&window.cartDrawer.root?window.cartDrawer.open(button):this.showNotification(productName?`${productName} added to cart!`:"Added to cart!"),window.gsap&&gsap.to(button,{scale:1.05,duration:.2,yoyo:!0,repeat:1})})}initProductCards(){document.querySelectorAll("[data-product-id]").forEach(card=>{card.addEventListener("click",e=>{if(e.target.closest("[data-add], a, button, input, label, select"))return;const productHandle=card.getAttribute("data-product-handle");productHandle&&(window.location.href=`/products/${productHandle}`)})})}showNotification(message,type="success",duration=3e3){const notification=document.createElement("div");notification.className=`notification notification-${type}`,notification.setAttribute("role","status"),notification.setAttribute("aria-live","polite");const colors={success:{bg:"#0B191C",text:"#7FBFB4"},error:{bg:"#2C1415",text:"#E24949"},info:{bg:"#1A2830",text:"#DCE8E4"}},color=colors[type]||colors.info;notification.innerHTML=`
+      <div style="
+        position: fixed;
+        bottom: 24px;
+        right: 24px;
+        padding: 16px 24px;
+        border-radius: 12px;
+        background: ${color.bg};
+        color: ${color.text};
+        font-size: 14px;
+        font-weight: 500;
+        z-index: 1000;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+        border: 1px solid ${color.text}33;
+        backdrop-filter: blur(12px);
+        max-width: 400px;
+        word-break: break-word;
+      ">
+        ${message}
+      </div>
+    `,document.body.appendChild(notification),window.gsap?(gsap.from(notification.firstChild,{duration:.4,y:50,opacity:0,ease:"power2.out"}),setTimeout(()=>{gsap.to(notification.firstChild,{duration:.4,y:50,opacity:0,ease:"power2.in",onComplete:()=>notification.remove()})},duration)):setTimeout(()=>notification.remove(),duration)}initCartNotifications(){if(!window.cartStore)return;let previousItemCount=window.cartStore.getTotals().items;window.cartStore.subscribe((cart,isLoading)=>{if(!cart)return;previousItemCount=cart.item_count||0})}}document.readyState==="loading"?document.addEventListener("DOMContentLoaded",()=>{window.uiController=new UIController}):window.uiController=new UIController;
+//# sourceMappingURL=/cdn/shop/t/30/assets/ui.js.map?v=31939707745117313641793181840
